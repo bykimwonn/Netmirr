@@ -88,6 +88,126 @@
 
 
 # direct methods
+.method static bridge synthetic -$$Nest$sfgetsFloatingBtnRef()Ljava/lang/ref/WeakReference;
+    .locals 1
+
+    sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sFloatingBtnRef:Ljava/lang/ref/WeakReference;
+
+    return-object v0
+.end method
+
+.method static bridge synthetic -$$Nest$sfgetsHandler()Landroid/os/Handler;
+    .locals 1
+
+    sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
+
+    return-object v0
+.end method
+
+.method static bridge synthetic -$$Nest$sfgetsIntroTimeoutRunnable()Ljava/lang/Runnable;
+    .locals 1
+
+    sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroTimeoutRunnable:Ljava/lang/Runnable;
+
+    return-object v0
+.end method
+
+.method static bridge synthetic -$$Nest$sfgetsIntroWebViewRef()Ljava/lang/ref/WeakReference;
+    .locals 1
+
+    sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroWebViewRef:Ljava/lang/ref/WeakReference;
+
+    return-object v0
+.end method
+
+.method static bridge synthetic -$$Nest$sfgetsLastAssistiveSyncMs()J
+    .locals 2
+
+    sget-wide v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sLastAssistiveSyncMs:J
+
+    return-wide v0
+.end method
+
+.method static bridge synthetic -$$Nest$sfgetsMinHz()I
+    .locals 1
+
+    sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinHz:I
+
+    return v0
+.end method
+
+.method static bridge synthetic -$$Nest$sfgetsMinModeId()I
+    .locals 1
+
+    sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinModeId:I
+
+    return v0
+.end method
+
+.method static bridge synthetic -$$Nest$sfgetsPreferredRate()I
+    .locals 1
+
+    sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
+
+    return v0
+.end method
+
+.method static bridge synthetic -$$Nest$sfputsCurrentAppliedHz(I)V
+    .locals 0
+
+    sput p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sCurrentAppliedHz:I
+
+    return-void
+.end method
+
+.method static bridge synthetic -$$Nest$sfputsFloatingBtnRef(Ljava/lang/ref/WeakReference;)V
+    .locals 0
+
+    sput-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sFloatingBtnRef:Ljava/lang/ref/WeakReference;
+
+    return-void
+.end method
+
+.method static bridge synthetic -$$Nest$sfputsIntroTimeoutRunnable(Ljava/lang/Runnable;)V
+    .locals 0
+
+    sput-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroTimeoutRunnable:Ljava/lang/Runnable;
+
+    return-void
+.end method
+
+.method static bridge synthetic -$$Nest$sfputsIntroWebViewRef(Ljava/lang/ref/WeakReference;)V
+    .locals 0
+
+    sput-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroWebViewRef:Ljava/lang/ref/WeakReference;
+
+    return-void
+.end method
+
+.method static bridge synthetic -$$Nest$sfputsLastAssistiveSyncMs(J)V
+    .locals 0
+
+    sput-wide p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sLastAssistiveSyncMs:J
+
+    return-void
+.end method
+
+.method static bridge synthetic -$$Nest$smapplyAssistiveRecursive(Landroid/view/View;ZIIIII)V
+    .locals 0
+
+    invoke-static/range {p0 .. p6}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyAssistiveRecursive(Landroid/view/View;ZIIIII)V
+
+    return-void
+.end method
+
+.method static bridge synthetic -$$Nest$smapplyAssistiveState(Landroid/view/View;Z)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyAssistiveState(Landroid/view/View;Z)V
+
+    return-void
+.end method
+
 .method static constructor <clinit>()V
     .locals 2
 
@@ -171,145 +291,10 @@
     return-void
 .end method
 
-.method static synthetic access$002(I)I
-    .locals 0
-
-    .line 28
-    sput p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sCurrentAppliedHz:I
-
-    return p0
-.end method
-
-.method static synthetic access$100()I
-    .locals 1
-
-    .line 28
-    sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
-
-    return v0
-.end method
-
-.method static synthetic access$1000()J
-    .locals 2
-
-    .line 28
-    sget-wide v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sLastAssistiveSyncMs:J
-
-    return-wide v0
-.end method
-
-.method static synthetic access$1002(J)J
-    .locals 0
-
-    .line 28
-    sput-wide p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sLastAssistiveSyncMs:J
-
-    return-wide p0
-.end method
-
-.method static synthetic access$200()I
-    .locals 1
-
-    .line 28
-    sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinHz:I
-
-    return v0
-.end method
-
-.method static synthetic access$300()I
-    .locals 1
-
-    .line 28
-    sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinModeId:I
-
-    return v0
-.end method
-
-.method static synthetic access$400()Ljava/lang/ref/WeakReference;
-    .locals 1
-
-    .line 28
-    sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sFloatingBtnRef:Ljava/lang/ref/WeakReference;
-
-    return-object v0
-.end method
-
-.method static synthetic access$402(Ljava/lang/ref/WeakReference;)Ljava/lang/ref/WeakReference;
-    .locals 0
-
-    .line 28
-    sput-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sFloatingBtnRef:Ljava/lang/ref/WeakReference;
-
-    return-object p0
-.end method
-
-.method static synthetic access$500(Landroid/view/View;Z)V
-    .locals 0
-
-    .line 28
-    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyAssistiveState(Landroid/view/View;Z)V
-
-    return-void
-.end method
-
-.method static synthetic access$600(Landroid/view/View;ZIIIII)V
-    .locals 0
-
-    .line 28
-    invoke-static/range {p0 .. p6}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyAssistiveRecursive(Landroid/view/View;ZIIIII)V
-
-    return-void
-.end method
-
-.method static synthetic access$700()Ljava/lang/ref/WeakReference;
-    .locals 1
-
-    .line 28
-    sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroWebViewRef:Ljava/lang/ref/WeakReference;
-
-    return-object v0
-.end method
-
-.method static synthetic access$702(Ljava/lang/ref/WeakReference;)Ljava/lang/ref/WeakReference;
-    .locals 0
-
-    .line 28
-    sput-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroWebViewRef:Ljava/lang/ref/WeakReference;
-
-    return-object p0
-.end method
-
-.method static synthetic access$800()Ljava/lang/Runnable;
-    .locals 1
-
-    .line 28
-    sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroTimeoutRunnable:Ljava/lang/Runnable;
-
-    return-object v0
-.end method
-
-.method static synthetic access$802(Ljava/lang/Runnable;)Ljava/lang/Runnable;
-    .locals 0
-
-    .line 28
-    sput-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroTimeoutRunnable:Ljava/lang/Runnable;
-
-    return-object p0
-.end method
-
-.method static synthetic access$900()Landroid/os/Handler;
-    .locals 1
-
-    .line 28
-    sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
-
-    return-object v0
-.end method
-
 .method private static applyAssistiveRecursive(Landroid/view/View;ZIIIII)V
     .locals 15
 
-    .line 531
+    .line 557
     move-object v0, p0
 
     move/from16 v7, p2
@@ -328,13 +313,13 @@
 
     goto/16 :goto_2
 
-    .line 532
+    .line 558
     :cond_0
     instance-of v1, v0, Landroid/view/ViewGroup;
 
     if-eqz v1, :cond_7
 
-    .line 533
+    .line 559
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object v1
@@ -343,12 +328,12 @@
 
     move-result-object v1
 
-    .line 534
+    .line 560
     move-object v11, v0
 
     check-cast v11, Landroid/view/ViewGroup;
 
-    .line 535
+    .line 561
     const-string v2, "android."
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
@@ -359,7 +344,7 @@
 
     if-nez v2, :cond_5
 
-    .line 536
+    .line 562
     const-string v2, "androidx."
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
@@ -368,7 +353,7 @@
 
     if-nez v2, :cond_4
 
-    .line 537
+    .line 563
     const-string v2, "webview"
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -377,7 +362,7 @@
 
     if-nez v1, :cond_3
 
-    .line 538
+    .line 564
     invoke-virtual {v11}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v1
@@ -386,17 +371,17 @@
 
     if-gt v1, v2, :cond_2
 
-    .line 539
+    .line 565
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
-    .line 540
+    .line 566
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
     move-result v2
 
-    .line 541
+    .line 567
     if-lt v1, v7, :cond_1
 
     if-gt v1, v8, :cond_1
@@ -415,15 +400,15 @@
 
     if-gt v1, v12, :cond_6
 
-    .line 542
+    .line 568
     const/4 v1, 0x2
 
     new-array v1, v1, [I
 
-    .line 543
+    .line 569
     invoke-virtual {p0, v1}, Landroid/view/View;->getLocationOnScreen([I)V
 
-    .line 544
+    .line 570
     if-lez v9, :cond_6
 
     if-lez v10, :cond_6
@@ -458,61 +443,61 @@
 
     if-lez v1, :cond_6
 
-    .line 546
+    .line 572
     new-instance v1, Ljava/lang/ref/WeakReference;
 
     invoke-direct {v1, p0}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
     sput-object v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sFloatingBtnRef:Ljava/lang/ref/WeakReference;
 
-    .line 547
+    .line 573
     invoke-static/range {p0 .. p1}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyAssistiveState(Landroid/view/View;Z)V
 
-    .line 548
+    .line 574
     return-void
 
-    .line 541
+    .line 567
     :cond_1
     move/from16 v12, p4
 
     goto :goto_0
 
-    .line 538
+    .line 564
     :cond_2
     move/from16 v12, p4
 
     goto :goto_0
 
-    .line 537
+    .line 563
     :cond_3
     move/from16 v12, p4
 
     goto :goto_0
 
-    .line 536
+    .line 562
     :cond_4
     move/from16 v12, p4
 
     goto :goto_0
 
-    .line 535
+    .line 561
     :cond_5
     move/from16 v12, p4
 
-    .line 552
+    .line 578
     :cond_6
     :goto_0
     invoke-virtual {v11}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v13
 
-    .line 553
+    .line 579
     move v14, v3
 
     :goto_1
     if-ge v14, v13, :cond_7
 
-    .line 554
+    .line 580
     invoke-virtual {v11, v14}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v0
@@ -531,16 +516,16 @@
 
     invoke-static/range {v0 .. v6}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyAssistiveRecursive(Landroid/view/View;ZIIIII)V
 
-    .line 553
+    .line 579
     add-int/lit8 v14, v14, 0x1
 
     goto :goto_1
 
-    .line 557
+    .line 583
     :cond_7
     return-void
 
-    .line 531
+    .line 557
     :cond_8
     :goto_2
     return-void
@@ -549,12 +534,12 @@
 .method private static applyAssistiveState(Landroid/view/View;Z)V
     .locals 2
 
-    .line 480
+    .line 506
     if-nez p0, :cond_0
 
     return-void
 
-    .line 481
+    .line 507
     :cond_0
     if-eqz p1, :cond_1
 
@@ -568,7 +553,7 @@
     :goto_0
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    .line 482
+    .line 508
     const/4 v0, 0x0
 
     if-eqz p1, :cond_2
@@ -583,7 +568,7 @@
     :goto_1
     invoke-virtual {p0, v1}, Landroid/view/View;->setAlpha(F)V
 
-    .line 483
+    .line 509
     if-eqz p1, :cond_3
 
     goto :goto_2
@@ -594,110 +579,175 @@
     :goto_2
     invoke-virtual {p0, v0}, Landroid/view/View;->setTranslationX(F)V
 
-    .line 484
+    .line 510
     invoke-virtual {p0, p1}, Landroid/view/View;->setEnabled(Z)V
 
-    .line 485
+    .line 511
     return-void
 .end method
 
 .method public static applyInitialRefreshRate(Landroid/app/Activity;)V
-    .locals 4
+    .locals 5
 
     .line 218
+    const-string v0, "nm_v375_hz_migrated"
+
     if-nez p0, :cond_0
 
     return-void
 
     .line 219
     :cond_0
-    new-instance v0, Ljava/lang/ref/WeakReference;
+    new-instance v1, Ljava/lang/ref/WeakReference;
 
-    invoke-direct {v0, p0}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v1, p0}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
-    sput-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sActivityRef:Ljava/lang/ref/WeakReference;
+    sput-object v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sActivityRef:Ljava/lang/ref/WeakReference;
 
     .line 220
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    sput-boolean v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sAssistiveListenerAttached:Z
+    sput-boolean v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sAssistiveListenerAttached:Z
 
     .line 221
     invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDisplayController;->probeDisplayModes(Landroid/app/Activity;)V
 
-    .line 223
+    .line 222
     :try_start_0
-    const-string v1, "NetMirrorSettings"
-
-    invoke-virtual {p0, v1, v0}, Landroid/app/Activity;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
-    move-result-object v0
-
-    .line 224
-    const-string v1, "display_refresh_rate"
-
-    const/16 v2, 0x5a
-
-    invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
-
-    move-result v0
-
-    .line 225
-    sput v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
-
-    .line 226
-    if-nez v0, :cond_1
-
-    .line 227
-    sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinHz:I
-
-    sget v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinModeId:I
-
-    invoke-static {p0, v0, v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyRefreshRateNow(Landroid/app/Activity;II)V
-
-    goto :goto_0
-
-    .line 229
-    :cond_1
-    invoke-static {p0, v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->findModeIdForRate(Landroid/app/Activity;I)I
-
-    move-result v1
-
-    .line 230
-    if-eqz v1, :cond_2
-
-    .line 231
-    invoke-static {p0, v0, v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyRefreshRateNow(Landroid/app/Activity;II)V
-
-    goto :goto_0
-
-    .line 233
-    :cond_2
-    sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinHz:I
-
-    sget v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinModeId:I
-
-    invoke-static {p0, v0, v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyRefreshRateNow(Landroid/app/Activity;II)V
+    invoke-static {p0}, Lcom/reactnativecommunity/webview/NMSettingsStore;->load(Landroid/content/Context;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     goto :goto_0
 
-    .line 236
     :catchall_0
-    move-exception v0
+    move-exception v2
 
+    .line 224
     :goto_0
-    nop
+    :try_start_1
+    const-string v2, "NetMirrorSettings"
+
+    invoke-virtual {p0, v2, v1}, Landroid/app/Activity;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
+    move-result-object v2
+
+    .line 226
+    invoke-interface {v2, v0, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    const-string v3, "display_refresh_rate"
+
+    const/16 v4, 0x5a
+
+    if-nez v1, :cond_2
+
+    .line 227
+    :try_start_2
+    invoke-static {p0, v4}, Lcom/reactnativecommunity/webview/NMDisplayController;->findModeIdForRate(Landroid/app/Activity;I)I
+
+    move-result v1
+
+    .line 228
+    if-eqz v1, :cond_1
+
+    :goto_1
+    goto :goto_2
+
+    :cond_1
+    invoke-interface {v2, v3, v4}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result v4
+
+    goto :goto_1
+
+    .line 229
+    :goto_2
+    invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v1
+
+    invoke-interface {v1, v3, v4}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v1
+
+    const/4 v2, 0x1
+
+    invoke-interface {v1, v0, v2}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 230
+    goto :goto_3
+
+    .line 231
+    :cond_2
+    invoke-interface {v2, v3, v4}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result v4
+
+    .line 233
+    :goto_3
+    sput v4, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
+
+    .line 234
+    if-nez v4, :cond_3
+
+    .line 235
+    sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinHz:I
+
+    sget v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinModeId:I
+
+    invoke-static {p0, v0, v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyRefreshRateNow(Landroid/app/Activity;II)V
+
+    goto :goto_4
+
+    .line 237
+    :cond_3
+    invoke-static {p0, v4}, Lcom/reactnativecommunity/webview/NMDisplayController;->findModeIdForRate(Landroid/app/Activity;I)I
+
+    move-result v0
+
+    .line 238
+    if-eqz v0, :cond_4
 
     .line 239
-    :try_start_1
-    invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDisplayController;->installAssistiveObserver(Landroid/app/Activity;)V
+    invoke-static {p0, v4, v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyRefreshRateNow(Landroid/app/Activity;II)V
 
-    .line 240
-    invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDisplayController;->syncAssistiveButton(Landroid/app/Activity;)V
+    goto :goto_4
 
     .line 241
+    :cond_4
+    sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinHz:I
+
+    sget v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinModeId:I
+
+    invoke-static {p0, v0, v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyRefreshRateNow(Landroid/app/Activity;II)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    goto :goto_4
+
+    .line 244
+    :catchall_1
+    move-exception v0
+
+    :goto_4
+    nop
+
+    .line 247
+    :try_start_3
+    invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDisplayController;->installAssistiveObserver(Landroid/app/Activity;)V
+
+    .line 248
+    invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDisplayController;->syncAssistiveButton(Landroid/app/Activity;)V
+
+    .line 249
     sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     new-instance v1, Lcom/reactnativecommunity/webview/NMDisplayController$2;
@@ -708,7 +758,7 @@
 
     invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    .line 245
+    .line 253
     sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     new-instance v1, Lcom/reactnativecommunity/webview/NMDisplayController$3;
@@ -719,7 +769,7 @@
 
     invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    .line 249
+    .line 257
     sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     new-instance v1, Lcom/reactnativecommunity/webview/NMDisplayController$4;
@@ -729,35 +779,35 @@
     const-wide/16 v2, 0xbb8
 
     invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_2
 
-    goto :goto_1
+    goto :goto_5
 
-    .line 253
-    :catchall_1
+    .line 261
+    :catchall_2
     move-exception v0
 
-    :goto_1
+    :goto_5
     nop
 
-    .line 256
-    :try_start_2
+    .line 264
+    :try_start_4
     invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDisplayController;->showIntroOverlay(Landroid/app/Activity;)V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_3
 
-    .line 257
-    :goto_2
-    goto :goto_3
+    .line 265
+    :goto_6
+    goto :goto_7
 
-    :catchall_2
+    :catchall_3
     move-exception p0
 
-    goto :goto_2
+    goto :goto_6
 
-    .line 258
-    :goto_3
+    .line 266
+    :goto_7
     return-void
 .end method
 
@@ -784,32 +834,32 @@
 .method public static dismissIntroOverlay(Landroid/app/Activity;Landroid/webkit/WebView;)V
     .locals 1
 
-    .line 630
+    .line 656
     if-nez p1, :cond_0
 
     return-void
 
-    .line 631
+    .line 657
     :cond_0
     new-instance v0, Lcom/reactnativecommunity/webview/NMDisplayController$9;
 
     invoke-direct {v0, p1}, Lcom/reactnativecommunity/webview/NMDisplayController$9;-><init>(Landroid/webkit/WebView;)V
 
-    .line 674
+    .line 700
     if-eqz p0, :cond_1
 
-    .line 675
+    .line 701
     invoke-virtual {p0, v0}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
     goto :goto_0
 
-    .line 677
+    .line 703
     :cond_1
     sget-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     invoke-virtual {p0, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 679
+    .line 705
     :goto_0
     return-void
 .end method
@@ -1049,17 +1099,42 @@
     return v0
 .end method
 
+.method public static getActivity()Landroid/app/Activity;
+    .locals 1
+
+    .line 365
+    sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sActivityRef:Ljava/lang/ref/WeakReference;
+
+    if-eqz v0, :cond_0
+
+    sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sActivityRef:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {v0}, Ljava/lang/ref/WeakReference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/app/Activity;
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return-object v0
+.end method
+
 .method public static getPreferredRefreshRate(Landroid/app/Activity;)I
     .locals 2
 
-    .line 294
+    .line 302
     if-nez p0, :cond_0
 
     sget p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
 
     return p0
 
-    .line 296
+    .line 304
     :cond_0
     :try_start_0
     const-string v0, "NetMirrorSettings"
@@ -1070,7 +1145,7 @@
 
     move-result-object p0
 
-    .line 297
+    .line 305
     const-string v0, "display_refresh_rate"
 
     const/16 v1, 0x5a
@@ -1079,28 +1154,53 @@
 
     move-result p0
 
-    .line 298
+    .line 306
     sput p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 299
+    .line 307
     return p0
 
-    .line 300
+    .line 308
     :catchall_0
     move-exception p0
 
-    .line 301
+    .line 309
     sget p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
 
     return p0
 .end method
 
+.method public static getWebView()Landroid/webkit/WebView;
+    .locals 1
+
+    .line 361
+    sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sWebViewRef:Ljava/lang/ref/WeakReference;
+
+    if-eqz v0, :cond_0
+
+    sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sWebViewRef:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {v0}, Ljava/lang/ref/WeakReference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/webkit/WebView;
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return-object v0
+.end method
+
 .method public static installAssistiveObserver(Landroid/app/Activity;)V
     .locals 2
 
-    .line 682
+    .line 708
     if-eqz p0, :cond_4
 
     sget-boolean v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sAssistiveListenerAttached:Z
@@ -1109,36 +1209,36 @@
 
     goto :goto_1
 
-    .line 684
+    .line 710
     :cond_0
     :try_start_0
     invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
 
     move-result-object v0
 
-    .line 685
+    .line 711
     if-nez v0, :cond_1
 
     return-void
 
-    .line 686
+    .line 712
     :cond_1
     invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 
     move-result-object v0
 
-    .line 687
+    .line 713
     if-nez v0, :cond_2
 
     return-void
 
-    .line 688
+    .line 714
     :cond_2
     invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
 
     move-result-object v0
 
-    .line 689
+    .line 715
     if-eqz v0, :cond_3
 
     invoke-virtual {v0}, Landroid/view/ViewTreeObserver;->isAlive()Z
@@ -1147,12 +1247,12 @@
 
     if-eqz v1, :cond_3
 
-    .line 690
+    .line 716
     const/4 v1, 0x1
 
     sput-boolean v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sAssistiveListenerAttached:Z
 
-    .line 691
+    .line 717
     new-instance v1, Lcom/reactnativecommunity/webview/NMDisplayController$10;
 
     invoke-direct {v1, p0}, Lcom/reactnativecommunity/webview/NMDisplayController$10;-><init>(Landroid/app/Activity;)V
@@ -1163,7 +1263,7 @@
 
     goto :goto_0
 
-    .line 701
+    .line 727
     :catchall_0
     move-exception p0
 
@@ -1171,10 +1271,10 @@
     :goto_0
     nop
 
-    .line 702
+    .line 728
     return-void
 
-    .line 682
+    .line 708
     :cond_4
     :goto_1
     return-void
@@ -1183,14 +1283,14 @@
 .method public static isAssistiveButtonEnabled(Landroid/content/Context;)Z
     .locals 2
 
-    .line 461
+    .line 487
     const/4 v0, 0x0
 
     if-nez p0, :cond_0
 
     return v0
 
-    .line 463
+    .line 489
     :cond_0
     :try_start_0
     const-string v1, "NetMirrorSettings"
@@ -1199,7 +1299,7 @@
 
     move-result-object p0
 
-    .line 464
+    .line 490
     const-string v1, "assistive_s_button"
 
     invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
@@ -1210,67 +1310,83 @@
 
     return p0
 
-    .line 465
+    .line 491
     :catchall_0
     move-exception p0
 
-    .line 466
+    .line 492
     return v0
 .end method
 
 .method public static onAppDestroy(Landroid/app/Activity;)V
     .locals 4
 
-    .line 415
+    .line 438
     :try_start_0
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->closeIfOpen()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 439
+    :goto_0
+    goto :goto_1
+
+    :catchall_0
+    move-exception v0
+
+    goto :goto_0
+
+    .line 441
+    :goto_1
+    :try_start_1
     invoke-static {}, Landroid/webkit/CookieManager;->getInstance()Landroid/webkit/CookieManager;
 
     move-result-object v0
 
-    .line 416
+    .line 442
     if-eqz v0, :cond_0
 
     invoke-virtual {v0}, Landroid/webkit/CookieManager;->flush()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    goto :goto_0
+    goto :goto_2
 
-    .line 417
-    :catchall_0
+    .line 443
+    :catchall_1
     move-exception v0
 
     :cond_0
-    :goto_0
+    :goto_2
     nop
 
-    .line 419
+    .line 445
     const/4 v0, 0x0
 
-    :try_start_1
+    :try_start_2
     sget-object v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     invoke-virtual {v1, v0}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
 
-    .line 420
+    .line 446
     sput-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
-    .line 421
+    .line 447
     sput-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroTimeoutRunnable:Ljava/lang/Runnable;
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
-    goto :goto_1
+    goto :goto_3
 
-    .line 422
-    :catchall_1
+    .line 448
+    :catchall_2
     move-exception v1
 
-    :goto_1
+    :goto_3
     nop
 
-    .line 424
-    :try_start_2
+    .line 450
+    :try_start_3
     sget-object v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroWebViewRef:Ljava/lang/ref/WeakReference;
 
     if-eqz v1, :cond_1
@@ -1282,119 +1398,119 @@
     move-result-object v1
 
     check-cast v1, Landroid/webkit/WebView;
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_5
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_6
 
-    goto :goto_2
+    goto :goto_4
 
     :cond_1
     move-object v1, v0
 
-    .line 425
-    :goto_2
+    .line 451
+    :goto_4
     if-eqz v1, :cond_3
 
-    .line 427
-    :try_start_3
+    .line 453
+    :try_start_4
     invoke-virtual {v1}, Landroid/webkit/WebView;->getParent()Landroid/view/ViewParent;
 
     move-result-object v2
 
-    .line 428
+    .line 454
     instance-of v3, v2, Landroid/view/ViewGroup;
 
     if-eqz v3, :cond_2
 
-    .line 429
+    .line 455
     check-cast v2, Landroid/view/ViewGroup;
 
     invoke-virtual {v2, v1}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_2
-
-    goto :goto_3
-
-    .line 431
-    :catchall_2
-    move-exception v2
-
-    :cond_2
-    :goto_3
-    nop
-
-    .line 432
-    :try_start_4
-    invoke-virtual {v1}, Landroid/webkit/WebView;->stopLoading()V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_3
 
-    goto :goto_4
+    goto :goto_5
 
+    .line 457
     :catchall_3
     move-exception v2
 
-    .line 433
-    :goto_4
+    :cond_2
+    :goto_5
+    nop
+
+    .line 458
     :try_start_5
-    invoke-virtual {v1}, Landroid/webkit/WebView;->destroy()V
+    invoke-virtual {v1}, Landroid/webkit/WebView;->stopLoading()V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_4
 
-    goto :goto_5
+    goto :goto_6
 
     :catchall_4
-    move-exception v1
+    move-exception v2
 
-    .line 435
-    :cond_3
-    :goto_5
+    .line 459
+    :goto_6
     :try_start_6
-    sput-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroWebViewRef:Ljava/lang/ref/WeakReference;
+    invoke-virtual {v1}, Landroid/webkit/WebView;->destroy()V
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_5
 
-    goto :goto_6
+    goto :goto_7
 
-    .line 436
     :catchall_5
     move-exception v1
 
-    :goto_6
+    .line 461
+    :cond_3
+    :goto_7
+    :try_start_7
+    sput-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroWebViewRef:Ljava/lang/ref/WeakReference;
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_6
+
+    goto :goto_8
+
+    .line 462
+    :catchall_6
+    move-exception v1
+
+    :goto_8
     nop
 
-    .line 438
+    .line 464
     if-eqz p0, :cond_5
 
-    :try_start_7
+    :try_start_8
     invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
 
     move-result p0
 
     if-eqz p0, :cond_4
 
-    goto :goto_7
+    goto :goto_9
 
     :cond_4
     const/4 p0, 0x0
 
-    goto :goto_8
+    goto :goto_a
 
-    .line 457
-    :catchall_6
+    .line 483
+    :catchall_7
     move-exception p0
 
-    goto :goto_e
+    goto :goto_10
 
-    .line 438
+    .line 464
     :cond_5
-    :goto_7
+    :goto_9
     const/4 p0, 0x1
 
-    .line 439
-    :goto_8
+    .line 465
+    :goto_a
     if-eqz p0, :cond_8
 
-    .line 440
+    .line 466
     sget-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sWebViewRef:Ljava/lang/ref/WeakReference;
 
     if-eqz p0, :cond_6
@@ -1406,72 +1522,72 @@
     move-result-object p0
 
     check-cast p0, Landroid/webkit/WebView;
-    :try_end_7
-    .catchall {:try_start_7 .. :try_end_7} :catchall_6
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_7
 
-    goto :goto_9
+    goto :goto_b
 
     :cond_6
     move-object p0, v0
 
-    .line 441
-    :goto_9
+    .line 467
+    :goto_b
     if-eqz p0, :cond_7
 
-    .line 442
-    :try_start_8
-    invoke-virtual {p0}, Landroid/webkit/WebView;->stopLoading()V
-    :try_end_8
-    .catchall {:try_start_8 .. :try_end_8} :catchall_7
-
-    goto :goto_a
-
-    :catchall_7
-    move-exception v1
-
-    .line 443
-    :goto_a
+    .line 468
     :try_start_9
-    invoke-virtual {p0}, Landroid/webkit/WebView;->onPause()V
+    invoke-virtual {p0}, Landroid/webkit/WebView;->stopLoading()V
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_8
 
-    goto :goto_b
+    goto :goto_c
 
     :catchall_8
     move-exception v1
 
-    .line 444
-    :goto_b
+    .line 469
+    :goto_c
     :try_start_a
-    invoke-virtual {p0}, Landroid/webkit/WebView;->pauseTimers()V
+    invoke-virtual {p0}, Landroid/webkit/WebView;->onPause()V
     :try_end_a
     .catchall {:try_start_a .. :try_end_a} :catchall_9
 
-    goto :goto_c
+    goto :goto_d
 
     :catchall_9
     move-exception v1
 
-    .line 445
-    :goto_c
+    .line 470
+    :goto_d
     :try_start_b
-    invoke-virtual {p0}, Landroid/webkit/WebView;->destroy()V
+    invoke-virtual {p0}, Landroid/webkit/WebView;->pauseTimers()V
     :try_end_b
     .catchall {:try_start_b .. :try_end_b} :catchall_a
 
-    goto :goto_d
+    goto :goto_e
 
     :catchall_a
+    move-exception v1
+
+    .line 471
+    :goto_e
+    :try_start_c
+    invoke-virtual {p0}, Landroid/webkit/WebView;->destroy()V
+    :try_end_c
+    .catchall {:try_start_c .. :try_end_c} :catchall_b
+
+    goto :goto_f
+
+    :catchall_b
     move-exception p0
 
-    .line 447
+    .line 473
     :cond_7
-    :goto_d
-    :try_start_c
+    :goto_f
+    :try_start_d
     sput-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sWebViewRef:Ljava/lang/ref/WeakReference;
 
-    .line 448
+    .line 474
     sget-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     new-instance v0, Lcom/reactnativecommunity/webview/NMDisplayController$6;
@@ -1481,28 +1597,28 @@
     const-wide/16 v1, 0x96
 
     invoke-virtual {p0, v0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-    :try_end_c
-    .catchall {:try_start_c .. :try_end_c} :catchall_6
+    :try_end_d
+    .catchall {:try_start_d .. :try_end_d} :catchall_7
 
-    .line 457
+    .line 483
     :cond_8
-    :goto_e
+    :goto_10
     nop
 
-    .line 458
+    .line 484
     return-void
 .end method
 
 .method public static onAppPause(Landroid/app/Activity;)V
     .locals 2
 
-    .line 347
+    .line 370
     :try_start_0
     invoke-static {}, Landroid/webkit/CookieManager;->getInstance()Landroid/webkit/CookieManager;
 
     move-result-object p0
 
-    .line 348
+    .line 371
     if-eqz p0, :cond_0
 
     invoke-virtual {p0}, Landroid/webkit/CookieManager;->flush()V
@@ -1511,7 +1627,7 @@
 
     goto :goto_0
 
-    .line 349
+    .line 372
     :catchall_0
     move-exception p0
 
@@ -1519,13 +1635,13 @@
     :goto_0
     nop
 
-    .line 351
+    .line 374
     :try_start_1
     sget-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
     if-eqz p0, :cond_1
 
-    .line 352
+    .line 375
     sget-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
@@ -1536,7 +1652,7 @@
 
     goto :goto_1
 
-    .line 354
+    .line 377
     :catchall_1
     move-exception p0
 
@@ -1544,7 +1660,7 @@
     :goto_1
     nop
 
-    .line 356
+    .line 379
     :try_start_2
     sget-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sWebViewRef:Ljava/lang/ref/WeakReference;
 
@@ -1567,11 +1683,11 @@
     :cond_2
     move-object p0, v0
 
-    .line 357
+    .line 380
     :goto_2
     if-eqz p0, :cond_3
 
-    .line 359
+    .line 382
     :try_start_3
     const-string v1, "try{document.querySelectorAll(\'video,audio\').forEach(function(m){m.pause();});}catch(e){}"
 
@@ -1581,25 +1697,25 @@
 
     goto :goto_3
 
-    .line 360
+    .line 383
     :catchall_2
     move-exception v0
 
     :goto_3
     nop
 
-    .line 361
+    .line 384
     :try_start_4
     invoke-virtual {p0}, Landroid/webkit/WebView;->onPause()V
 
-    .line 362
+    .line 385
     invoke-virtual {p0}, Landroid/webkit/WebView;->pauseTimers()V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_3
 
     goto :goto_4
 
-    .line 364
+    .line 387
     :catchall_3
     move-exception p0
 
@@ -1607,24 +1723,24 @@
     :goto_4
     nop
 
-    .line 365
+    .line 388
     return-void
 .end method
 
 .method public static onAppResume(Landroid/app/Activity;)V
     .locals 2
 
-    .line 368
+    .line 391
     if-eqz p0, :cond_0
 
-    .line 369
+    .line 392
     new-instance v0, Ljava/lang/ref/WeakReference;
 
     invoke-direct {v0, p0}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
     sput-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sActivityRef:Ljava/lang/ref/WeakReference;
 
-    .line 372
+    .line 395
     :cond_0
     :try_start_0
     sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sWebViewRef:Ljava/lang/ref/WeakReference;
@@ -1644,21 +1760,21 @@
     :cond_1
     const/4 v0, 0x0
 
-    .line 373
+    .line 396
     :goto_0
     if-eqz v0, :cond_2
 
-    .line 374
+    .line 397
     invoke-virtual {v0}, Landroid/webkit/WebView;->onResume()V
 
-    .line 375
+    .line 398
     invoke-virtual {v0}, Landroid/webkit/WebView;->resumeTimers()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     goto :goto_1
 
-    .line 377
+    .line 400
     :catchall_0
     move-exception v0
 
@@ -1666,19 +1782,19 @@
     :goto_1
     nop
 
-    .line 379
+    .line 402
     if-eqz p0, :cond_5
 
-    .line 380
+    .line 403
     :try_start_1
     invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDisplayController;->probeDisplayModes(Landroid/app/Activity;)V
 
-    .line 381
+    .line 404
     sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
 
     if-nez v0, :cond_3
 
-    .line 382
+    .line 405
     sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinHz:I
 
     sget v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinModeId:I
@@ -1687,7 +1803,7 @@
 
     goto :goto_2
 
-    .line 384
+    .line 407
     :cond_3
     sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
 
@@ -1695,17 +1811,17 @@
 
     move-result v0
 
-    .line 385
+    .line 408
     if-eqz v0, :cond_4
 
-    .line 386
+    .line 409
     sget v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
 
     invoke-static {p0, v1, v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyRefreshRateNow(Landroid/app/Activity;II)V
 
     goto :goto_2
 
-    .line 388
+    .line 411
     :cond_4
     sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sMinHz:I
 
@@ -1713,7 +1829,7 @@
 
     invoke-static {p0, v0, v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyRefreshRateNow(Landroid/app/Activity;II)V
 
-    .line 391
+    .line 414
     :goto_2
     invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDisplayController;->syncAssistiveButton(Landroid/app/Activity;)V
     :try_end_1
@@ -1721,7 +1837,7 @@
 
     goto :goto_3
 
-    .line 393
+    .line 416
     :catchall_1
     move-exception p0
 
@@ -1729,33 +1845,33 @@
     :goto_3
     nop
 
-    .line 394
+    .line 417
     return-void
 .end method
 
 .method public static onAppStop(Landroid/app/Activity;)V
     .locals 1
 
-    .line 398
+    .line 421
     :try_start_0
     sget-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
     if-eqz p0, :cond_0
 
-    .line 399
+    .line 422
     sget-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
     invoke-virtual {p0, v0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
-    .line 401
+    .line 424
     :cond_0
     invoke-static {}, Landroid/webkit/CookieManager;->getInstance()Landroid/webkit/CookieManager;
 
     move-result-object p0
 
-    .line 402
+    .line 425
     if-eqz p0, :cond_1
 
     invoke-virtual {p0}, Landroid/webkit/CookieManager;->flush()V
@@ -1764,7 +1880,7 @@
 
     goto :goto_0
 
-    .line 403
+    .line 426
     :catchall_0
     move-exception p0
 
@@ -1772,7 +1888,7 @@
     :goto_0
     nop
 
-    .line 405
+    .line 428
     :try_start_1
     sget-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sWebViewRef:Ljava/lang/ref/WeakReference;
 
@@ -1791,21 +1907,21 @@
     :cond_2
     const/4 p0, 0x0
 
-    .line 406
+    .line 429
     :goto_1
     if-eqz p0, :cond_3
 
-    .line 407
+    .line 430
     invoke-virtual {p0}, Landroid/webkit/WebView;->onPause()V
 
-    .line 408
+    .line 431
     invoke-virtual {p0}, Landroid/webkit/WebView;->pauseTimers()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
     goto :goto_2
 
-    .line 410
+    .line 433
     :catchall_1
     move-exception p0
 
@@ -1813,21 +1929,21 @@
     :goto_2
     nop
 
-    .line 411
+    .line 434
     return-void
 .end method
 
 .method public static onUserTouch(Landroid/app/Activity;Landroid/view/MotionEvent;)V
     .locals 2
 
-    .line 321
+    .line 329
     if-eqz p0, :cond_5
 
     if-nez p1, :cond_0
 
     goto :goto_1
 
-    .line 322
+    .line 330
     :cond_0
     sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
 
@@ -1835,27 +1951,27 @@
 
     return-void
 
-    .line 324
+    .line 332
     :cond_1
     :try_start_0
     sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
     if-eqz v0, :cond_2
 
-    .line 325
+    .line 333
     sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     sget-object v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
-    .line 327
+    .line 335
     :cond_2
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionMasked()I
 
     move-result p1
 
-    .line 328
+    .line 336
     if-eqz p1, :cond_3
 
     const/4 v0, 0x2
@@ -1866,7 +1982,7 @@
 
     if-ne p1, v0, :cond_4
 
-    .line 331
+    .line 339
     :cond_3
     sget p1, Lcom/reactnativecommunity/webview/NMDisplayController;->sCurrentAppliedHz:I
 
@@ -1874,14 +1990,14 @@
 
     if-eq p1, v0, :cond_4
 
-    .line 332
+    .line 340
     sget p1, Lcom/reactnativecommunity/webview/NMDisplayController;->sMaxHz:I
 
     sget v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sMaxModeId:I
 
     invoke-static {p0, p1, v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyRefreshRateNow(Landroid/app/Activity;II)V
 
-    .line 335
+    .line 343
     :cond_4
     invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDisplayController;->scheduleIdleDrop(Landroid/app/Activity;)V
     :try_end_0
@@ -1889,17 +2005,17 @@
 
     goto :goto_0
 
-    .line 336
+    .line 344
     :catchall_0
     move-exception p0
 
     :goto_0
     nop
 
-    .line 337
+    .line 345
     return-void
 
-    .line 321
+    .line 329
     :cond_5
     :goto_1
     return-void
@@ -2405,39 +2521,107 @@
 .end method
 
 .method public static registerWebView(Landroid/webkit/WebView;)V
-    .locals 1
+    .locals 3
 
-    .line 340
-    if-eqz p0, :cond_0
+    .line 348
+    if-eqz p0, :cond_3
 
-    .line 341
+    .line 349
     new-instance v0, Ljava/lang/ref/WeakReference;
 
     invoke-direct {v0, p0}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
     sput-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sWebViewRef:Ljava/lang/ref/WeakReference;
 
-    .line 343
+    .line 351
+    :try_start_0
+    invoke-virtual {p0}, Landroid/webkit/WebView;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    .line 352
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsStore;->load(Landroid/content/Context;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
+
+    move-result-object v0
+
+    .line 353
+    iget-boolean v1, v0, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->followSystem:Z
+
+    if-nez v1, :cond_0
+
+    const-string v1, "light"
+
+    iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->theme:Ljava/lang/String;
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
     :cond_0
+    const/4 v1, 0x0
+
+    .line 354
+    :goto_0
+    if-eqz v1, :cond_1
+
+    const v0, -0xb0a09
+
+    goto :goto_1
+
+    :cond_1
+    iget-boolean v0, v0, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->amoled:Z
+
+    if-eqz v0, :cond_2
+
+    const/high16 v0, -0x1000000
+
+    goto :goto_1
+
+    :cond_2
+    const v0, -0xededec
+
+    .line 355
+    :goto_1
+    invoke-virtual {p0, v0}, Landroid/webkit/WebView;->setBackgroundColor(I)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_2
+
+    .line 356
+    :catchall_0
+    move-exception p0
+
+    :goto_2
+    nop
+
+    .line 358
+    :cond_3
     return-void
 .end method
 
 .method private static scheduleIdleDrop(Landroid/app/Activity;)V
     .locals 3
 
-    .line 306
+    .line 314
     sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
     if-eqz v0, :cond_0
 
-    .line 307
+    .line 315
     sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     sget-object v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
-    .line 309
+    .line 317
     :cond_0
     new-instance v0, Lcom/reactnativecommunity/webview/NMDisplayController$5;
 
@@ -2445,7 +2629,7 @@
 
     sput-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
-    .line 317
+    .line 325
     sget-object p0, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     sget-object v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
@@ -2454,19 +2638,19 @@
 
     invoke-virtual {p0, v0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    .line 318
+    .line 326
     return-void
 .end method
 
 .method public static setAssistiveButtonEnabled(Landroid/app/Activity;Z)V
     .locals 2
 
-    .line 471
+    .line 497
     if-nez p0, :cond_0
 
     return-void
 
-    .line 473
+    .line 499
     :cond_0
     :try_start_0
     const-string v0, "NetMirrorSettings"
@@ -2477,7 +2661,7 @@
 
     move-result-object v0
 
-    .line 474
+    .line 500
     invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object v0
@@ -2494,31 +2678,31 @@
 
     goto :goto_0
 
-    .line 475
+    .line 501
     :catchall_0
     move-exception p1
 
     :goto_0
     nop
 
-    .line 476
+    .line 502
     invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDisplayController;->syncAssistiveButton(Landroid/app/Activity;)V
 
-    .line 477
+    .line 503
     return-void
 .end method
 
 .method public static setUserRefreshRate(Landroid/app/Activity;I)Z
     .locals 7
 
-    .line 261
+    .line 269
     const/4 v0, 0x0
 
     if-nez p0, :cond_0
 
     return v0
 
-    .line 262
+    .line 270
     :cond_0
     new-instance v1, Ljava/lang/ref/WeakReference;
 
@@ -2526,10 +2710,10 @@
 
     sput-object v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sActivityRef:Ljava/lang/ref/WeakReference;
 
-    .line 263
+    .line 271
     invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDisplayController;->probeDisplayModes(Landroid/app/Activity;)V
 
-    .line 265
+    .line 273
     :try_start_0
     const-string v1, "NetMirrorSettings"
 
@@ -2539,27 +2723,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 266
+    .line 274
     const/4 v2, 0x1
 
     const-string v3, "display_refresh_rate"
 
     if-nez p1, :cond_2
 
-    .line 267
+    .line 275
     :try_start_1
     sget-object p1, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
     if-eqz p1, :cond_1
 
-    .line 268
+    .line 276
     sget-object p1, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     sget-object v4, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
     invoke-virtual {p1, v4}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
-    .line 270
+    .line 278
     :cond_1
     invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
@@ -2571,52 +2755,52 @@
 
     invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 271
+    .line 279
     sput v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
 
-    .line 272
+    .line 280
     sget p1, Lcom/reactnativecommunity/webview/NMDisplayController;->sMaxHz:I
 
     sget v1, Lcom/reactnativecommunity/webview/NMDisplayController;->sMaxModeId:I
 
     invoke-static {p0, p1, v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyRefreshRateNow(Landroid/app/Activity;II)V
 
-    .line 273
+    .line 281
     invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDisplayController;->scheduleIdleDrop(Landroid/app/Activity;)V
 
-    .line 274
+    .line 282
     return v2
 
-    .line 277
+    .line 285
     :cond_2
     invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMDisplayController;->findModeIdForRate(Landroid/app/Activity;I)I
 
     move-result v4
 
-    .line 278
+    .line 286
     if-nez v4, :cond_3
 
     const/16 v5, 0x3c
 
     if-le p1, v5, :cond_3
 
-    .line 279
+    .line 287
     return v0
 
-    .line 281
+    .line 289
     :cond_3
     sget-object v5, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
     if-eqz v5, :cond_4
 
-    .line 282
+    .line 290
     sget-object v5, Lcom/reactnativecommunity/webview/NMDisplayController;->sHandler:Landroid/os/Handler;
 
     sget-object v6, Lcom/reactnativecommunity/webview/NMDisplayController;->sIdleRunnable:Ljava/lang/Runnable;
 
     invoke-virtual {v5, v6}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
-    .line 284
+    .line 292
     :cond_4
     invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
@@ -2628,29 +2812,29 @@
 
     invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 285
+    .line 293
     sput p1, Lcom/reactnativecommunity/webview/NMDisplayController;->sPreferredRate:I
 
-    .line 286
+    .line 294
     invoke-static {p0, p1, v4}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyRefreshRateNow(Landroid/app/Activity;II)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 287
+    .line 295
     return v2
 
-    .line 288
+    .line 296
     :catchall_0
     move-exception p0
 
-    .line 289
+    .line 297
     return v0
 .end method
 
 .method public static showIntroOverlay(Landroid/app/Activity;)V
     .locals 1
 
-    .line 575
+    .line 601
     if-eqz p0, :cond_1
 
     sget-boolean v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroShownThisProcess:Z
@@ -2659,23 +2843,23 @@
 
     goto :goto_0
 
-    .line 576
+    .line 602
     :cond_0
     const/4 v0, 0x1
 
     sput-boolean v0, Lcom/reactnativecommunity/webview/NMDisplayController;->sIntroShownThisProcess:Z
 
-    .line 577
+    .line 603
     new-instance v0, Lcom/reactnativecommunity/webview/NMDisplayController$8;
 
     invoke-direct {v0, p0}, Lcom/reactnativecommunity/webview/NMDisplayController$8;-><init>(Landroid/app/Activity;)V
 
     invoke-virtual {p0, v0}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
-    .line 627
+    .line 653
     return-void
 
-    .line 575
+    .line 601
     :cond_1
     :goto_0
     return-void
@@ -2684,12 +2868,12 @@
 .method public static syncAssistiveButton(Landroid/app/Activity;)V
     .locals 1
 
-    .line 488
+    .line 514
     if-nez p0, :cond_0
 
     return-void
 
-    .line 489
+    .line 515
     :cond_0
     new-instance v0, Lcom/reactnativecommunity/webview/NMDisplayController$7;
 
@@ -2697,6 +2881,6 @@
 
     invoke-virtual {p0, v0}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
-    .line 528
+    .line 554
     return-void
 .end method

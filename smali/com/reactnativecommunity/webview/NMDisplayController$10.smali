@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 691
+    .line 717
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDisplayController$10;->val$activity:Landroid/app/Activity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,13 +43,13 @@
 .method public onGlobalLayout()V
     .locals 6
 
-    .line 694
+    .line 720
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
-    .line 695
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$1000()J
+    .line 721
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfgetsLastAssistiveSyncMs()J
 
     move-result-wide v2
 
@@ -63,15 +63,15 @@
 
     return-void
 
-    .line 696
+    .line 722
     :cond_0
-    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$1002(J)J
+    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfputsLastAssistiveSyncMs(J)V
 
-    .line 697
+    .line 723
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$10;->val$activity:Landroid/app/Activity;
 
     invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->syncAssistiveButton(Landroid/app/Activity;)V
 
-    .line 698
+    .line 724
     return-void
 .end method

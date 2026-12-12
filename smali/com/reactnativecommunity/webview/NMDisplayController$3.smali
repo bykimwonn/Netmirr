@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 245
+    .line 253
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDisplayController$3;->val$activity:Landroid/app/Activity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,7 +43,7 @@
 .method public run()V
     .locals 1
 
-    .line 247
+    .line 255
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$3;->val$activity:Landroid/app/Activity;
 
     invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->syncAssistiveButton(Landroid/app/Activity;)V

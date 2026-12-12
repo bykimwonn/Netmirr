@@ -115,7 +115,7 @@
     .line 211
     iget v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$1;->val$targetHz:I
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$002(I)I
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfputsCurrentAppliedHz(I)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/reactnativecommunity/webview/NMDownloadManager;->launchWorker(Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;)V
+    value = Lcom/reactnativecommunity/webview/NMDownloadManager;->resumeDownload(Ljava/lang/String;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,15 +18,11 @@
 
 
 # instance fields
-.field final synthetic val$ctrl:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
-
-.field final synthetic val$id:Ljava/lang/String;
-
-.field final synthetic val$waitForPrev:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
+.field final synthetic val$msg:Ljava/lang/String;
 
 
 # direct methods
-.method constructor <init>(Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;Ljava/lang/String;)V
+.method constructor <init>(Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -34,12 +30,8 @@
         }
     .end annotation
 
-    .line 733
-    iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$waitForPrev:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
-
-    iput-object p2, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$ctrl:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
-
-    iput-object p3, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$id:Ljava/lang/String;
+    .line 702
+    iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$msg:Ljava/lang/String;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -51,110 +43,21 @@
 .method public run()V
     .locals 3
 
-    .line 736
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$waitForPrev:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$waitForPrev:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
-
-    iget-object v0, v0, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->workerThread:Ljava/lang/Thread;
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$waitForPrev:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
-
-    iget-object v0, v0, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->workerThread:Ljava/lang/Thread;
-
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
-
-    move-result-object v1
-
-    if-eq v0, v1, :cond_0
-
-    .line 738
-    :try_start_0
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$waitForPrev:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
-
-    iget-object v0, v0, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    const/4 v1, 0x1
-
-    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
-
-    .line 739
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$waitForPrev:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
-
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$400(Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;)V
-
-    .line 740
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$waitForPrev:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
-
-    iget-object v0, v0, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->workerThread:Ljava/lang/Thread;
-
-    const-wide/16 v1, 0x5dc
-
-    invoke-virtual {v0, v1, v2}, Ljava/lang/Thread;->join(J)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    goto :goto_0
-
-    .line 741
-    :catchall_0
-    move-exception v0
-
-    :goto_0
-    nop
-
-    .line 743
-    :cond_0
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$ctrl:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
-
-    iget-object v0, v0, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    move-result v0
-
-    if-nez v0, :cond_2
-
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$ctrl:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
-
-    iget-object v0, v0, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->canceled:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    goto :goto_1
-
-    .line 747
-    :cond_1
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$id:Ljava/lang/String;
-
-    iget-object v1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$ctrl:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
-
-    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$600(Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;)V
-
-    .line 748
-    return-void
-
-    .line 744
-    :cond_2
-    :goto_1
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$500()Ljava/util/concurrent/ConcurrentHashMap;
+    .line 705
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsContext()Landroid/content/Context;
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$id:Ljava/lang/String;
+    iget-object v1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$msg:Ljava/lang/String;
 
-    iget-object v2, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$4;->val$ctrl:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
+    const/4 v2, 0x0
 
-    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1, v2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
 
-    .line 745
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/widget/Toast;->show()V
+
+    .line 706
     return-void
 .end method

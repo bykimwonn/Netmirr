@@ -151,12 +151,12 @@
     move-result-object v7
 
     .line 104
-    invoke-static {v2, v5}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$000(Lorg/json/JSONObject;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v5}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smextractApkDownloadUrl(Lorg/json/JSONObject;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
 
     .line 105
-    invoke-static {v2}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$100(Lorg/json/JSONObject;)J
+    invoke-static {v2}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smextractApkSize(Lorg/json/JSONObject;)J
 
     move-result-wide v9
 
@@ -167,7 +167,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, v4, v5, v6, v7}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$200(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v4, v5, v6, v7}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smpostUpdateNotification(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 108
     iget-object v3, p0, Lcom/reactnativecommunity/webview/NMUpdateManager$1;->val$activity:Landroid/app/Activity;
@@ -176,7 +176,7 @@
 
     const/4 v12, 0x0
 
-    invoke-static/range {v3 .. v12}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$300(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZZ)V
+    invoke-static/range {v3 .. v12}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smmaybeShowMiniPopup(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZZ)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

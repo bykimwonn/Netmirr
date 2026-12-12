@@ -389,3 +389,44 @@
 
     return-void
 .end method
+
+.method public dispatchKeyEvent(Landroid/view/KeyEvent;)Z
+    .locals 2
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p1}, Landroid/view/KeyEvent;->getKeyCode()I
+
+    move-result v0
+
+    const/4 v1, 0x4
+
+    if-ne v0, v1, :cond_0
+
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->isOpen()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p1}, Landroid/view/KeyEvent;->getAction()I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-ne v0, v1, :cond_1
+
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->handleBackIfOpen()Z
+
+    goto :goto_0
+
+    :cond_0
+    invoke-super {p0, p1}, Ld1/s;->dispatchKeyEvent(Landroid/view/KeyEvent;)Z
+
+    move-result v1
+
+    :cond_1
+    :goto_0
+    return v1
+.end method

@@ -40,24 +40,24 @@
 .method constructor <init>(Landroid/app/Activity;Landroid/webkit/WebView;)V
     .locals 1
 
-    .line 563
+    .line 589
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 564
+    .line 590
     new-instance v0, Ljava/lang/ref/WeakReference;
 
     invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
     iput-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$NMIntroBridge;->activityRef:Ljava/lang/ref/WeakReference;
 
-    .line 565
+    .line 591
     new-instance p1, Ljava/lang/ref/WeakReference;
 
     invoke-direct {p1, p2}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDisplayController$NMIntroBridge;->overlayRef:Ljava/lang/ref/WeakReference;
 
-    .line 566
+    .line 592
     return-void
 .end method
 
@@ -68,7 +68,7 @@
     .annotation runtime Landroid/webkit/JavascriptInterface;
     .end annotation
 
-    .line 570
+    .line 596
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$NMIntroBridge;->activityRef:Ljava/lang/ref/WeakReference;
 
     invoke-virtual {v0}, Ljava/lang/ref/WeakReference;->get()Ljava/lang/Object;
@@ -87,6 +87,6 @@
 
     invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->dismissIntroOverlay(Landroid/app/Activity;Landroid/webkit/WebView;)V
 
-    .line 571
+    .line 597
     return-void
 .end method

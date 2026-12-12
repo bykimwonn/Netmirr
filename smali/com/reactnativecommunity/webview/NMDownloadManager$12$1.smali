@@ -1,11 +1,11 @@
-.class Lcom/reactnativecommunity/webview/NMDownloadManager$10$1;
+.class Lcom/reactnativecommunity/webview/NMDownloadManager$12$1;
 .super Landroid/webkit/WebViewClient;
 .source "NMDownloadManager.java"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/reactnativecommunity/webview/NMDownloadManager$10;->run()V
+    value = Lcom/reactnativecommunity/webview/NMDownloadManager$12;->run()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -15,11 +15,11 @@
 
 
 # instance fields
-.field final synthetic this$0:Lcom/reactnativecommunity/webview/NMDownloadManager$10;
+.field final synthetic this$0:Lcom/reactnativecommunity/webview/NMDownloadManager$12;
 
 
 # direct methods
-.method constructor <init>(Lcom/reactnativecommunity/webview/NMDownloadManager$10;)V
+.method constructor <init>(Lcom/reactnativecommunity/webview/NMDownloadManager$12;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -30,8 +30,8 @@
         }
     .end annotation
 
-    .line 1570
-    iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$10$1;->this$0:Lcom/reactnativecommunity/webview/NMDownloadManager$10;
+    .line 1837
+    iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$12$1;->this$0:Lcom/reactnativecommunity/webview/NMDownloadManager$12;
 
     invoke-direct {p0}, Landroid/webkit/WebViewClient;-><init>()V
 
@@ -43,10 +43,10 @@
 .method public onPageFinished(Landroid/webkit/WebView;Ljava/lang/String;)V
     .locals 4
 
-    .line 1583
+    .line 1850
     invoke-super {p0, p1, p2}, Landroid/webkit/WebViewClient;->onPageFinished(Landroid/webkit/WebView;Ljava/lang/String;)V
 
-    .line 1585
+    .line 1852
     :try_start_0
     const-string v0, "com.reactnativecommunity.webview.UIEnhancer"
 
@@ -64,7 +64,7 @@
 
     move-result-object v2
 
-    .line 1586
+    .line 1853
     invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v0
@@ -73,7 +73,7 @@
 
     move-result-object p1
 
-    .line 1587
+    .line 1854
     const/4 p2, 0x0
 
     invoke-virtual {v0, p2, p1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
@@ -82,21 +82,21 @@
 
     goto :goto_0
 
-    .line 1588
+    .line 1855
     :catchall_0
     move-exception p1
 
     :goto_0
     nop
 
-    .line 1589
+    .line 1856
     return-void
 .end method
 
 .method public shouldOverrideUrlLoading(Landroid/webkit/WebView;Ljava/lang/String;)Z
     .locals 1
 
-    .line 1573
+    .line 1840
     const/4 p1, 0x0
 
     if-eqz p2, :cond_0
@@ -111,7 +111,7 @@
 
     return p1
 
-    .line 1574
+    .line 1841
     :cond_0
     if-eqz p2, :cond_1
 
@@ -123,19 +123,19 @@
 
     if-eqz p2, :cond_1
 
-    .line 1575
-    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$10$1;->this$0:Lcom/reactnativecommunity/webview/NMDownloadManager$10;
+    .line 1842
+    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$12$1;->this$0:Lcom/reactnativecommunity/webview/NMDownloadManager$12;
 
-    iget-object p1, p1, Lcom/reactnativecommunity/webview/NMDownloadManager$10;->val$act:Landroid/app/Activity;
+    iget-object p1, p1, Lcom/reactnativecommunity/webview/NMDownloadManager$12;->val$act:Landroid/app/Activity;
 
     invoke-static {p1}, Lcom/reactnativecommunity/webview/NMDownloadManager;->tryGoOnline(Landroid/app/Activity;)V
 
-    .line 1576
+    .line 1843
     const/4 p1, 0x1
 
     return p1
 
-    .line 1578
+    .line 1845
     :cond_1
     return p1
 .end method

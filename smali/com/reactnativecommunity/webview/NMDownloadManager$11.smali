@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/reactnativecommunity/webview/NMDownloadManager;->tryGoOnline(Landroid/app/Activity;)V
+    value = Lcom/reactnativecommunity/webview/NMDownloadManager;->checkLaunchOffline(Landroid/app/Activity;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 1620
+    .line 1798
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$11;->val$act:Landroid/app/Activity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -41,21 +41,31 @@
 
 # virtual methods
 .method public run()V
-    .locals 3
+    .locals 1
 
-    .line 1623
+    .line 1801
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$11;->val$act:Landroid/app/Activity;
 
-    const-string v1, "No internet connection. Connect to Wi-Fi or mobile data."
+    invoke-virtual {v0}, Landroid/app/Activity;->isFinishing()Z
 
-    const/4 v2, 0x0
+    move-result v0
 
-    invoke-static {v0, v1, v2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+    if-nez v0, :cond_0
 
-    move-result-object v0
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$11;->val$act:Landroid/app/Activity;
 
-    invoke-virtual {v0}, Landroid/widget/Toast;->show()V
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->isNetworkOnline(Landroid/content/Context;)Z
 
-    .line 1624
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    .line 1802
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$11;->val$act:Landroid/app/Activity;
+
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->showOfflineWebView(Landroid/app/Activity;)V
+
+    .line 1804
+    :cond_0
     return-void
 .end method

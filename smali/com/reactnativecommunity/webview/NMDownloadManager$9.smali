@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/reactnativecommunity/webview/NMDownloadManager;->checkLaunchOffline(Landroid/app/Activity;)V
+    value = Lcom/reactnativecommunity/webview/NMDownloadManager;->abortConn(Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,11 +18,11 @@
 
 
 # instance fields
-.field final synthetic val$act:Landroid/app/Activity;
+.field final synthetic val$snapshot:Ljava/util/List;
 
 
 # direct methods
-.method constructor <init>(Landroid/app/Activity;)V
+.method constructor <init>(Ljava/util/List;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -30,8 +30,8 @@
         }
     .end annotation
 
-    .line 1531
-    iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$9;->val$act:Landroid/app/Activity;
+    .line 1615
+    iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$9;->val$snapshot:Ljava/util/List;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -41,31 +41,44 @@
 
 # virtual methods
 .method public run()V
-    .locals 1
+    .locals 2
 
-    .line 1534
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$9;->val$act:Landroid/app/Activity;
+    .line 1618
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$9;->val$snapshot:Ljava/util/List;
 
-    invoke-virtual {v0}, Landroid/app/Activity;->isFinishing()Z
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
-    move-result v0
+    move-result-object v0
 
-    if-nez v0, :cond_0
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$9;->val$act:Landroid/app/Activity;
+    move-result v1
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->isNetworkOnline(Landroid/content/Context;)Z
+    if-eqz v1, :cond_0
 
-    move-result v0
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    if-nez v0, :cond_0
+    move-result-object v1
 
-    .line 1535
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$9;->val$act:Landroid/app/Activity;
+    check-cast v1, Ljava/net/HttpURLConnection;
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->showOfflineWebView(Landroid/app/Activity;)V
+    .line 1619
+    :try_start_0
+    invoke-virtual {v1}, Ljava/net/HttpURLConnection;->disconnect()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1537
+    goto :goto_1
+
+    :catchall_0
+    move-exception v1
+
+    .line 1620
+    :goto_1
+    goto :goto_0
+
+    .line 1621
     :cond_0
     return-void
 .end method

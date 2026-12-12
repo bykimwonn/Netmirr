@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 631
+    .line 657
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDisplayController$9;->val$targetOverlay:Landroid/webkit/WebView;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,35 +43,35 @@
 .method public run()V
     .locals 3
 
-    .line 635
+    .line 661
     const/4 v0, 0x0
 
     :try_start_0
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$800()Ljava/lang/Runnable;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfgetsIntroTimeoutRunnable()Ljava/lang/Runnable;
 
     move-result-object v1
 
     if-eqz v1, :cond_0
 
-    .line 636
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$900()Landroid/os/Handler;
+    .line 662
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfgetsHandler()Landroid/os/Handler;
 
     move-result-object v1
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$800()Ljava/lang/Runnable;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfgetsIntroTimeoutRunnable()Ljava/lang/Runnable;
 
     move-result-object v2
 
     invoke-virtual {v1, v2}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
-    .line 637
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$802(Ljava/lang/Runnable;)Ljava/lang/Runnable;
+    .line 663
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfputsIntroTimeoutRunnable(Ljava/lang/Runnable;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     goto :goto_0
 
-    .line 639
+    .line 665
     :catchall_0
     move-exception v1
 
@@ -79,15 +79,15 @@
     :goto_0
     nop
 
-    .line 641
+    .line 667
     :try_start_1
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$700()Ljava/lang/ref/WeakReference;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfgetsIntroWebViewRef()Ljava/lang/ref/WeakReference;
 
     move-result-object v1
 
     if-eqz v1, :cond_1
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$700()Ljava/lang/ref/WeakReference;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfgetsIntroWebViewRef()Ljava/lang/ref/WeakReference;
 
     move-result-object v1
 
@@ -99,10 +99,10 @@
 
     if-ne v1, v2, :cond_1
 
-    .line 642
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$702(Ljava/lang/ref/WeakReference;)Ljava/lang/ref/WeakReference;
+    .line 668
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfputsIntroWebViewRef(Ljava/lang/ref/WeakReference;)V
 
-    .line 644
+    .line 670
     :cond_1
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$9;->val$targetOverlay:Landroid/webkit/WebView;
 
@@ -114,7 +114,7 @@
 
     return-void
 
-    .line 645
+    .line 671
     :cond_2
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$9;->val$targetOverlay:Landroid/webkit/WebView;
 
@@ -122,21 +122,21 @@
 
     invoke-virtual {v0, v1}, Landroid/webkit/WebView;->setTag(Ljava/lang/Object;)V
 
-    .line 646
+    .line 672
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$9;->val$targetOverlay:Landroid/webkit/WebView;
 
     invoke-virtual {v0}, Landroid/webkit/WebView;->animate()Landroid/view/ViewPropertyAnimator;
 
     move-result-object v0
 
-    .line 647
+    .line 673
     const/4 v1, 0x0
 
     invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
 
     move-result-object v0
 
-    .line 648
+    .line 674
     const-wide/16 v1, 0x12c
 
     invoke-virtual {v0, v1, v2}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
@@ -147,24 +147,24 @@
 
     invoke-direct {v1, p0}, Lcom/reactnativecommunity/webview/NMDisplayController$9$1;-><init>(Lcom/reactnativecommunity/webview/NMDisplayController$9;)V
 
-    .line 649
+    .line 675
     invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->withEndAction(Ljava/lang/Runnable;)Landroid/view/ViewPropertyAnimator;
 
     move-result-object v0
 
-    .line 662
+    .line 688
     invoke-virtual {v0}, Landroid/view/ViewPropertyAnimator;->start()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    .line 671
+    .line 697
     goto :goto_2
 
-    .line 663
+    .line 689
     :catchall_1
     move-exception v0
 
-    .line 665
+    .line 691
     :try_start_2
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$9;->val$targetOverlay:Landroid/webkit/WebView;
 
@@ -172,19 +172,19 @@
 
     move-result-object v0
 
-    .line 666
+    .line 692
     instance-of v1, v0, Landroid/view/ViewGroup;
 
     if-eqz v1, :cond_3
 
-    .line 667
+    .line 693
     check-cast v0, Landroid/view/ViewGroup;
 
     iget-object v1, p0, Lcom/reactnativecommunity/webview/NMDisplayController$9;->val$targetOverlay:Landroid/webkit/WebView;
 
     invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
-    .line 669
+    .line 695
     :cond_3
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$9;->val$targetOverlay:Landroid/webkit/WebView;
 
@@ -194,14 +194,14 @@
 
     goto :goto_1
 
-    .line 670
+    .line 696
     :catchall_2
     move-exception v0
 
     :goto_1
     nop
 
-    .line 672
+    .line 698
     :goto_2
     return-void
 .end method

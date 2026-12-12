@@ -117,7 +117,7 @@
 
     iget-object v1, p0, Lcom/reactnativecommunity/webview/NMUpdateManager$6;->val$downloadUrl:Ljava/lang/String;
 
-    invoke-static {p1, v0, v1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$1100(Landroid/app/Activity;Ljava/io/File;Ljava/lang/String;)V
+    invoke-static {p1, v0, v1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sminstallApkFile(Landroid/app/Activity;Ljava/io/File;Ljava/lang/String;)V
 
     .line 623
     return-void
@@ -136,19 +136,19 @@
     if-eqz v1, :cond_3
 
     :cond_2
-    new-instance p1, Ljava/lang/StringBuilder;
+    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMUpdateManager$6;->val$latestTag:Ljava/lang/String;
 
-    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v1, "https://github.com/smartworldarafath/Netmirror/releases/tag/"
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v2, "https://github.com/smartworldarafath/Netmirror/releases/tag/"
 
-    move-result-object p1
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, Lcom/reactnativecommunity/webview/NMUpdateManager$6;->val$latestTag:Ljava/lang/String;
+    move-result-object v1
 
-    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -194,7 +194,7 @@
     .line 629
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMUpdateManager$6;->val$activity:Landroid/app/Activity;
 
-    invoke-static {p1, v2}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$1200(Landroid/app/Activity;Ljava/lang/String;)V
+    invoke-static {p1, v2}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smopenExternalUrl(Landroid/app/Activity;Ljava/lang/String;)V
 
     .line 630
     :try_start_0
@@ -265,7 +265,7 @@
 
     iget-object v8, p0, Lcom/reactnativecommunity/webview/NMUpdateManager$6;->val$downloadedApkHolder:[Ljava/io/File;
 
-    invoke-static/range {v1 .. v8}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$1300(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Landroid/widget/ProgressBar;Landroid/widget/TextView;Landroid/widget/Button;[Z[Ljava/io/File;)V
+    invoke-static/range {v1 .. v8}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smstartApkDownload(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Landroid/widget/ProgressBar;Landroid/widget/TextView;Landroid/widget/Button;[Z[Ljava/io/File;)V
 
     .line 640
     return-void

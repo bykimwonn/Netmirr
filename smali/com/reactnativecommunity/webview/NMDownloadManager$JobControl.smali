@@ -36,10 +36,10 @@
 .method private constructor <init>()V
     .locals 2
 
-    .line 78
+    .line 91
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 79
+    .line 92
     new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
 
     const/4 v1, 0x0
@@ -48,21 +48,21 @@
 
     iput-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    .line 80
+    .line 93
     new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
 
     invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
 
     iput-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->canceled:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    .line 81
+    .line 94
     new-instance v0, Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-direct {v0}, Ljava/util/concurrent/CopyOnWriteArrayList;-><init>()V
 
     iput-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
-    .line 82
+    .line 95
     const/4 v0, 0x0
 
     iput-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->workerThread:Ljava/lang/Thread;
@@ -70,10 +70,9 @@
     return-void
 .end method
 
-.method synthetic constructor <init>(Lcom/reactnativecommunity/webview/NMDownloadManager$1;)V
+.method synthetic constructor <init>(Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl-IA;)V
     .locals 0
 
-    .line 78
     invoke-direct {p0}, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;-><init>()V
 
     return-void

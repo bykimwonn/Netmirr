@@ -1,11 +1,14 @@
 .class Lcom/reactnativecommunity/webview/NMDownloadManager$1;
-.super Landroid/net/ConnectivityManager$NetworkCallback;
+.super Ljava/lang/Object;
 .source "NMDownloadManager.java"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # annotations
-.annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/reactnativecommunity/webview/NMDownloadManager;->registerNetworkCallbackOnce()V
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/reactnativecommunity/webview/NMDownloadManager;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,40 +21,72 @@
 .method constructor <init>()V
     .locals 0
 
-    .line 122
-    invoke-direct {p0}, Landroid/net/ConnectivityManager$NetworkCallback;-><init>()V
+    .line 79
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public onAvailable(Landroid/net/Network;)V
-    .locals 0
+.method public run()V
+    .locals 2
 
-    .line 125
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->enforceNetworkPolicyAll()V
+    .line 82
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsContext()Landroid/content/Context;
 
-    .line 126
-    return-void
-.end method
+    move-result-object v0
 
-.method public onCapabilitiesChanged(Landroid/net/Network;Landroid/net/NetworkCapabilities;)V
-    .locals 0
+    if-eqz v0, :cond_1
 
-    .line 130
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->enforceNetworkPolicyAll()V
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsContext()Landroid/content/Context;
 
-    .line 131
-    return-void
-.end method
+    move-result-object v0
 
-.method public onLost(Landroid/net/Network;)V
-    .locals 0
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->isNetworkOnline(Landroid/content/Context;)Z
 
-    .line 135
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->enforceNetworkPolicyAll()V
+    move-result v0
 
-    .line 136
+    if-nez v0, :cond_1
+
+    .line 83
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsCurrentActivityRef()Ljava/lang/ref/WeakReference;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsCurrentActivityRef()Ljava/lang/ref/WeakReference;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/ref/WeakReference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/app/Activity;
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->getActivity()Landroid/app/Activity;
+
+    move-result-object v0
+
+    .line 84
+    :goto_0
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    .line 85
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->showOfflineWebView(Landroid/app/Activity;)V
+
+    .line 88
+    :cond_1
     return-void
 .end method

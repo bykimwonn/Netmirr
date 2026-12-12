@@ -121,7 +121,7 @@
 
     iget-object v2, v2, Lcom/reactnativecommunity/webview/NMUpdateManager$7;->val$apkUrl:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$1100(Landroid/app/Activity;Ljava/io/File;Ljava/lang/String;)V
+    invoke-static {v0, v1, v2}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sminstallApkFile(Landroid/app/Activity;Ljava/io/File;Ljava/lang/String;)V
 
     .line 746
     return-void
