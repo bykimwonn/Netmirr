@@ -206,12 +206,12 @@
     move-result-object v7
 
     .line 271
-    invoke-static {v1, v5}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smextractApkDownloadUrl(Lorg/json/JSONObject;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v5}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$000(Lorg/json/JSONObject;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
 
     .line 272
-    invoke-static {v1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smextractApkSize(Lorg/json/JSONObject;)J
+    invoke-static {v1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$100(Lorg/json/JSONObject;)J
 
     move-result-wide v9
 
@@ -222,7 +222,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, v4, v5, v6, v7}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smpostUpdateNotification(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v4, v5, v6, v7}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$200(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 275
     iget-object v3, p0, Lcom/reactnativecommunity/webview/NMUpdateManager$3;->val$activity:Landroid/app/Activity;
@@ -231,7 +231,7 @@
 
     const/4 v12, 0x0
 
-    invoke-static/range {v3 .. v12}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smmaybeShowMiniPopup(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZZ)V
+    invoke-static/range {v3 .. v12}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$300(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZZ)V
 
     .line 280
     goto :goto_3
@@ -270,7 +270,7 @@
 
     move-result-object v1
 
-    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smshowToastOnUi(Landroid/app/Activity;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$700(Landroid/app/Activity;Ljava/lang/String;)V
 
     .line 267
     :cond_6
@@ -288,7 +288,7 @@
 
     const-string v1, "Unable to reach GitHub right now"
 
-    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smshowToastOnUi(Landroid/app/Activity;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$700(Landroid/app/Activity;Ljava/lang/String;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -310,7 +310,7 @@
 
     const-string v1, "Update check failed"
 
-    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smshowToastOnUi(Landroid/app/Activity;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$700(Landroid/app/Activity;Ljava/lang/String;)V
 
     .line 281
     :cond_9

@@ -44,38 +44,61 @@
     .locals 3
 
     .line 320
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfgetsPreferredRate()I
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$100()Ljava/lang/ref/WeakReference;
 
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$5;->val$activity:Landroid/app/Activity;
+    move-result-object v0
 
     if-eqz v0, :cond_0
 
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$100()Ljava/lang/ref/WeakReference;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/ref/WeakReference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/app/Activity;
+
+    goto :goto_0
+
+    :cond_0
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$5;->val$activity:Landroid/app/Activity;
-
-    invoke-virtual {v0}, Landroid/app/Activity;->isFinishing()Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
 
     .line 321
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$5;->val$activity:Landroid/app/Activity;
-
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfgetsMinHz()I
+    :goto_0
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$200()I
 
     move-result v1
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfgetsMinModeId()I
+    if-nez v1, :cond_1
+
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$300()Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    .line 322
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$400()I
+
+    move-result v1
+
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$500()I
 
     move-result v2
 
     invoke-static {v0, v1, v2}, Lcom/reactnativecommunity/webview/NMDisplayController;->applyRefreshRateNow(Landroid/app/Activity;II)V
 
-    .line 323
-    :cond_0
+    .line 324
+    :cond_1
     return-void
 .end method

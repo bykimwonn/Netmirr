@@ -286,7 +286,7 @@
 
     move-object/from16 v24, v0
 
-    invoke-static/range {v6 .. v25}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$smdownloadSingleSegmentParallel(Ljava/lang/String;Ljava/io/File;Ljava/io/File;ZLorg/json/JSONObject;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicInteger;IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;[JZ)Z
+    invoke-static/range {v6 .. v25}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1000(Ljava/lang/String;Ljava/io/File;Ljava/io/File;ZLorg/json/JSONObject;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicInteger;IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;[JZ)Z
 
     move-result v0
 

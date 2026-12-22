@@ -70,9 +70,10 @@
     return-void
 .end method
 
-.method synthetic constructor <init>(Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl-IA;)V
+.method synthetic constructor <init>(Lcom/reactnativecommunity/webview/NMDownloadManager$1;)V
     .locals 0
 
+    .line 91
     invoke-direct {p0}, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;-><init>()V
 
     return-void

@@ -79,15 +79,15 @@
 
     iget-object v0, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$10;->val$ctx:Landroid/content/Context;
 
-    iget-object v2, p0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$10$1;->this$0:Lcom/reactnativecommunity/webview/NMSettingsMediaPages$10;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    iget-object v2, v2, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$10;->val$title:Ljava/lang/String;
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    iget-object v3, p0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$10$1;->this$0:Lcom/reactnativecommunity/webview/NMSettingsMediaPages$10;
 
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    iget-object v3, v3, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$10;->val$title:Ljava/lang/String;
 
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 

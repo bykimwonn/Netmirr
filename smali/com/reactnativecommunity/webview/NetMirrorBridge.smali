@@ -123,13 +123,17 @@
 .end method
 
 .method public enterVideoPlayer()V
-    .locals 1
+    .locals 2
     .annotation runtime Landroid/webkit/JavascriptInterface;
     .end annotation
 
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
 
     invoke-static {v0}, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->enterPlayer(Landroid/app/Activity;)V
+
+    const/4 v1, 0x1
+
+    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->setVideoPlaybackActive(Landroid/app/Activity;Z)V
 
     return-void
 .end method
@@ -161,13 +165,17 @@
 .end method
 
 .method public exitVideoPlayer()V
-    .locals 1
+    .locals 2
     .annotation runtime Landroid/webkit/JavascriptInterface;
     .end annotation
 
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NetMirrorBridge;->mActivity:Landroid/app/Activity;
 
     invoke-static {v0}, Lcom/reactnativecommunity/webview/PlayerOrientationHelper;->exitPlayer(Landroid/app/Activity;)V
+
+    const/4 v1, 0x0
+
+    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->setVideoPlaybackActive(Landroid/app/Activity;Z)V
 
     return-void
 .end method

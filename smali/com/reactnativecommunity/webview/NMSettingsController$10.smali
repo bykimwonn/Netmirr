@@ -33,7 +33,7 @@
         }
     .end annotation
 
-    .line 356
+    .line 361
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$10;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -46,11 +46,11 @@
 .method public run()V
     .locals 1
 
-    .line 359
+    .line 364
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$10;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$mdetachImmediate(Lcom/reactnativecommunity/webview/NMSettingsController;)V
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$200(Lcom/reactnativecommunity/webview/NMSettingsController;)V
 
-    .line 360
+    .line 365
     return-void
 .end method

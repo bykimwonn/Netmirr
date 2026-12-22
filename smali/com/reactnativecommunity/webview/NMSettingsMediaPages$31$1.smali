@@ -51,9 +51,9 @@
 
     iget-object v0, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$31;->val$ctx:Landroid/content/Context;
 
-    const-string v1, "NetMirror v3.7.5"
+    const-string v1, "NetMirror v3.8.0"
 
-    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$smcopyText(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$700(Landroid/content/Context;Ljava/lang/String;)V
 
     return-void
 .end method

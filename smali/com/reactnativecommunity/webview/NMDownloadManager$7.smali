@@ -87,7 +87,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$smprobeUrlByteLength(Ljava/lang/String;)J
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1100(Ljava/lang/String;)J
 
     move-result-wide v4
 
@@ -239,7 +239,7 @@
 
     move-result-object v3
 
-    invoke-static {v3}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$smprobeUrlByteLength(Ljava/lang/String;)J
+    invoke-static {v3}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1100(Ljava/lang/String;)J
 
     move-result-wide v19
 

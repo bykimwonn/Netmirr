@@ -3,7 +3,7 @@
 .source "NMSettingsController.java"
 
 # interfaces
-.implements Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassIosSlider$OnSliderChangeListener;
+.implements Ljava/lang/Runnable;
 
 
 # annotations
@@ -20,24 +20,36 @@
 # instance fields
 .field final synthetic this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-.field final synthetic val$ctx:Landroid/content/Context;
+.field final synthetic val$vBend:Landroid/widget/TextView;
 
-.field final synthetic val$pushPreviewOnly:Ljava/lang/Runnable;
+.field final synthetic val$vDepth:Landroid/widget/TextView;
 
-.field final synthetic val$updateLabels:Ljava/lang/Runnable;
+.field final synthetic val$vDisp:Landroid/widget/TextView;
+
+.field final synthetic val$vFrost:Landroid/widget/TextView;
+
+.field final synthetic val$vSize:Landroid/widget/TextView;
+
+.field final synthetic val$vZoom:Landroid/widget/TextView;
 
 
 # direct methods
-.method constructor <init>(Lcom/reactnativecommunity/webview/NMSettingsController;Ljava/lang/Runnable;Ljava/lang/Runnable;Landroid/content/Context;)V
+.method constructor <init>(Lcom/reactnativecommunity/webview/NMSettingsController;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;Landroid/widget/TextView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x8010,
             0x1010,
             0x1010,
+            0x1010,
+            0x1010,
+            0x1010,
             0x1010
         }
         names = {
+            null,
+            null,
+            null,
             null,
             null,
             null,
@@ -51,14 +63,20 @@
         }
     .end annotation
 
-    .line 1573
+    .line 1568
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    iput-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$updateLabels:Ljava/lang/Runnable;
+    iput-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$vSize:Landroid/widget/TextView;
 
-    iput-object p3, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$pushPreviewOnly:Ljava/lang/Runnable;
+    iput-object p3, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$vDepth:Landroid/widget/TextView;
 
-    iput-object p4, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$ctx:Landroid/content/Context;
+    iput-object p4, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$vBend:Landroid/widget/TextView;
+
+    iput-object p5, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$vDisp:Landroid/widget/TextView;
+
+    iput-object p6, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$vZoom:Landroid/widget/TextView;
+
+    iput-object p7, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$vFrost:Landroid/widget/TextView;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -67,47 +85,165 @@
 
 
 # virtual methods
-.method public onChanged(FZZ)V
-    .locals 0
+.method public run()V
+    .locals 4
+
+    .line 1570
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$vSize:Landroid/widget/TextView;
+
+    iget-object v1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
+
+    invoke-static {v1}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1600(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
+
+    move-result-object v1
+
+    iget v1, v1, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->lgSize:I
+
+    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 1571
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$vDepth:Landroid/widget/TextView;
+
+    sget-object v1, Ljava/util/Locale;->US:Ljava/util/Locale;
+
+    iget-object v2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
+
+    invoke-static {v2}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1600(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
+
+    move-result-object v2
+
+    iget v2, v2, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->lgDepth:F
+
+    invoke-static {v2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v2
+
+    filled-new-array {v2}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    const-string v3, "%.2f"
+
+    invoke-static {v1, v3, v2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 1572
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$vBend:Landroid/widget/TextView;
+
+    sget-object v1, Ljava/util/Locale;->US:Ljava/util/Locale;
+
+    iget-object v2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
+
+    invoke-static {v2}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1600(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
+
+    move-result-object v2
+
+    iget v2, v2, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->lgBend:F
+
+    invoke-static {v2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v2
+
+    filled-new-array {v2}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-static {v1, v3, v2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 1573
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$vDisp:Landroid/widget/TextView;
+
+    sget-object v1, Ljava/util/Locale;->US:Ljava/util/Locale;
+
+    iget-object v2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
+
+    invoke-static {v2}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1600(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
+
+    move-result-object v2
+
+    iget v2, v2, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->lgDisp:F
+
+    invoke-static {v2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v2
+
+    filled-new-array {v2}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-static {v1, v3, v2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 1574
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$vZoom:Landroid/widget/TextView;
+
+    sget-object v1, Ljava/util/Locale;->US:Ljava/util/Locale;
+
+    iget-object v2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
+
+    invoke-static {v2}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1600(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
+
+    move-result-object v2
+
+    iget v2, v2, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->lgZoom:F
+
+    invoke-static {v2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v2
+
+    filled-new-array {v2}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-static {v1, v3, v2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 1575
-    iget-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$vFrost:Landroid/widget/TextView;
 
-    invoke-static {p2}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetuiState(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
+    sget-object v1, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    move-result-object p2
+    iget-object v2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    invoke-static {p1}, Ljava/lang/Math;->round(F)I
+    invoke-static {v2}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1600(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
 
-    move-result p1
+    move-result-object v2
 
-    iput p1, p2, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->lgSize:I
+    iget v2, v2, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->lgFrost:F
+
+    invoke-static {v2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v2
+
+    filled-new-array {v2}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    const-string v3, "%.1f"
+
+    invoke-static {v1, v3, v2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 1576
-    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$updateLabels:Ljava/lang/Runnable;
-
-    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
-
-    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$pushPreviewOnly:Ljava/lang/Runnable;
-
-    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
-
-    .line 1577
-    if-eqz p3, :cond_0
-
-    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->val$ctx:Landroid/content/Context;
-
-    iget-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$53;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
-
-    invoke-static {p2}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetuiState(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
-
-    move-result-object p2
-
-    const/4 p3, 0x1
-
-    invoke-static {p1, p2, p3}, Lcom/reactnativecommunity/webview/NMSettingsStore;->save(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;Z)V
-
-    .line 1578
-    :cond_0
     return-void
 .end method

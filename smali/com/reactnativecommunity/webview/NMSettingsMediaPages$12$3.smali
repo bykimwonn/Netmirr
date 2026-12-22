@@ -110,7 +110,7 @@
     aput-object v1, p1, v0
 
     .line 563
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$sfgetMAIN()Landroid/os/Handler;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$500()Landroid/os/Handler;
 
     move-result-object p1
 

@@ -44,7 +44,7 @@
     .locals 3
 
     .line 705
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsContext()Landroid/content/Context;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$000()Landroid/content/Context;
 
     move-result-object v0
 

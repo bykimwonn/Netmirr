@@ -63,13 +63,13 @@
     if-eqz v0, :cond_0
 
     :try_start_1
-    iget-object v2, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$10;->val$base:Ljava/lang/String;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    iget-object v3, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$10;->val$base:Ljava/lang/String;
 
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -93,13 +93,13 @@
     :cond_0
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$10;->val$webView:Landroid/webkit/WebView;
 
-    iget-object v2, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$10;->val$base:Ljava/lang/String;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    iget-object v3, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$10;->val$base:Ljava/lang/String;
 
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 

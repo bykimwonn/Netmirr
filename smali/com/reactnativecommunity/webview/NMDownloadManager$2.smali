@@ -30,11 +30,11 @@
     .locals 1
 
     .line 141
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsMainHandler()Landroid/os/Handler;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$300()Landroid/os/Handler;
 
     move-result-object p1
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsDelayedOfflineCheck()Ljava/lang/Runnable;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$200()Ljava/lang/Runnable;
 
     move-result-object v0
 
@@ -62,11 +62,11 @@
     if-eqz p1, :cond_0
 
     .line 148
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsMainHandler()Landroid/os/Handler;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$300()Landroid/os/Handler;
 
     move-result-object p1
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsDelayedOfflineCheck()Ljava/lang/Runnable;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$200()Ljava/lang/Runnable;
 
     move-result-object p2
 
@@ -87,22 +87,22 @@
     invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->enforceNetworkPolicyAll()V
 
     .line 156
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsMainHandler()Landroid/os/Handler;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$300()Landroid/os/Handler;
 
     move-result-object p1
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsDelayedOfflineCheck()Ljava/lang/Runnable;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$200()Ljava/lang/Runnable;
 
     move-result-object v0
 
     invoke-virtual {p1, v0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
     .line 157
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsMainHandler()Landroid/os/Handler;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$300()Landroid/os/Handler;
 
     move-result-object p1
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsDelayedOfflineCheck()Ljava/lang/Runnable;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$200()Ljava/lang/Runnable;
 
     move-result-object v0
 

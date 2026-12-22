@@ -33,7 +33,7 @@
         }
     .end annotation
 
-    .line 668
+    .line 684
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot$1;->this$0:Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -46,7 +46,7 @@
 .method public onAnimationUpdate(Landroid/animation/ValueAnimator;)V
     .locals 1
 
-    .line 670
+    .line 686
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot$1;->this$0:Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;
 
     invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
@@ -59,13 +59,13 @@
 
     move-result p1
 
-    invoke-static {v0, p1}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->-$$Nest$fputdotScale(Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;F)V
+    invoke-static {v0, p1}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->access$202(Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;F)F
 
-    .line 671
+    .line 687
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot$1;->this$0:Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;
 
     invoke-virtual {p1}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->invalidate()V
 
-    .line 672
+    .line 688
     return-void
 .end method

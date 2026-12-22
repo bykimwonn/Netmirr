@@ -100,7 +100,7 @@
 
     iget-object v0, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$12;->val$ctx:Landroid/content/Context;
 
-    invoke-static {p1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$smfindDlCard(Landroid/view/View;)Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;
+    invoke-static {p1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$300(Landroid/view/View;)Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;
 
     move-result-object p1
 
@@ -114,7 +114,7 @@
 
     move-result v1
 
-    invoke-static {v0, p1, v1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$smanimateDrawerToggle(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Z)V
+    invoke-static {v0, p1, v1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$400(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Z)V
 
     .line 573
     return-void

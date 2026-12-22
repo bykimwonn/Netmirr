@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    .line 685
+    .line 692
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$13;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     iput-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$13;->val$ov:Landroid/widget/FrameLayout;
@@ -58,28 +58,28 @@
 .method public run()V
     .locals 2
 
-    .line 687
+    .line 694
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$13;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetactiveDropdownBox(Lcom/reactnativecommunity/webview/NMSettingsController;)Landroid/widget/LinearLayout;
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$900(Lcom/reactnativecommunity/webview/NMSettingsController;)Landroid/widget/LinearLayout;
 
     move-result-object v0
 
     if-nez v0, :cond_0
 
-    .line 688
+    .line 695
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$13;->val$ov:Landroid/widget/FrameLayout;
 
     const/16 v1, 0x8
 
     invoke-virtual {v0, v1}, Landroid/widget/FrameLayout;->setVisibility(I)V
 
-    .line 689
+    .line 696
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$13;->val$ov:Landroid/widget/FrameLayout;
 
     invoke-virtual {v0}, Landroid/widget/FrameLayout;->removeAllViews()V
 
-    .line 691
+    .line 698
     :cond_0
     return-void
 .end method

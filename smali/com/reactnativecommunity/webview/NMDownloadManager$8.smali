@@ -203,7 +203,7 @@
 
     move-object/from16 v19, v0
 
-    invoke-static/range {v2 .. v19}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$smdownloadRangeSlice(Ljava/lang/String;Ljava/io/File;JJJLorg/json/JSONObject;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;[J)Z
+    invoke-static/range {v2 .. v19}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1200(Ljava/lang/String;Ljava/io/File;JJJLorg/json/JSONObject;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;[J)Z
 
     move-result v0
 

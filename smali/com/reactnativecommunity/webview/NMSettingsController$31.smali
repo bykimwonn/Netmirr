@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    .line 1004
+    .line 1010
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$31;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     iput-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$31;->val$ctx:Landroid/content/Context;
@@ -58,47 +58,49 @@
 .method public onToggle(Z)V
     .locals 2
 
-    .line 1007
+    .line 1013
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$31;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetuiState(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1600(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
 
     move-result-object v0
 
-    iput-boolean p1, v0, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->amoled:Z
+    iput-boolean p1, v0, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->followSystem:Z
 
-    .line 1008
-    if-eqz p1, :cond_0
+    .line 1014
+    if-eqz p1, :cond_1
 
-    .line 1009
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$31;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    invoke-static {p1}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetuiState(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
+    invoke-static {p1}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1600(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
 
     move-result-object p1
 
-    const/4 v0, 0x0
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$31;->val$ctx:Landroid/content/Context;
 
-    iput-boolean v0, p1, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->followSystem:Z
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1900(Landroid/content/Context;)Z
 
-    .line 1010
-    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$31;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
+    move-result v0
 
-    invoke-static {p1}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetuiState(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
-
-    move-result-object p1
+    if-eqz v0, :cond_0
 
     const-string v0, "dark"
 
+    goto :goto_0
+
+    :cond_0
+    const-string v0, "light"
+
+    :goto_0
     iput-object v0, p1, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->theme:Ljava/lang/String;
 
-    .line 1012
-    :cond_0
+    .line 1015
+    :cond_1
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$31;->val$ctx:Landroid/content/Context;
 
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$31;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetuiState(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1600(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
 
     move-result-object v0
 
@@ -106,11 +108,11 @@
 
     invoke-static {p1, v0, v1}, Lcom/reactnativecommunity/webview/NMSettingsStore;->save(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;Z)V
 
-    .line 1013
+    .line 1016
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$31;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     invoke-virtual {p1}, Lcom/reactnativecommunity/webview/NMSettingsController;->refreshAllTheme()V
 
-    .line 1014
+    .line 1017
     return-void
 .end method

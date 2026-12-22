@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    .line 328
+    .line 333
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$9;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     iput-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$9;->val$closing:Landroid/view/View;
@@ -58,7 +58,7 @@
 .method public run()V
     .locals 3
 
-    .line 331
+    .line 336
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$9;->val$closing:Landroid/view/View;
 
     const/4 v1, 0x0
@@ -67,10 +67,10 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/view/View;->setLayerType(ILandroid/graphics/Paint;)V
 
-    .line 332
+    .line 337
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$9;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetpageContainer(Lcom/reactnativecommunity/webview/NMSettingsController;)Landroid/widget/FrameLayout;
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$800(Lcom/reactnativecommunity/webview/NMSettingsController;)Landroid/widget/FrameLayout;
 
     move-result-object v0
 
@@ -78,7 +78,7 @@
 
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$9;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetpageContainer(Lcom/reactnativecommunity/webview/NMSettingsController;)Landroid/widget/FrameLayout;
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$800(Lcom/reactnativecommunity/webview/NMSettingsController;)Landroid/widget/FrameLayout;
 
     move-result-object v0
 
@@ -86,7 +86,7 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/FrameLayout;->removeView(Landroid/view/View;)V
 
-    .line 333
+    .line 338
     :cond_0
     return-void
 .end method

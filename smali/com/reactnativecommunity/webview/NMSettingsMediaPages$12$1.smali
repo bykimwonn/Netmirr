@@ -172,23 +172,23 @@
     invoke-interface {p1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;->closeAll()V
 
     .line 532
-    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$12$1;->val$id:Ljava/lang/String;
+    new-instance p1, Ljava/lang/StringBuilder;
 
-    invoke-static {p1}, Lorg/json/JSONObject;->quote(Ljava/lang/String;)Ljava/lang/String;
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v0, "try{window.__NM_OPEN_OFFLINE_ITEM__&&window.__NM_OPEN_OFFLINE_ITEM__("
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$12$1;->val$id:Ljava/lang/String;
 
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v1, "try{window.__NM_OPEN_OFFLINE_ITEM__&&window.__NM_OPEN_OFFLINE_ITEM__("
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, Lorg/json/JSONObject;->quote(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -246,7 +246,7 @@
 
     iget-object v0, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$12;->val$ctx:Landroid/content/Context;
 
-    invoke-static {p1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$smfindDlCard(Landroid/view/View;)Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;
+    invoke-static {p1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$300(Landroid/view/View;)Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;
 
     move-result-object p1
 
@@ -260,7 +260,7 @@
 
     move-result v1
 
-    invoke-static {v0, p1, v1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$smanimateDrawerToggle(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Z)V
+    invoke-static {v0, p1, v1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$400(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Z)V
 
     .line 539
     :goto_2

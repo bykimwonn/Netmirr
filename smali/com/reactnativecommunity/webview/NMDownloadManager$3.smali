@@ -36,13 +36,13 @@
     nop
 
     :goto_0
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsServer()Ljava/net/ServerSocket;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$400()Ljava/net/ServerSocket;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsServer()Ljava/net/ServerSocket;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$400()Ljava/net/ServerSocket;
 
     move-result-object v0
 
@@ -54,7 +54,7 @@
 
     .line 319
     :try_start_0
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsServer()Ljava/net/ServerSocket;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$400()Ljava/net/ServerSocket;
 
     move-result-object v0
 

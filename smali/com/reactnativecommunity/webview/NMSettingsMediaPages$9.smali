@@ -254,7 +254,7 @@
     :goto_6
     const v5, -0xa592
 
-    invoke-static/range {v2 .. v7}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$smbuildEmptyState(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;IILjava/lang/String;Ljava/lang/String;)Landroid/view/View;
+    invoke-static/range {v2 .. v7}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$000(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;IILjava/lang/String;Ljava/lang/String;)Landroid/view/View;
 
     move-result-object v2
 

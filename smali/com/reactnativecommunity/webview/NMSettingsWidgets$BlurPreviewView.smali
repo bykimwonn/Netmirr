@@ -40,20 +40,20 @@
 .method public constructor <init>(Landroid/content/Context;Z)V
     .locals 1
 
-    .line 1247
+    .line 1263
     invoke-direct {p0, p1}, Landroid/view/View;-><init>(Landroid/content/Context;)V
 
-    .line 1238
+    .line 1254
     const/16 p1, 0xc
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->blurPx:I
 
-    .line 1239
+    .line 1255
     const/16 p1, 0x40
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->transPct:I
 
-    .line 1240
+    .line 1256
     new-instance p1, Landroid/graphics/Paint;
 
     const/4 v0, 0x1
@@ -62,14 +62,14 @@
 
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
-    .line 1241
+    .line 1257
     new-instance p1, Landroid/graphics/Paint;
 
     invoke-direct {p1, v0}, Landroid/graphics/Paint;-><init>(I)V
 
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->tp:Landroid/graphics/Paint;
 
-    .line 1244
+    .line 1260
     const/4 p1, 0x0
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->cachedW:I
@@ -80,17 +80,17 @@
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->cachedBlur:I
 
-    .line 1248
+    .line 1264
     iput-boolean p2, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->isDock:Z
 
-    .line 1249
+    .line 1265
     return-void
 .end method
 
 .method private ensureBg(II)V
     .locals 25
 
-    .line 1258
+    .line 1274
     move-object/from16 v0, p0
 
     move/from16 v1, p1
@@ -111,19 +111,19 @@
 
     return-void
 
-    .line 1259
+    .line 1275
     :cond_0
     iput v1, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->cachedW:I
 
-    .line 1260
+    .line 1276
     iput v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->cachedH:I
 
-    .line 1261
+    .line 1277
     const/4 v3, -0x1
 
     iput v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->cachedBlur:I
 
-    .line 1262
+    .line 1278
     sget-object v4, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
 
     invoke-static {v1, v2, v4}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
@@ -132,21 +132,21 @@
 
     iput-object v4, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->bgBmp:Landroid/graphics/Bitmap;
 
-    .line 1263
+    .line 1279
     new-instance v4, Landroid/graphics/Canvas;
 
     iget-object v5, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->bgBmp:Landroid/graphics/Bitmap;
 
     invoke-direct {v4, v5}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
 
-    .line 1264
+    .line 1280
     new-instance v11, Landroid/graphics/Paint;
 
     const/4 v12, 0x1
 
     invoke-direct {v11, v12}, Landroid/graphics/Paint;-><init>(I)V
 
-    .line 1265
+    .line 1281
     new-instance v5, Landroid/graphics/LinearGradient;
 
     int-to-float v1, v1
@@ -181,7 +181,7 @@
 
     invoke-virtual {v11, v5}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1267
+    .line 1283
     const/4 v6, 0x0
 
     const/4 v7, 0x0
@@ -196,12 +196,12 @@
 
     invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    .line 1268
+    .line 1284
     const/4 v5, 0x0
 
     invoke-virtual {v11, v5}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1271
+    .line 1287
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
 
     move-result-object v6
@@ -212,7 +212,7 @@
 
     move-result v6
 
-    .line 1272
+    .line 1288
     const/high16 v8, 0x40800000    # 4.0f
 
     mul-float/2addr v8, v6
@@ -223,17 +223,17 @@
 
     div-float/2addr v1, v8
 
-    .line 1273
+    .line 1289
     const v8, 0x3f3851ec    # 0.72f
 
     mul-float/2addr v8, v2
 
-    .line 1274
+    .line 1290
     const v9, 0x3e0f5c29    # 0.14f
 
     mul-float/2addr v2, v9
 
-    .line 1275
+    .line 1291
     const v9, -0x83c513
 
     const v10, -0xda9c15
@@ -262,7 +262,7 @@
 
     move-result-object v9
 
-    .line 1280
+    .line 1296
     const-string v10, "TOP 10"
 
     const-string v13, "FILM"
@@ -273,7 +273,7 @@
 
     move-result-object v10
 
-    .line 1281
+    .line 1297
     const-string v13, "Crimson"
 
     const-string v14, "Golden Era"
@@ -284,20 +284,20 @@
 
     move-result-object v21
 
-    .line 1282
+    .line 1298
     new-instance v15, Landroid/graphics/Paint;
 
     invoke-direct {v15, v12}, Landroid/graphics/Paint;-><init>(I)V
 
-    .line 1283
+    .line 1299
     invoke-virtual {v15, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1284
+    .line 1300
     sget-object v3, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
 
     invoke-virtual {v15, v3}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
 
-    .line 1285
+    .line 1301
     const/4 v3, 0x0
 
     move v14, v3
@@ -307,7 +307,7 @@
 
     if-ge v14, v13, :cond_1
 
-    .line 1286
+    .line 1302
     int-to-float v13, v14
 
     add-float v16, v1, v6
@@ -316,7 +316,7 @@
 
     add-float/2addr v13, v6
 
-    .line 1287
+    .line 1303
     new-instance v5, Landroid/graphics/LinearGradient;
 
     add-float v7, v13, v1
@@ -355,7 +355,7 @@
 
     invoke-virtual {v11, v5}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1288
+    .line 1304
     new-instance v5, Landroid/graphics/RectF;
 
     move/from16 v13, v23
@@ -382,12 +382,12 @@
 
     invoke-virtual {v4, v5, v7, v15, v11}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
 
-    .line 1289
+    .line 1305
     const/4 v5, 0x0
 
     invoke-virtual {v11, v5}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1290
+    .line 1306
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
 
     move-result-object v7
@@ -400,7 +400,7 @@
 
     invoke-virtual {v3, v7}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    .line 1291
+    .line 1307
     aget-object v7, v10, v24
 
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
@@ -429,7 +429,7 @@
 
     invoke-virtual {v4, v7, v14, v5, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    .line 1292
+    .line 1308
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
 
     move-result-object v5
@@ -442,7 +442,7 @@
 
     invoke-virtual {v3, v5}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    .line 1293
+    .line 1309
     aget-object v5, v21, v24
 
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
@@ -471,7 +471,7 @@
 
     invoke-virtual {v4, v5, v13, v12, v3}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    .line 1285
+    .line 1301
     add-int/lit8 v5, v24, 0x1
 
     move-object v15, v3
@@ -488,7 +488,7 @@
 
     goto/16 :goto_0
 
-    .line 1295
+    .line 1311
     :cond_1
     return-void
 .end method
@@ -496,7 +496,7 @@
 .method private getBlurredBg(II)Landroid/graphics/Bitmap;
     .locals 20
 
-    .line 1298
+    .line 1314
     move-object/from16 v0, p0
 
     move/from16 v1, p1
@@ -515,7 +515,7 @@
 
     goto/16 :goto_6
 
-    .line 1299
+    .line 1315
     :cond_0
     iget-object v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->blurBmp:Landroid/graphics/Bitmap;
 
@@ -531,13 +531,13 @@
 
     return-object v1
 
-    .line 1300
+    .line 1316
     :cond_1
     iget v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->blurPx:I
 
     iput v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->cachedBlur:I
 
-    .line 1301
+    .line 1317
     div-int/lit8 v3, v1, 0x4
 
     const/16 v5, 0x18
@@ -546,7 +546,7 @@
 
     move-result v3
 
-    .line 1302
+    .line 1318
     const/16 v5, 0x14
 
     div-int/lit8 v6, v2, 0x4
@@ -555,19 +555,19 @@
 
     move-result v5
 
-    .line 1303
+    .line 1319
     iget-object v6, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->bgBmp:Landroid/graphics/Bitmap;
 
     invoke-static {v6, v3, v5, v4}, Landroid/graphics/Bitmap;->createScaledBitmap(Landroid/graphics/Bitmap;IIZ)Landroid/graphics/Bitmap;
 
     move-result-object v14
 
-    .line 1304
+    .line 1320
     mul-int v15, v3, v5
 
     new-array v13, v15, [I
 
-    .line 1305
+    .line 1321
     const/4 v10, 0x0
 
     const/4 v11, 0x0
@@ -588,10 +588,10 @@
 
     invoke-virtual/range {v6 .. v13}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
 
-    .line 1306
+    .line 1322
     new-array v6, v15, [I
 
-    .line 1307
+    .line 1323
     iget v7, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->blurPx:I
 
     int-to-float v7, v7
@@ -614,7 +614,7 @@
 
     move-result v7
 
-    .line 1308
+    .line 1324
     const/4 v8, 0x0
 
     move v9, v8
@@ -624,19 +624,19 @@
 
     if-ge v9, v5, :cond_4
 
-    .line 1309
+    .line 1325
     mul-int v11, v9, v3
 
-    .line 1310
+    .line 1326
     move v12, v8
 
     :goto_1
     if-ge v12, v3, :cond_3
 
-    .line 1311
+    .line 1327
     nop
 
-    .line 1312
+    .line 1328
     sub-int v13, v12, v7
 
     invoke-static {v8, v13}, Ljava/lang/Math;->max(II)I
@@ -662,12 +662,12 @@
 
     if-gt v13, v4, :cond_2
 
-    .line 1313
+    .line 1329
     add-int v4, v11, v13
 
     aget v4, v16, v4
 
-    .line 1314
+    .line 1330
     shr-int/lit8 v8, v4, 0x10
 
     and-int/lit16 v8, v8, 0xff
@@ -686,7 +686,7 @@
 
     add-int/lit8 v17, v17, 0x1
 
-    .line 1312
+    .line 1328
     add-int/lit8 v13, v13, 0x1
 
     const/4 v4, 0x1
@@ -695,7 +695,7 @@
 
     goto :goto_2
 
-    .line 1316
+    .line 1332
     :cond_2
     add-int v4, v11, v12
 
@@ -717,7 +717,7 @@
 
     aput v8, v6, v4
 
-    .line 1310
+    .line 1326
     add-int/lit8 v12, v12, 0x1
 
     const/4 v4, 0x1
@@ -726,7 +726,7 @@
 
     goto :goto_1
 
-    .line 1308
+    .line 1324
     :cond_3
     add-int/lit8 v9, v9, 0x1
 
@@ -736,23 +736,23 @@
 
     goto :goto_0
 
-    .line 1319
+    .line 1335
     :cond_4
     const/4 v4, 0x0
 
     :goto_3
     if-ge v4, v3, :cond_7
 
-    .line 1320
+    .line 1336
     const/4 v8, 0x0
 
     :goto_4
     if-ge v8, v5, :cond_6
 
-    .line 1321
+    .line 1337
     nop
 
-    .line 1322
+    .line 1338
     sub-int v9, v8, v7
 
     const/4 v11, 0x0
@@ -780,14 +780,14 @@
 
     if-gt v9, v10, :cond_5
 
-    .line 1323
+    .line 1339
     mul-int v10, v9, v3
 
     add-int/2addr v10, v4
 
     aget v10, v6, v10
 
-    .line 1324
+    .line 1340
     shr-int/lit8 v11, v10, 0x10
 
     and-int/lit16 v11, v11, 0xff
@@ -806,7 +806,7 @@
 
     add-int/lit8 v13, v13, 0x1
 
-    .line 1322
+    .line 1338
     add-int/lit8 v9, v9, 0x1
 
     const/high16 v10, -0x1000000
@@ -815,7 +815,7 @@
 
     goto :goto_5
 
-    .line 1326
+    .line 1342
     :cond_5
     mul-int v9, v8, v3
 
@@ -841,14 +841,14 @@
 
     aput v10, v16, v9
 
-    .line 1320
+    .line 1336
     add-int/lit8 v8, v8, 0x1
 
     move v10, v11
 
     goto :goto_4
 
-    .line 1319
+    .line 1335
     :cond_6
     move v11, v10
 
@@ -856,7 +856,7 @@
 
     goto :goto_3
 
-    .line 1329
+    .line 1345
     :cond_7
     const/4 v10, 0x0
 
@@ -876,7 +876,7 @@
 
     invoke-virtual/range {v6 .. v13}, Landroid/graphics/Bitmap;->setPixels([IIIIIII)V
 
-    .line 1330
+    .line 1346
     const/4 v3, 0x1
 
     invoke-static {v14, v1, v2, v3}, Landroid/graphics/Bitmap;->createScaledBitmap(Landroid/graphics/Bitmap;IIZ)Landroid/graphics/Bitmap;
@@ -885,12 +885,12 @@
 
     iput-object v1, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->blurBmp:Landroid/graphics/Bitmap;
 
-    .line 1331
+    .line 1347
     iget-object v1, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->blurBmp:Landroid/graphics/Bitmap;
 
     return-object v1
 
-    .line 1298
+    .line 1314
     :cond_8
     :goto_6
     iget-object v1, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->bgBmp:Landroid/graphics/Bitmap;
@@ -903,7 +903,7 @@
 .method protected onDraw(Landroid/graphics/Canvas;)V
     .locals 16
 
-    .line 1336
+    .line 1352
     move-object/from16 v0, p0
 
     move-object/from16 v1, p1
@@ -912,23 +912,23 @@
 
     move-result v2
 
-    .line 1337
+    .line 1353
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getHeight()I
 
     move-result v3
 
-    .line 1338
+    .line 1354
     if-lez v2, :cond_c
 
     if-gtz v3, :cond_0
 
     goto/16 :goto_7
 
-    .line 1339
+    .line 1355
     :cond_0
     invoke-direct {v0, v2, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->ensureBg(II)V
 
-    .line 1340
+    .line 1356
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
 
     move-result-object v4
@@ -939,12 +939,12 @@
 
     move-result v4
 
-    .line 1341
+    .line 1357
     new-instance v6, Landroid/graphics/Path;
 
     invoke-direct {v6}, Landroid/graphics/Path;-><init>()V
 
-    .line 1342
+    .line 1358
     new-instance v7, Landroid/graphics/RectF;
 
     int-to-float v8, v2
@@ -959,13 +959,13 @@
 
     invoke-virtual {v6, v7, v4, v4, v11}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Path$Direction;)V
 
-    .line 1343
+    .line 1359
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    .line 1344
+    .line 1360
     invoke-virtual {v1, v6}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
 
-    .line 1345
+    .line 1361
     iget-object v4, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->bgBmp:Landroid/graphics/Bitmap;
 
     if-eqz v4, :cond_1
@@ -976,7 +976,7 @@
 
     invoke-virtual {v1, v4, v10, v10, v6}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
 
-    .line 1347
+    .line 1363
     :cond_1
     iget v4, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->transPct:I
 
@@ -994,7 +994,7 @@
 
     sub-float v4, v6, v4
 
-    .line 1348
+    .line 1364
     const/high16 v7, 0x43700000    # 240.0f
 
     mul-float/2addr v4, v7
@@ -1015,12 +1015,12 @@
 
     move-result v4
 
-    .line 1349
+    .line 1365
     invoke-direct {v0, v2, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getBlurredBg(II)Landroid/graphics/Bitmap;
 
     move-result-object v2
 
-    .line 1351
+    .line 1367
     iget-boolean v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->isDock:Z
 
     const/4 v11, 0x0
@@ -1031,7 +1031,7 @@
 
     if-eqz v3, :cond_8
 
-    .line 1352
+    .line 1368
     const v3, 0x3f6147ae    # 0.88f
 
     mul-float/2addr v3, v8
@@ -1046,7 +1046,7 @@
 
     move-result v6
 
-    .line 1353
+    .line 1369
     sub-float/2addr v8, v3
 
     mul-float/2addr v8, v13
@@ -1063,7 +1063,7 @@
 
     sub-float/2addr v9, v5
 
-    .line 1354
+    .line 1370
     new-instance v5, Landroid/graphics/RectF;
 
     add-float v14, v8, v3
@@ -1072,32 +1072,32 @@
 
     invoke-direct {v5, v8, v9, v14, v15}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    .line 1355
+    .line 1371
     new-instance v14, Landroid/graphics/Path;
 
     invoke-direct {v14}, Landroid/graphics/Path;-><init>()V
 
-    .line 1356
+    .line 1372
     mul-float v15, v6, v13
 
     sget-object v7, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 
     invoke-virtual {v14, v5, v15, v15, v7}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Path$Direction;)V
 
-    .line 1357
+    .line 1373
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    .line 1358
+    .line 1374
     invoke-virtual {v1, v14}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
 
-    .line 1359
+    .line 1375
     if-eqz v2, :cond_2
 
     iget-object v7, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     invoke-virtual {v1, v2, v10, v10, v7}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
 
-    .line 1360
+    .line 1376
     :cond_2
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
@@ -1105,7 +1105,7 @@
 
     invoke-virtual {v2, v7}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 1361
+    .line 1377
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     const/16 v7, 0x13
@@ -1120,22 +1120,22 @@
 
     invoke-virtual {v2, v4}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1362
+    .line 1378
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     invoke-virtual {v1, v5, v2}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
 
-    .line 1363
+    .line 1379
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
 
-    .line 1365
+    .line 1381
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     sget-object v4, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
     invoke-virtual {v2, v4}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 1366
+    .line 1382
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
@@ -1150,26 +1150,26 @@
 
     invoke-virtual {v2, v4}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    .line 1367
+    .line 1383
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     const v4, 0x38ffffff
 
     invoke-virtual {v2, v4}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1368
+    .line 1384
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     invoke-virtual {v1, v5, v15, v15, v2}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
 
-    .line 1369
+    .line 1385
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     sget-object v4, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
     invoke-virtual {v2, v4}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 1371
+    .line 1387
     const-string v2, "Movies"
 
     const-string v4, "Setting"
@@ -1184,14 +1184,14 @@
 
     move-result-object v2
 
-    .line 1372
+    .line 1388
     iget-object v4, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->tp:Landroid/graphics/Paint;
 
     sget-object v5, Landroid/graphics/Paint$Align;->CENTER:Landroid/graphics/Paint$Align;
 
     invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
 
-    .line 1373
+    .line 1389
     nop
 
     :goto_0
@@ -1199,7 +1199,7 @@
 
     if-ge v11, v4, :cond_7
 
-    .line 1374
+    .line 1390
     int-to-float v4, v11
 
     add-float/2addr v4, v13
@@ -1212,7 +1212,7 @@
 
     add-float/2addr v4, v8
 
-    .line 1375
+    .line 1391
     iget-object v5, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->tp:Landroid/graphics/Paint;
 
     const/4 v7, 0x2
@@ -1236,7 +1236,7 @@
     :goto_1
     invoke-virtual {v5, v10}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1376
+    .line 1392
     iget-object v5, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->tp:Landroid/graphics/Paint;
 
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
@@ -1259,14 +1259,14 @@
 
     invoke-virtual {v5, v10}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    .line 1377
+    .line 1393
     iget-object v5, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->tp:Landroid/graphics/Paint;
 
     sget-object v10, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
 
     invoke-virtual {v5, v10}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
 
-    .line 1378
+    .line 1394
     aget-object v5, v2, v11
 
     if-ne v11, v7, :cond_6
@@ -1287,16 +1287,16 @@
 
     invoke-virtual {v1, v5, v4, v7, v10}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    .line 1373
+    .line 1389
     add-int/lit8 v11, v11, 0x1
 
     goto :goto_0
 
-    .line 1380
+    .line 1396
     :cond_7
     goto/16 :goto_6
 
-    .line 1381
+    .line 1397
     :cond_8
     const v3, 0x3ef5c28f    # 0.48f
 
@@ -1306,7 +1306,7 @@
 
     mul-float/2addr v5, v9
 
-    .line 1382
+    .line 1398
     sub-float/2addr v8, v3
 
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
@@ -1323,7 +1323,7 @@
 
     mul-float/2addr v9, v13
 
-    .line 1383
+    .line 1399
     new-instance v7, Landroid/graphics/RectF;
 
     add-float/2addr v3, v8
@@ -1332,12 +1332,12 @@
 
     invoke-direct {v7, v8, v9, v3, v5}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    .line 1384
+    .line 1400
     new-instance v3, Landroid/graphics/Path;
 
     invoke-direct {v3}, Landroid/graphics/Path;-><init>()V
 
-    .line 1385
+    .line 1401
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
 
     move-result-object v5
@@ -1360,20 +1360,20 @@
 
     invoke-virtual {v3, v7, v5, v13, v14}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Path$Direction;)V
 
-    .line 1386
+    .line 1402
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    .line 1387
+    .line 1403
     invoke-virtual {v1, v3}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
 
-    .line 1388
+    .line 1404
     if-eqz v2, :cond_9
 
     iget-object v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     invoke-virtual {v1, v2, v10, v10, v3}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
 
-    .line 1389
+    .line 1405
     :cond_9
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
@@ -1381,7 +1381,7 @@
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 1390
+    .line 1406
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     const/16 v3, 0x16
@@ -1396,22 +1396,22 @@
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1391
+    .line 1407
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     invoke-virtual {v1, v7, v2}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
 
-    .line 1392
+    .line 1408
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
 
-    .line 1394
+    .line 1410
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     sget-object v3, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 1395
+    .line 1411
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
@@ -1424,14 +1424,14 @@
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    .line 1396
+    .line 1412
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     const v3, 0x36ffffff
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1397
+    .line 1413
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
 
     move-result-object v2
@@ -1452,35 +1452,35 @@
 
     invoke-virtual {v1, v7, v2, v3, v4}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
 
-    .line 1398
+    .line 1414
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->p:Landroid/graphics/Paint;
 
     sget-object v3, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 1400
+    .line 1416
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->tp:Landroid/graphics/Paint;
 
     sget-object v3, Landroid/graphics/Paint$Align;->LEFT:Landroid/graphics/Paint$Align;
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
 
-    .line 1401
+    .line 1417
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->tp:Landroid/graphics/Paint;
 
     const/4 v3, -0x1
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1402
+    .line 1418
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->tp:Landroid/graphics/Paint;
 
     sget-object v3, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
 
-    .line 1403
+    .line 1419
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->tp:Landroid/graphics/Paint;
 
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
@@ -1495,7 +1495,7 @@
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    .line 1404
+    .line 1420
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
 
     move-result-object v2
@@ -1524,7 +1524,7 @@
 
     invoke-virtual {v1, v5, v2, v3, v4}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    .line 1405
+    .line 1421
     const-string v2, "English"
 
     const-string v3, "Hindi"
@@ -1535,7 +1535,7 @@
 
     move-result-object v2
 
-    .line 1406
+    .line 1422
     nop
 
     :goto_4
@@ -1543,7 +1543,7 @@
 
     if-ge v11, v3, :cond_b
 
-    .line 1407
+    .line 1423
     iget-object v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->tp:Landroid/graphics/Paint;
 
     if-nez v11, :cond_a
@@ -1558,7 +1558,7 @@
     :goto_5
     invoke-virtual {v3, v4}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1408
+    .line 1424
     iget-object v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->tp:Landroid/graphics/Paint;
 
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
@@ -1573,7 +1573,7 @@
 
     invoke-virtual {v3, v4}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    .line 1409
+    .line 1425
     aget-object v3, v2, v11
 
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->getContext()Landroid/content/Context;
@@ -1610,20 +1610,20 @@
 
     invoke-virtual {v1, v3, v4, v5, v6}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    .line 1406
+    .line 1422
     add-int/lit8 v11, v11, 0x1
 
     goto :goto_4
 
-    .line 1412
+    .line 1428
     :cond_b
     :goto_6
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
 
-    .line 1413
+    .line 1429
     return-void
 
-    .line 1338
+    .line 1354
     :cond_c
     :goto_7
     return-void
@@ -1632,7 +1632,7 @@
 .method public setParams(II)V
     .locals 1
 
-    .line 1252
+    .line 1268
     const/16 v0, 0x28
 
     invoke-static {v0, p1}, Ljava/lang/Math;->min(II)I
@@ -1647,7 +1647,7 @@
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->blurPx:I
 
-    .line 1253
+    .line 1269
     const/16 p1, 0x64
 
     invoke-static {p1, p2}, Ljava/lang/Math;->min(II)I
@@ -1660,9 +1660,9 @@
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->transPct:I
 
-    .line 1254
+    .line 1270
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$BlurPreviewView;->invalidate()V
 
-    .line 1255
+    .line 1271
     return-void
 .end method

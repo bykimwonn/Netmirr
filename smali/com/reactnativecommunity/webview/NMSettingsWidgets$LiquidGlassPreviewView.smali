@@ -60,56 +60,56 @@
 .method public constructor <init>(Landroid/content/Context;)V
     .locals 3
 
-    .line 930
+    .line 946
     invoke-direct {p0, p1}, Landroid/view/View;-><init>(Landroid/content/Context;)V
 
-    .line 913
+    .line 929
     const/4 p1, 0x3
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallpaperKind:I
 
-    .line 914
+    .line 930
     const/16 p1, 0xa0
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgSize:I
 
-    .line 915
+    .line 931
     const/4 p1, 0x0
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgDepth:F
 
-    .line 916
+    .line 932
     const/high16 v0, 0x40400000    # 3.0f
 
     iput v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgBend:F
 
-    .line 917
+    .line 933
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgDisp:F
 
-    .line 918
+    .line 934
     const p1, 0x3f6147ae    # 0.88f
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgZoom:F
 
-    .line 919
+    .line 935
     const p1, 0x40333333    # 2.8f
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgFrost:F
 
-    .line 920
+    .line 936
     const/4 p1, 0x1
 
     iput-boolean p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgEnabled:Z
 
-    .line 921
+    .line 937
     const/high16 v0, -0x40800000    # -1.0f
 
     iput v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
-    .line 922
+    .line 938
     iput v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensY:F
 
-    .line 924
+    .line 940
     const/4 v1, 0x0
 
     iput v1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->cachedW:I
@@ -120,41 +120,41 @@
 
     iput v2, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->cachedKind:I
 
-    .line 925
+    .line 941
     new-instance v2, Landroid/graphics/Paint;
 
     invoke-direct {v2, p1}, Landroid/graphics/Paint;-><init>(I)V
 
     iput-object v2, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->paint:Landroid/graphics/Paint;
 
-    .line 926
+    .line 942
     new-instance v2, Landroid/graphics/Paint;
 
     invoke-direct {v2, p1}, Landroid/graphics/Paint;-><init>(I)V
 
     iput-object v2, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
-    .line 927
+    .line 943
     new-instance p1, Landroid/graphics/Path;
 
     invoke-direct {p1}, Landroid/graphics/Path;-><init>()V
 
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->clipPath:Landroid/graphics/Path;
 
-    .line 1027
+    .line 1043
     iput v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->cachedFrost:F
 
-    .line 1028
+    .line 1044
     iput v1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->cachedWallHash:I
 
-    .line 931
+    .line 947
     return-void
 .end method
 
 .method private ensureWallpaper(II)V
     .locals 27
 
-    .line 969
+    .line 985
     move-object/from16 v0, p0
 
     move/from16 v1, p1
@@ -181,19 +181,19 @@
 
     return-void
 
-    .line 970
+    .line 986
     :cond_0
     iput v1, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->cachedW:I
 
-    .line 971
+    .line 987
     iput v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->cachedH:I
 
-    .line 972
+    .line 988
     iget v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallpaperKind:I
 
     iput v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->cachedKind:I
 
-    .line 973
+    .line 989
     sget-object v3, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
 
     invoke-static {v1, v2, v3}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
@@ -202,28 +202,28 @@
 
     iput-object v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallBmp:Landroid/graphics/Bitmap;
 
-    .line 974
+    .line 990
     new-instance v3, Landroid/graphics/Canvas;
 
     iget-object v4, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallBmp:Landroid/graphics/Bitmap;
 
     invoke-direct {v3, v4}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
 
-    .line 975
+    .line 991
     new-instance v10, Landroid/graphics/Paint;
 
     const/4 v11, 0x1
 
     invoke-direct {v10, v11}, Landroid/graphics/Paint;-><init>(I)V
 
-    .line 976
+    .line 992
     iget v4, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallpaperKind:I
 
     const/4 v13, 0x3
 
     if-ne v4, v13, :cond_3
 
-    .line 977
+    .line 993
     new-instance v4, Landroid/graphics/LinearGradient;
 
     int-to-float v9, v2
@@ -256,7 +256,7 @@
 
     invoke-virtual {v10, v4}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 978
+    .line 994
     int-to-float v15, v1
 
     const/4 v5, 0x0
@@ -275,17 +275,17 @@
 
     invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    .line 979
+    .line 995
     const v4, 0x3f4ccccd    # 0.8f
 
     mul-float/2addr v15, v4
 
-    .line 980
+    .line 996
     const v4, 0x3f8ccccd    # 1.1f
 
     mul-float v9, v16, v4
 
-    .line 981
+    .line 997
     invoke-static/range {p1 .. p2}, Ljava/lang/Math;->max(II)I
 
     move-result v1
@@ -296,10 +296,10 @@
 
     mul-float/2addr v1, v2
 
-    .line 982
+    .line 998
     nop
 
-    .line 983
+    .line 999
     const/4 v4, 0x0
 
     :goto_0
@@ -307,7 +307,7 @@
 
     if-ge v4, v5, :cond_2
 
-    .line 984
+    .line 1000
     int-to-double v6, v4
 
     int-to-double v12, v5
@@ -322,20 +322,20 @@
 
     add-double/2addr v6, v12
 
-    .line 985
+    .line 1001
     const-wide v12, 0x3fb16872b020c49cL    # 0.068
 
     add-double/2addr v12, v6
 
-    .line 986
+    .line 1002
     new-instance v5, Landroid/graphics/Path;
 
     invoke-direct {v5}, Landroid/graphics/Path;-><init>()V
 
-    .line 987
+    .line 1003
     invoke-virtual {v5, v15, v9}, Landroid/graphics/Path;->moveTo(FF)V
 
-    .line 988
+    .line 1004
     move-object/from16 v25, v3
 
     invoke-static {v6, v7}, Ljava/lang/Math;->cos(D)D
@@ -362,7 +362,7 @@
 
     invoke-virtual {v5, v2, v14}, Landroid/graphics/Path;->lineTo(FF)V
 
-    .line 989
+    .line 1005
     invoke-static {v12, v13}, Ljava/lang/Math;->cos(D)D
 
     move-result-wide v14
@@ -385,13 +385,13 @@
 
     invoke-virtual {v5, v15, v2}, Landroid/graphics/Path;->lineTo(FF)V
 
-    .line 990
+    .line 1006
     invoke-virtual {v5}, Landroid/graphics/Path;->close()V
 
-    .line 991
+    .line 1007
     new-instance v2, Landroid/graphics/LinearGradient;
 
-    .line 992
+    .line 1008
     invoke-static {v6, v7}, Ljava/lang/Math;->cos(D)D
 
     move-result-wide v12
@@ -418,7 +418,7 @@
 
     add-float v19, v9, v6
 
-    .line 994
+    .line 1010
     rem-int/lit8 v6, v4, 0x2
 
     const/4 v7, 0x4
@@ -453,7 +453,7 @@
 
     goto :goto_1
 
-    .line 995
+    .line 1011
     :cond_1
     const/4 v3, 0x2
 
@@ -494,25 +494,25 @@
 
     invoke-direct/range {v17 .. v24}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    .line 991
+    .line 1007
     invoke-virtual {v10, v2}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 997
+    .line 1013
     move-object/from16 v13, v25
 
     invoke-virtual {v13, v5, v10}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
-    .line 998
+    .line 1014
     const/4 v2, 0x0
 
     invoke-virtual {v10, v2}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 999
+    .line 1015
     sget-object v2, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
     invoke-virtual {v10, v2}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 1000
+    .line 1016
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->getContext()Landroid/content/Context;
 
     move-result-object v2
@@ -525,20 +525,20 @@
 
     invoke-virtual {v10, v2}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    .line 1001
+    .line 1017
     const v2, -0x26fdf6f0
 
     invoke-virtual {v10, v2}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1002
+    .line 1018
     invoke-virtual {v13, v5, v10}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
-    .line 1003
+    .line 1019
     sget-object v2, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
     invoke-virtual {v10, v2}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 983
+    .line 999
     add-int/lit8 v4, v4, 0x1
 
     move-object v3, v13
@@ -549,7 +549,7 @@
 
     goto/16 :goto_0
 
-    .line 1005
+    .line 1021
     :cond_2
     goto/16 :goto_4
 
@@ -560,7 +560,7 @@
 
     if-nez v4, :cond_4
 
-    .line 1006
+    .line 1022
     new-instance v3, Landroid/graphics/LinearGradient;
 
     int-to-float v7, v1
@@ -595,7 +595,7 @@
 
     invoke-virtual {v10, v3}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1007
+    .line 1023
     const/4 v5, 0x0
 
     const/4 v6, 0x0
@@ -608,13 +608,13 @@
 
     goto/16 :goto_4
 
-    .line 1008
+    .line 1024
     :cond_4
     iget v4, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallpaperKind:I
 
     if-ne v4, v11, :cond_5
 
-    .line 1009
+    .line 1025
     new-instance v3, Landroid/graphics/LinearGradient;
 
     int-to-float v7, v1
@@ -649,7 +649,7 @@
 
     invoke-virtual {v10, v3}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1010
+    .line 1026
     const/4 v5, 0x0
 
     const/4 v6, 0x0
@@ -662,7 +662,7 @@
 
     goto/16 :goto_4
 
-    .line 1011
+    .line 1027
     :cond_5
     iget v4, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallpaperKind:I
 
@@ -670,7 +670,7 @@
 
     if-ne v4, v3, :cond_6
 
-    .line 1012
+    .line 1028
     new-instance v3, Landroid/graphics/LinearGradient;
 
     int-to-float v8, v2
@@ -703,7 +703,7 @@
 
     invoke-virtual {v10, v3}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1013
+    .line 1029
     const/4 v6, 0x0
 
     int-to-float v7, v1
@@ -718,7 +718,7 @@
 
     goto/16 :goto_4
 
-    .line 1015
+    .line 1031
     :cond_6
     new-instance v3, Landroid/graphics/LinearGradient;
 
@@ -754,7 +754,7 @@
 
     invoke-virtual {v10, v3}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1016
+    .line 1032
     const/4 v5, 0x0
 
     const/4 v6, 0x0
@@ -769,22 +769,22 @@
 
     invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    .line 1017
+    .line 1033
     const/4 v3, 0x0
 
     invoke-virtual {v10, v3}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1018
+    .line 1034
     const v3, 0x1e0f172a
 
     invoke-virtual {v10, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1019
+    .line 1035
     const/high16 v3, 0x40000000    # 2.0f
 
     invoke-virtual {v10, v3}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    .line 1020
+    .line 1036
     const/high16 v3, 0x41a00000    # 20.0f
 
     move v11, v3
@@ -822,7 +822,7 @@
 
     goto :goto_2
 
-    .line 1021
+    .line 1037
     :cond_7
     nop
 
@@ -857,21 +857,21 @@
 
     goto :goto_3
 
-    .line 1023
+    .line 1039
     :cond_8
     :goto_4
     const/4 v1, 0x0
 
     iput-object v1, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->blurSrcBmp:Landroid/graphics/Bitmap;
 
-    .line 1024
+    .line 1040
     return-void
 .end method
 
 .method private getFrostedWallpaper(II)Landroid/graphics/Bitmap;
     .locals 23
 
-    .line 1031
+    .line 1047
     move-object/from16 v0, p0
 
     move/from16 v1, p1
@@ -900,7 +900,7 @@
 
     move-result v3
 
-    .line 1032
+    .line 1048
     if-lez v3, :cond_9
 
     iget-object v5, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallBmp:Landroid/graphics/Bitmap;
@@ -909,7 +909,7 @@
 
     goto/16 :goto_7
 
-    .line 1033
+    .line 1049
     :cond_0
     iget v5, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallpaperKind:I
 
@@ -921,7 +921,7 @@
 
     add-int/2addr v5, v2
 
-    .line 1034
+    .line 1050
     iget-object v6, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->blurSrcBmp:Landroid/graphics/Bitmap;
 
     if-eqz v6, :cond_1
@@ -946,21 +946,21 @@
 
     if-ne v6, v5, :cond_1
 
-    .line 1035
+    .line 1051
     iget-object v1, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->blurSrcBmp:Landroid/graphics/Bitmap;
 
     return-object v1
 
-    .line 1037
+    .line 1053
     :cond_1
     int-to-float v6, v3
 
     iput v6, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->cachedFrost:F
 
-    .line 1038
+    .line 1054
     iput v5, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->cachedWallHash:I
 
-    .line 1039
+    .line 1055
     div-int/lit8 v5, v1, 0x4
 
     const/16 v6, 0x18
@@ -969,14 +969,14 @@
 
     move-result v5
 
-    .line 1040
+    .line 1056
     div-int/lit8 v7, v2, 0x4
 
     invoke-static {v6, v7}, Ljava/lang/Math;->max(II)I
 
     move-result v6
 
-    .line 1041
+    .line 1057
     iget-object v7, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallBmp:Landroid/graphics/Bitmap;
 
     const/4 v15, 0x1
@@ -985,12 +985,12 @@
 
     move-result-object v14
 
-    .line 1042
+    .line 1058
     mul-int v13, v5, v6
 
     new-array v12, v13, [I
 
-    .line 1043
+    .line 1059
     const/4 v11, 0x0
 
     const/16 v16, 0x0
@@ -1017,17 +1017,17 @@
 
     invoke-virtual/range {v7 .. v14}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
 
-    .line 1044
+    .line 1060
     new-array v4, v4, [I
 
-    .line 1045
+    .line 1061
     div-int/lit8 v3, v3, 0x3
 
     invoke-static {v15, v3}, Ljava/lang/Math;->max(II)I
 
     move-result v3
 
-    .line 1046
+    .line 1062
     const/4 v7, 0x0
 
     :goto_0
@@ -1035,25 +1035,25 @@
 
     if-ge v7, v8, :cond_8
 
-    .line 1047
+    .line 1063
     const/4 v8, 0x0
 
     :goto_1
     if-ge v8, v6, :cond_4
 
-    .line 1048
+    .line 1064
     mul-int v10, v8, v5
 
-    .line 1049
+    .line 1065
     const/4 v11, 0x0
 
     :goto_2
     if-ge v11, v5, :cond_3
 
-    .line 1050
+    .line 1066
     nop
 
-    .line 1051
+    .line 1067
     sub-int v12, v11, v3
 
     const/4 v13, 0x0
@@ -1070,7 +1070,7 @@
 
     move-result v13
 
-    .line 1052
+    .line 1068
     const/4 v14, 0x0
 
     const/16 v19, 0x0
@@ -1082,12 +1082,12 @@
     :goto_3
     if-gt v12, v13, :cond_2
 
-    .line 1053
+    .line 1069
     add-int v22, v10, v12
 
     aget v15, v17, v22
 
-    .line 1054
+    .line 1070
     shr-int/lit8 v9, v15, 0x10
 
     and-int/lit16 v9, v9, 0xff
@@ -1106,14 +1106,14 @@
 
     add-int/lit8 v19, v19, 0x1
 
-    .line 1052
+    .line 1068
     add-int/lit8 v12, v12, 0x1
 
     const/4 v15, 0x1
 
     goto :goto_3
 
-    .line 1056
+    .line 1072
     :cond_2
     add-int v9, v10, v11
 
@@ -1137,14 +1137,14 @@
 
     aput v12, v4, v9
 
-    .line 1049
+    .line 1065
     add-int/lit8 v11, v11, 0x1
 
     const/4 v15, 0x1
 
     goto :goto_2
 
-    .line 1047
+    .line 1063
     :cond_3
     add-int/lit8 v8, v8, 0x1
 
@@ -1152,23 +1152,23 @@
 
     goto :goto_1
 
-    .line 1059
+    .line 1075
     :cond_4
     const/4 v13, 0x0
 
     :goto_4
     if-ge v13, v5, :cond_7
 
-    .line 1060
+    .line 1076
     const/4 v8, 0x0
 
     :goto_5
     if-ge v8, v6, :cond_6
 
-    .line 1061
+    .line 1077
     nop
 
-    .line 1062
+    .line 1078
     sub-int v9, v8, v3
 
     const/4 v10, 0x0
@@ -1185,7 +1185,7 @@
 
     move-result v11
 
-    .line 1063
+    .line 1079
     move v12, v10
 
     move v14, v12
@@ -1197,14 +1197,14 @@
     :goto_6
     if-gt v9, v11, :cond_5
 
-    .line 1064
+    .line 1080
     mul-int v19, v9, v5
 
     add-int v19, v19, v13
 
     aget v10, v4, v19
 
-    .line 1065
+    .line 1081
     move/from16 v19, v3
 
     shr-int/lit8 v3, v10, 0x10
@@ -1225,7 +1225,7 @@
 
     add-int/lit8 v14, v14, 0x1
 
-    .line 1063
+    .line 1079
     add-int/lit8 v9, v9, 0x1
 
     move/from16 v3, v19
@@ -1234,7 +1234,7 @@
 
     goto :goto_6
 
-    .line 1067
+    .line 1083
     :cond_5
     move/from16 v19, v3
 
@@ -1262,14 +1262,14 @@
 
     aput v9, v17, v3
 
-    .line 1060
+    .line 1076
     add-int/lit8 v8, v8, 0x1
 
     move/from16 v3, v19
 
     goto :goto_5
 
-    .line 1059
+    .line 1075
     :cond_6
     move/from16 v19, v3
 
@@ -1279,7 +1279,7 @@
 
     goto :goto_4
 
-    .line 1046
+    .line 1062
     :cond_7
     move/from16 v19, v3
 
@@ -1289,7 +1289,7 @@
 
     goto/16 :goto_0
 
-    .line 1071
+    .line 1087
     :cond_8
     const/4 v11, 0x0
 
@@ -1309,7 +1309,7 @@
 
     invoke-virtual/range {v7 .. v14}, Landroid/graphics/Bitmap;->setPixels([IIIIIII)V
 
-    .line 1072
+    .line 1088
     move-object/from16 v3, v18
 
     const/4 v4, 0x1
@@ -1320,12 +1320,12 @@
 
     iput-object v1, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->blurSrcBmp:Landroid/graphics/Bitmap;
 
-    .line 1073
+    .line 1089
     iget-object v1, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->blurSrcBmp:Landroid/graphics/Bitmap;
 
     return-object v1
 
-    .line 1032
+    .line 1048
     :cond_9
     :goto_7
     iget-object v1, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallBmp:Landroid/graphics/Bitmap;
@@ -1338,7 +1338,7 @@
 .method protected onDraw(Landroid/graphics/Canvas;)V
     .locals 18
 
-    .line 1078
+    .line 1094
     move-object/from16 v0, p0
 
     move-object/from16 v1, p1
@@ -1347,23 +1347,23 @@
 
     move-result v2
 
-    .line 1079
+    .line 1095
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->getHeight()I
 
     move-result v3
 
-    .line 1080
+    .line 1096
     if-lez v2, :cond_9
 
     if-gtz v3, :cond_0
 
     goto/16 :goto_0
 
-    .line 1081
+    .line 1097
     :cond_0
     invoke-direct {v0, v2, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->ensureWallpaper(II)V
 
-    .line 1082
+    .line 1098
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->getContext()Landroid/content/Context;
 
     move-result-object v4
@@ -1374,12 +1374,12 @@
 
     move-result v4
 
-    .line 1083
+    .line 1099
     iget-object v5, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->clipPath:Landroid/graphics/Path;
 
     invoke-virtual {v5}, Landroid/graphics/Path;->reset()V
 
-    .line 1084
+    .line 1100
     iget-object v5, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->clipPath:Landroid/graphics/Path;
 
     new-instance v6, Landroid/graphics/RectF;
@@ -1396,15 +1396,15 @@
 
     invoke-virtual {v5, v6, v4, v4, v10}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Path$Direction;)V
 
-    .line 1085
+    .line 1101
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    .line 1086
+    .line 1102
     iget-object v4, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->clipPath:Landroid/graphics/Path;
 
     invoke-virtual {v1, v4}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
 
-    .line 1087
+    .line 1103
     iget-object v4, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallBmp:Landroid/graphics/Bitmap;
 
     const/4 v5, 0x0
@@ -1415,13 +1415,13 @@
 
     invoke-virtual {v1, v4, v9, v9, v5}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
 
-    .line 1089
+    .line 1105
     :cond_1
     iget-boolean v4, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgEnabled:Z
 
     if-eqz v4, :cond_8
 
-    .line 1090
+    .line 1106
     iget v4, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     cmpg-float v4, v4, v9
@@ -1434,7 +1434,7 @@
 
     if-gez v4, :cond_3
 
-    .line 1091
+    .line 1107
     :cond_2
     const/high16 v4, 0x3f000000    # 0.5f
 
@@ -1442,12 +1442,12 @@
 
     iput v7, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
-    .line 1092
+    .line 1108
     mul-float/2addr v8, v4
 
     iput v8, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensY:F
 
-    .line 1094
+    .line 1110
     :cond_3
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->getContext()Landroid/content/Context;
 
@@ -1477,14 +1477,14 @@
 
     move-result v4
 
-    .line 1097
+    .line 1113
     iget-object v6, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
     sget-object v7, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
     invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 1098
+    .line 1114
     iget-object v6, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
     new-instance v7, Landroid/graphics/RadialGradient;
@@ -1539,7 +1539,7 @@
 
     invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1100
+    .line 1116
     iget v6, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     iget v7, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensY:F
@@ -1558,25 +1558,25 @@
 
     invoke-virtual {v1, v6, v7, v8, v9}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    .line 1101
+    .line 1117
     iget-object v6, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
     invoke-virtual {v6, v5}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1103
+    .line 1119
     invoke-direct {v0, v2, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->getFrostedWallpaper(II)Landroid/graphics/Bitmap;
 
     move-result-object v2
 
-    .line 1104
+    .line 1120
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    .line 1105
+    .line 1121
     new-instance v3, Landroid/graphics/Path;
 
     invoke-direct {v3}, Landroid/graphics/Path;-><init>()V
 
-    .line 1106
+    .line 1122
     iget v6, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     iget v7, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensY:F
@@ -1585,10 +1585,10 @@
 
     invoke-virtual {v3, v6, v7, v4, v8}, Landroid/graphics/Path;->addCircle(FFFLandroid/graphics/Path$Direction;)V
 
-    .line 1107
+    .line 1123
     invoke-virtual {v1, v3}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
 
-    .line 1110
+    .line 1126
     const v3, 0x3c23d70a    # 0.01f
 
     const v6, 0x3d4ccccd    # 0.05f
@@ -1597,10 +1597,10 @@
 
     if-eqz v2, :cond_5
 
-    .line 1111
+    .line 1127
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    .line 1112
+    .line 1128
     const v8, 0x4019999a    # 2.4f
 
     iget v9, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgZoom:F
@@ -1615,17 +1615,17 @@
 
     move-result v8
 
-    .line 1113
+    .line 1129
     iget v9, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     iget v10, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensY:F
 
     invoke-virtual {v1, v9, v10}, Landroid/graphics/Canvas;->translate(FF)V
 
-    .line 1114
+    .line 1130
     invoke-virtual {v1, v8, v8}, Landroid/graphics/Canvas;->scale(FF)V
 
-    .line 1115
+    .line 1131
     iget v8, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     neg-float v8, v8
@@ -1636,17 +1636,17 @@
 
     invoke-virtual {v1, v8, v9}, Landroid/graphics/Canvas;->translate(FF)V
 
-    .line 1116
+    .line 1132
     iget-object v8, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->paint:Landroid/graphics/Paint;
 
     const/4 v9, 0x0
 
     invoke-virtual {v1, v2, v9, v9, v8}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
 
-    .line 1117
+    .line 1133
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
 
-    .line 1119
+    .line 1135
     iget v8, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgDepth:F
 
     const v9, 0x3ba3d70a    # 0.005f
@@ -1661,7 +1661,7 @@
 
     if-lez v8, :cond_5
 
-    .line 1120
+    .line 1136
     :cond_4
     iget v8, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgDepth:F
 
@@ -1683,20 +1683,20 @@
 
     move-result v8
 
-    .line 1121
+    .line 1137
     cmpl-float v10, v8, v3
 
     if-lez v10, :cond_5
 
-    .line 1122
+    .line 1138
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    .line 1123
+    .line 1139
     new-instance v10, Landroid/graphics/Path;
 
     invoke-direct {v10}, Landroid/graphics/Path;-><init>()V
 
-    .line 1124
+    .line 1140
     iget v11, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     iget v12, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensY:F
@@ -1705,12 +1705,12 @@
 
     invoke-virtual {v10, v11, v12, v4, v13}, Landroid/graphics/Path;->addCircle(FFFLandroid/graphics/Path$Direction;)V
 
-    .line 1125
+    .line 1141
     new-instance v11, Landroid/graphics/Path;
 
     invoke-direct {v11}, Landroid/graphics/Path;-><init>()V
 
-    .line 1126
+    .line 1142
     iget v12, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     iget v13, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensY:F
@@ -1733,22 +1733,22 @@
 
     invoke-virtual {v11, v12, v13, v9, v14}, Landroid/graphics/Path;->addCircle(FFFLandroid/graphics/Path$Direction;)V
 
-    .line 1127
+    .line 1143
     sget-object v9, Landroid/graphics/Path$Op;->DIFFERENCE:Landroid/graphics/Path$Op;
 
     invoke-virtual {v10, v11, v9}, Landroid/graphics/Path;->op(Landroid/graphics/Path;Landroid/graphics/Path$Op;)Z
 
-    .line 1128
+    .line 1144
     invoke-virtual {v1, v10}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
 
-    .line 1129
+    .line 1145
     iget v9, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     iget v10, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensY:F
 
     invoke-virtual {v1, v9, v10}, Landroid/graphics/Canvas;->translate(FF)V
 
-    .line 1130
+    .line 1146
     iget v9, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgZoom:F
 
     add-float/2addr v8, v7
@@ -1761,10 +1761,10 @@
 
     move-result v8
 
-    .line 1131
+    .line 1147
     invoke-virtual {v1, v8, v8}, Landroid/graphics/Canvas;->scale(FF)V
 
-    .line 1132
+    .line 1148
     iget v8, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     neg-float v8, v8
@@ -1775,17 +1775,17 @@
 
     invoke-virtual {v1, v8, v9}, Landroid/graphics/Canvas;->translate(FF)V
 
-    .line 1133
+    .line 1149
     iget-object v8, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->paint:Landroid/graphics/Paint;
 
     const/4 v9, 0x0
 
     invoke-virtual {v1, v2, v9, v9, v8}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
 
-    .line 1134
+    .line 1150
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
 
-    .line 1140
+    .line 1156
     :cond_5
     iget v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgFrost:F
 
@@ -1793,14 +1793,14 @@
 
     if-lez v2, :cond_6
 
-    .line 1141
+    .line 1157
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
     sget-object v6, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
     invoke-virtual {v2, v6}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 1142
+    .line 1158
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
     iget v6, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgFrost:F
@@ -1831,7 +1831,7 @@
 
     invoke-virtual {v2, v6}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1143
+    .line 1159
     iget v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     iget v6, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensY:F
@@ -1840,7 +1840,7 @@
 
     invoke-virtual {v1, v2, v6, v4, v8}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    .line 1146
+    .line 1162
     :cond_6
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
@@ -1866,7 +1866,7 @@
 
     add-float/2addr v8, v9
 
-    .line 1147
+    .line 1163
     invoke-static {v8}, Ljava/lang/Math;->round(F)I
 
     move-result v8
@@ -1899,10 +1899,10 @@
 
     invoke-direct/range {v10 .. v16}, Landroid/graphics/RadialGradient;-><init>(FFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    .line 1146
+    .line 1162
     invoke-virtual {v2, v6}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1149
+    .line 1165
     iget v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     iget v6, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensY:F
@@ -1911,29 +1911,29 @@
 
     invoke-virtual {v1, v2, v6, v4, v8}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    .line 1150
+    .line 1166
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
     invoke-virtual {v2, v5}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1151
+    .line 1167
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
 
-    .line 1153
+    .line 1169
     iget v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgDisp:F
 
     cmpl-float v2, v2, v3
 
     if-lez v2, :cond_7
 
-    .line 1154
+    .line 1170
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
     sget-object v3, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 1155
+    .line 1171
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->getContext()Landroid/content/Context;
@@ -1948,7 +1948,7 @@
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    .line 1156
+    .line 1172
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
     iget v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgDisp:F
@@ -1971,7 +1971,7 @@
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1157
+    .line 1173
     iget v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->getContext()Landroid/content/Context;
@@ -1990,7 +1990,7 @@
 
     invoke-virtual {v1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    .line 1160
+    .line 1176
     :cond_7
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
@@ -1998,7 +1998,7 @@
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 1161
+    .line 1177
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
     invoke-virtual/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->getContext()Landroid/content/Context;
@@ -2013,14 +2013,14 @@
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    .line 1162
+    .line 1178
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensPaint:Landroid/graphics/Paint;
 
     const v3, -0x55000001
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1163
+    .line 1179
     iget v2, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
     iget v3, v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensY:F
@@ -2029,14 +2029,14 @@
 
     invoke-virtual {v1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    .line 1165
+    .line 1181
     :cond_8
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
 
-    .line 1166
+    .line 1182
     return-void
 
-    .line 1080
+    .line 1096
     :cond_9
     :goto_0
     return-void
@@ -2058,12 +2058,12 @@
 .method public onTouchEvent(Landroid/view/MotionEvent;)Z
     .locals 3
 
-    .line 954
+    .line 970
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionMasked()I
 
     move-result v0
 
-    .line 955
+    .line 971
     const/4 v1, 0x1
 
     if-eqz v0, :cond_4
@@ -2074,7 +2074,7 @@
 
     goto :goto_1
 
-    .line 961
+    .line 977
     :cond_0
     if-eq v0, v1, :cond_2
 
@@ -2084,7 +2084,7 @@
 
     goto :goto_0
 
-    .line 965
+    .line 981
     :cond_1
     invoke-super {p0, p1}, Landroid/view/View;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
@@ -2092,7 +2092,7 @@
 
     return p1
 
-    .line 962
+    .line 978
     :cond_2
     :goto_0
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->getParent()Landroid/view/ViewParent;
@@ -2109,11 +2109,11 @@
 
     invoke-interface {p1, v0}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
 
-    .line 963
+    .line 979
     :cond_3
     return v1
 
-    .line 956
+    .line 972
     :cond_4
     :goto_1
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->getParent()Landroid/view/ViewParent;
@@ -2128,7 +2128,7 @@
 
     invoke-interface {v0, v1}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
 
-    .line 957
+    .line 973
     :cond_5
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->getWidth()I
 
@@ -2152,7 +2152,7 @@
 
     iput v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensX:F
 
-    .line 958
+    .line 974
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->getHeight()I
 
     move-result v0
@@ -2173,64 +2173,64 @@
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lensY:F
 
-    .line 959
+    .line 975
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->invalidate()V
 
-    .line 960
+    .line 976
     return v1
 .end method
 
 .method public setParams(ZIFFFFF)V
     .locals 0
 
-    .line 942
+    .line 958
     iput-boolean p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgEnabled:Z
 
-    .line 943
+    .line 959
     iput p2, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgSize:I
 
-    .line 944
+    .line 960
     iput p3, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgDepth:F
 
-    .line 945
+    .line 961
     iput p4, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgBend:F
 
-    .line 946
+    .line 962
     iput p5, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgDisp:F
 
-    .line 947
+    .line 963
     iput p6, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgZoom:F
 
-    .line 948
+    .line 964
     iput p7, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->lgFrost:F
 
-    .line 949
+    .line 965
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->invalidate()V
 
-    .line 950
+    .line 966
     return-void
 .end method
 
 .method public setWallpaperKind(I)V
     .locals 1
 
-    .line 934
+    .line 950
     iget v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallpaperKind:I
 
     if-eq v0, p1, :cond_0
 
-    .line 935
+    .line 951
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->wallpaperKind:I
 
-    .line 936
+    .line 952
     const/4 p1, -0x1
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->cachedKind:I
 
-    .line 937
+    .line 953
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$LiquidGlassPreviewView;->invalidate()V
 
-    .line 939
+    .line 955
     :cond_0
     return-void
 .end method

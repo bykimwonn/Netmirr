@@ -33,7 +33,7 @@
         }
     .end annotation
 
-    .line 578
+    .line 594
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch$1;->this$0:Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -46,12 +46,12 @@
 .method public onClick(Landroid/view/View;)V
     .locals 2
 
-    .line 581
+    .line 597
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch$1;->this$0:Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;
 
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch$1;->this$0:Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->-$$Nest$fgetchecked(Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;)Z
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->access$000(Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;)Z
 
     move-result v0
 
@@ -61,6 +61,6 @@
 
     invoke-virtual {p1, v0, v1, v1}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->setChecked(ZZZ)V
 
-    .line 582
+    .line 598
     return-void
 .end method

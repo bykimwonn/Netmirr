@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    .line 928
+    .line 914
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$26;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     iput-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$26;->val$ctx:Landroid/content/Context;
@@ -56,22 +56,31 @@
 
 # virtual methods
 .method public onClick(Landroid/view/View;)V
-    .locals 2
+    .locals 5
 
-    .line 929
-    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$26;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
-
+    .line 916
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$26;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    iget-object v1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$26;->val$ctx:Landroid/content/Context;
+    const-string v1, "Reset Appearance"
 
-    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$mbuildAppearancePage(Lcom/reactnativecommunity/webview/NMSettingsController;Landroid/content/Context;)Landroid/view/View;
+    filled-new-array {v1}, [Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    const-string v1, "appearance"
+    const/4 v2, 0x1
 
-    invoke-virtual {p1, v1, v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->pushPage(Ljava/lang/String;Landroid/view/View;)V
+    new-array v2, v2, [Ljava/lang/Runnable;
 
+    new-instance v3, Lcom/reactnativecommunity/webview/NMSettingsController$26$1;
+
+    invoke-direct {v3, p0}, Lcom/reactnativecommunity/webview/NMSettingsController$26$1;-><init>(Lcom/reactnativecommunity/webview/NMSettingsController$26;)V
+
+    const/4 v4, 0x0
+
+    aput-object v3, v2, v4
+
+    invoke-virtual {v0, p1, v1, v2}, Lcom/reactnativecommunity/webview/NMSettingsController;->showDropdown(Landroid/view/View;[Ljava/lang/String;[Ljava/lang/Runnable;)V
+
+    .line 929
     return-void
 .end method

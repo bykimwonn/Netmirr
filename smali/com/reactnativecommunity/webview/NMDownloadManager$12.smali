@@ -49,14 +49,14 @@
 
     .line 1818
     :try_start_0
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsOfflineWv()Landroid/webkit/WebView;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1300()Landroid/webkit/WebView;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
     .line 1819
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsOfflineWv()Landroid/webkit/WebView;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1300()Landroid/webkit/WebView;
 
     move-result-object v0
 
@@ -67,7 +67,7 @@
     if-eqz v0, :cond_0
 
     .line 1820
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsOfflineWv()Landroid/webkit/WebView;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1300()Landroid/webkit/WebView;
 
     move-result-object v0
 
@@ -80,7 +80,7 @@
     :cond_0
     const/4 v0, 0x0
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfputsOfflineWv(Landroid/webkit/WebView;)V
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1302(Landroid/webkit/WebView;)Landroid/webkit/WebView;
 
     .line 1825
     :cond_1
@@ -198,16 +198,16 @@
     invoke-virtual {v2, v0, v1}, Landroid/app/Activity;->addContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 1877
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfputsOfflineWv(Landroid/webkit/WebView;)V
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1302(Landroid/webkit/WebView;)Landroid/webkit/WebView;
 
     .line 1878
-    iget-object v1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$12;->val$base:Ljava/lang/String;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    iget-object v2, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$12;->val$base:Ljava/lang/String;
 
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 

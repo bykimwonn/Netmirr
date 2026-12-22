@@ -50,7 +50,7 @@
 
     const-string v0, "app.netmirror.nmv2"
 
-    invoke-static {p1, v0}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$smcopyText(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$700(Landroid/content/Context;Ljava/lang/String;)V
 
     return-void
 .end method

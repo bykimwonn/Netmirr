@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 84
+    .line 89
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$1;->val$act:Landroid/app/Activity;
 
     iput-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$1;->val$initialSubpage:Ljava/lang/String;
@@ -47,18 +47,18 @@
 .method public run()V
     .locals 3
 
-    .line 87
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$sfgetsInstance()Lcom/reactnativecommunity/webview/NMSettingsController;
+    .line 92
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$000()Lcom/reactnativecommunity/webview/NMSettingsController;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$sfgetsInstance()Lcom/reactnativecommunity/webview/NMSettingsController;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$000()Lcom/reactnativecommunity/webview/NMSettingsController;
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetactivityRef(Lcom/reactnativecommunity/webview/NMSettingsController;)Ljava/lang/ref/WeakReference;
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$100(Lcom/reactnativecommunity/webview/NMSettingsController;)Ljava/lang/ref/WeakReference;
 
     move-result-object v0
 
@@ -70,21 +70,21 @@
 
     if-eq v0, v1, :cond_2
 
-    .line 88
+    .line 93
     :cond_0
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$sfgetsInstance()Lcom/reactnativecommunity/webview/NMSettingsController;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$000()Lcom/reactnativecommunity/webview/NMSettingsController;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$sfgetsInstance()Lcom/reactnativecommunity/webview/NMSettingsController;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$000()Lcom/reactnativecommunity/webview/NMSettingsController;
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$mdetachImmediate(Lcom/reactnativecommunity/webview/NMSettingsController;)V
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$200(Lcom/reactnativecommunity/webview/NMSettingsController;)V
 
-    .line 89
+    .line 94
     :cond_1
     new-instance v0, Lcom/reactnativecommunity/webview/NMSettingsController;
 
@@ -92,20 +92,20 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v0, v1, v2}, Lcom/reactnativecommunity/webview/NMSettingsController;-><init>(Landroid/app/Activity;Lcom/reactnativecommunity/webview/NMSettingsController-IA;)V
+    invoke-direct {v0, v1, v2}, Lcom/reactnativecommunity/webview/NMSettingsController;-><init>(Landroid/app/Activity;Lcom/reactnativecommunity/webview/NMSettingsController$1;)V
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$sfputsInstance(Lcom/reactnativecommunity/webview/NMSettingsController;)V
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$002(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    .line 91
+    .line 96
     :cond_2
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$sfgetsInstance()Lcom/reactnativecommunity/webview/NMSettingsController;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$000()Lcom/reactnativecommunity/webview/NMSettingsController;
 
     move-result-object v0
 
     iget-object v1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$1;->val$initialSubpage:Ljava/lang/String;
 
-    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$mshowInternal(Lcom/reactnativecommunity/webview/NMSettingsController;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$400(Lcom/reactnativecommunity/webview/NMSettingsController;Ljava/lang/String;)V
 
-    .line 92
+    .line 97
     return-void
 .end method

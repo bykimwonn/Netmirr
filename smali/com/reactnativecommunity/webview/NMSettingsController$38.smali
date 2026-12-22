@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    .line 1180
+    .line 1186
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$38;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     iput-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$38;->val$ctx:Landroid/content/Context;
@@ -58,18 +58,18 @@
 .method public onClick(Landroid/view/View;)V
     .locals 2
 
-    .line 1181
+    .line 1187
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$38;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$38;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     iget-object v1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$38;->val$ctx:Landroid/content/Context;
 
-    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$mbuildAssistivePage(Lcom/reactnativecommunity/webview/NMSettingsController;Landroid/content/Context;)Landroid/view/View;
+    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$2100(Lcom/reactnativecommunity/webview/NMSettingsController;Landroid/content/Context;)Landroid/view/View;
 
     move-result-object v0
 
-    const-string v1, "assistive"
+    const-string v1, "sys_intensity"
 
     invoke-virtual {p1, v1, v0}, Lcom/reactnativecommunity/webview/NMSettingsController;->pushPage(Ljava/lang/String;Landroid/view/View;)V
 

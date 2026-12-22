@@ -62,19 +62,19 @@
     .line 355
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$10;->val$host:Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;
 
-    iget-object v1, p0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$10;->val$title:Ljava/lang/String;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v2, "Clear All "
 
-    const-string v3, "Clear All "
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v1
 
-    move-result-object v2
+    iget-object v2, p0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$10;->val$title:Ljava/lang/String;
 
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 

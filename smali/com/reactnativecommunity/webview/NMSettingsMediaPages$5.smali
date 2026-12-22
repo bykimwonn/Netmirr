@@ -152,7 +152,7 @@
 
     const v4, -0x9f5a06
 
-    invoke-static/range {v1 .. v6}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$smbuildEmptyState(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;IILjava/lang/String;Ljava/lang/String;)Landroid/view/View;
+    invoke-static/range {v1 .. v6}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$000(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;IILjava/lang/String;Ljava/lang/String;)Landroid/view/View;
 
     move-result-object v1
 
@@ -193,7 +193,7 @@
 
     aget-object v7, v7, v4
 
-    invoke-static {v3, v5, v1, v6, v7}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$smbuildHistoryCard(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lorg/json/JSONObject;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;Ljava/lang/Runnable;)Landroid/view/View;
+    invoke-static {v3, v5, v1, v6, v7}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$100(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lorg/json/JSONObject;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;Ljava/lang/Runnable;)Landroid/view/View;
 
     move-result-object v1
 

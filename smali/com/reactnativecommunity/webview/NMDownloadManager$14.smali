@@ -45,14 +45,14 @@
 
     .line 1899
     :try_start_0
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsOfflineWv()Landroid/webkit/WebView;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1300()Landroid/webkit/WebView;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
     .line 1900
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsOfflineWv()Landroid/webkit/WebView;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1300()Landroid/webkit/WebView;
 
     move-result-object v0
 
@@ -65,7 +65,7 @@
     .line 1901
     if-eqz v0, :cond_0
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsOfflineWv()Landroid/webkit/WebView;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1300()Landroid/webkit/WebView;
 
     move-result-object v1
 
@@ -73,7 +73,7 @@
 
     .line 1902
     :cond_0
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsOfflineWv()Landroid/webkit/WebView;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1300()Landroid/webkit/WebView;
 
     move-result-object v0
 
@@ -82,7 +82,7 @@
     .line 1903
     const/4 v0, 0x0
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfputsOfflineWv(Landroid/webkit/WebView;)V
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$1302(Landroid/webkit/WebView;)Landroid/webkit/WebView;
 
     .line 1905
     :cond_1

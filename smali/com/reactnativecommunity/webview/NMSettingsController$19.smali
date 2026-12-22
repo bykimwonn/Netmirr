@@ -47,7 +47,7 @@
         }
     .end annotation
 
-    .line 803
+    .line 810
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$19;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     iput-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$19;->val$ctx:Landroid/content/Context;
@@ -64,14 +64,14 @@
 .method public onClick(Landroid/view/View;)V
     .locals 3
 
-    .line 804
+    .line 811
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$19;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$19;->val$ctx:Landroid/content/Context;
 
     iget-object v1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$19;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    invoke-static {v1}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetpal(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;
+    invoke-static {v1}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1000(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;
 
     move-result-object v1
 

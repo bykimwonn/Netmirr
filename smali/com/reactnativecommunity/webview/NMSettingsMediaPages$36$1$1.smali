@@ -148,9 +148,9 @@
     move-result-object v4
 
     .line 1529
-    const-string v5, "3.7.5"
+    const-string v5, "3.8.0"
 
-    invoke-static {v4, v5}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$smcompareSemver(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v4, v5}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$800(Ljava/lang/String;Ljava/lang/String;)I
 
     move-result v4
 

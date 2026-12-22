@@ -17,88 +17,6 @@
 
 
 # direct methods
-.method static bridge synthetic -$$Nest$sfgetMAIN()Landroid/os/Handler;
-    .locals 1
-
-    sget-object v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->MAIN:Landroid/os/Handler;
-
-    return-object v0
-.end method
-
-.method static bridge synthetic -$$Nest$smanimateDrawerToggle(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Z)V
-    .locals 0
-
-    invoke-static {p0, p1, p2}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->animateDrawerToggle(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Z)V
-
-    return-void
-.end method
-
-.method static bridge synthetic -$$Nest$smbuildDownloadCard(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lorg/json/JSONObject;ZZZLcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;Landroid/view/View$OnClickListener;Landroid/view/View$OnLongClickListener;Landroid/view/View$OnClickListener;Landroid/view/View$OnClickListener;)Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;
-    .locals 0
-
-    invoke-static/range {p0 .. p10}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->buildDownloadCard(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lorg/json/JSONObject;ZZZLcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;Landroid/view/View$OnClickListener;Landroid/view/View$OnLongClickListener;Landroid/view/View$OnClickListener;Landroid/view/View$OnClickListener;)Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method static bridge synthetic -$$Nest$smbuildEmptyState(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;IILjava/lang/String;Ljava/lang/String;)Landroid/view/View;
-    .locals 0
-
-    invoke-static/range {p0 .. p5}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->buildEmptyState(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;IILjava/lang/String;Ljava/lang/String;)Landroid/view/View;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method static bridge synthetic -$$Nest$smbuildHistoryCard(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lorg/json/JSONObject;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;Ljava/lang/Runnable;)Landroid/view/View;
-    .locals 0
-
-    invoke-static {p0, p1, p2, p3, p4}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->buildHistoryCard(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lorg/json/JSONObject;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;Ljava/lang/Runnable;)Landroid/view/View;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method static bridge synthetic -$$Nest$smcompareSemver(Ljava/lang/String;Ljava/lang/String;)I
-    .locals 0
-
-    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->compareSemver(Ljava/lang/String;Ljava/lang/String;)I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method static bridge synthetic -$$Nest$smcopyText(Landroid/content/Context;Ljava/lang/String;)V
-    .locals 0
-
-    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->copyText(Landroid/content/Context;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method static bridge synthetic -$$Nest$smfindDlCard(Landroid/view/View;)Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;
-    .locals 0
-
-    invoke-static {p0}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->findDlCard(Landroid/view/View;)Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method static bridge synthetic -$$Nest$smupdateDownloadCardInPlace(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Lorg/json/JSONObject;)V
-    .locals 0
-
-    invoke-static {p0, p1, p2, p3}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->updateDownloadCardInPlace(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Lorg/json/JSONObject;)V
-
-    return-void
-.end method
-
 .method static constructor <clinit>()V
     .locals 2
 
@@ -123,6 +41,97 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
+.end method
+
+.method static synthetic access$000(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;IILjava/lang/String;Ljava/lang/String;)Landroid/view/View;
+    .locals 0
+
+    .line 39
+    invoke-static/range {p0 .. p5}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->buildEmptyState(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;IILjava/lang/String;Ljava/lang/String;)Landroid/view/View;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$100(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lorg/json/JSONObject;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;Ljava/lang/Runnable;)Landroid/view/View;
+    .locals 0
+
+    .line 39
+    invoke-static {p0, p1, p2, p3, p4}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->buildHistoryCard(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lorg/json/JSONObject;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;Ljava/lang/Runnable;)Landroid/view/View;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$200(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Lorg/json/JSONObject;)V
+    .locals 0
+
+    .line 39
+    invoke-static {p0, p1, p2, p3}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->updateDownloadCardInPlace(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Lorg/json/JSONObject;)V
+
+    return-void
+.end method
+
+.method static synthetic access$300(Landroid/view/View;)Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;
+    .locals 0
+
+    .line 39
+    invoke-static {p0}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->findDlCard(Landroid/view/View;)Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$400(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Z)V
+    .locals 0
+
+    .line 39
+    invoke-static {p0, p1, p2}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->animateDrawerToggle(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Z)V
+
+    return-void
+.end method
+
+.method static synthetic access$500()Landroid/os/Handler;
+    .locals 1
+
+    .line 39
+    sget-object v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->MAIN:Landroid/os/Handler;
+
+    return-object v0
+.end method
+
+.method static synthetic access$600(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lorg/json/JSONObject;ZZZLcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;Landroid/view/View$OnClickListener;Landroid/view/View$OnLongClickListener;Landroid/view/View$OnClickListener;Landroid/view/View$OnClickListener;)Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;
+    .locals 0
+
+    .line 39
+    invoke-static/range {p0 .. p10}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->buildDownloadCard(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lorg/json/JSONObject;ZZZLcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;Landroid/view/View$OnClickListener;Landroid/view/View$OnLongClickListener;Landroid/view/View$OnClickListener;Landroid/view/View$OnClickListener;)Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$700(Landroid/content/Context;Ljava/lang/String;)V
+    .locals 0
+
+    .line 39
+    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->copyText(Landroid/content/Context;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method static synthetic access$800(Ljava/lang/String;Ljava/lang/String;)I
+    .locals 0
+
+    .line 39
+    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->compareSemver(Ljava/lang/String;Ljava/lang/String;)I
+
+    move-result p0
+
+    return p0
 .end method
 
 .method private static addKvPairRow(Landroid/content/Context;Landroid/widget/LinearLayout;Ljava/lang/String;Landroid/widget/TextView;Ljava/lang/String;Landroid/widget/TextView;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;)V
@@ -901,7 +910,7 @@
     invoke-direct {v4, v8}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 1303
-    const-string v5, "Version 3.7.5 (Build 375)"
+    const-string v5, "Version 3.8.0 (Build 380)"
 
     invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -1919,7 +1928,7 @@
     invoke-direct {v7, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 1431
-    const-string v12, "NetMirror v3.7.5"
+    const-string v12, "NetMirror v3.8.0"
 
     invoke-virtual {v7, v12}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -2044,28 +2053,38 @@
     invoke-direct {v6, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 1450
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v9, "Currently active build on this device"
+
+    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v7
+
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
-    move-result v7
+    move-result v9
 
-    if-eqz v7, :cond_1
+    if-eqz v9, :cond_1
 
     move-object/from16 v9, v16
 
     goto :goto_2
 
     :cond_1
-    new-instance v7, Ljava/lang/StringBuilder;
+    new-instance v9, Ljava/lang/StringBuilder;
 
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v9, " \u2022 "
+    const-string v11, " \u2022 "
 
-    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v7
+    move-result-object v9
 
-    invoke-virtual {v7, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -2074,17 +2093,7 @@
     move-result-object v9
 
     :goto_2
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v7, "Currently active build on this device"
-
-    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -5936,21 +5945,21 @@
     if-lez p0, :cond_1
 
     .line 884
-    invoke-virtual {v5}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v0, "file://"
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v5, "file://"
-
-    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -7484,23 +7493,17 @@
     if-eqz v4, :cond_5
 
     .line 933
-    invoke-static {v13, v14}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->formatBytes(J)Ljava/lang/String;
+    new-instance v11, Ljava/lang/StringBuilder;
 
-    move-result-object v11
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
 
-    move-object/from16 v17, v10
-
-    new-instance v10, Ljava/lang/StringBuilder;
-
-    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v10, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v11, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
-    const-string v10, " \u2022 "
+    const-string v11, " \u2022 "
 
-    invoke-virtual {v2, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -7508,11 +7511,15 @@
 
     move-result-object v2
 
-    invoke-virtual {v2, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
-    invoke-virtual {v2, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v13, v14}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->formatBytes(J)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -7524,33 +7531,39 @@
 
     .line 934
     :cond_5
-    move-object/from16 v17, v10
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
     invoke-static {v13, v14}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->formatBytes(J)Ljava/lang/String;
 
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     move-result-object v2
 
-    const-wide/16 v10, 0x0
+    const-wide/16 v22, 0x0
 
-    cmp-long v3, v7, v10
+    cmp-long v3, v7, v22
 
     if-lez v3, :cond_6
 
-    invoke-static {v7, v8}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->formatBytes(J)Ljava/lang/String;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    move-result-object v3
-
-    new-instance v10, Ljava/lang/StringBuilder;
-
-    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
     const-string v11, " / "
 
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v10
+    move-result-object v3
 
-    invoke-virtual {v10, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v7, v8}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->formatBytes(J)Ljava/lang/String;
+
+    move-result-object v11
+
+    invoke-virtual {v3, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
@@ -7561,17 +7574,9 @@
     goto :goto_3
 
     :cond_6
-    move-object/from16 v3, v17
+    move-object v3, v10
 
     :goto_3
-    new-instance v10, Ljava/lang/StringBuilder;
-
-    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v10, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
@@ -7600,23 +7605,19 @@
     :goto_4
     invoke-virtual {v6, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_5
-
-    .line 931
-    :cond_7
-    move-object/from16 v17, v10
-
     .line 936
-    :goto_5
+    :cond_7
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;->speedTxt:Landroid/widget/TextView;
 
     const-string v3, "Paused"
 
     const-string v6, "Waiting for network"
 
-    const-string v10, "downloading"
+    const-string v11, "downloading"
 
-    const-string v11, "errorMsg"
+    move-object/from16 v17, v3
+
+    const-string v3, "errorMsg"
 
     if-eqz v2, :cond_f
 
@@ -7625,25 +7626,25 @@
 
     const-string v2, "Offline Ready"
 
-    goto :goto_6
+    goto :goto_5
 
     .line 938
     :cond_8
     if-eqz v15, :cond_9
 
-    invoke-virtual {v1, v11, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v3, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    goto :goto_6
+    goto :goto_5
 
     .line 939
     :cond_9
     if-eqz v5, :cond_a
 
-    move-object v2, v3
+    move-object/from16 v2, v17
 
-    goto :goto_6
+    goto :goto_5
 
     .line 940
     :cond_a
@@ -7651,23 +7652,23 @@
 
     const-string v2, "Failed"
 
-    invoke-virtual {v1, v11, v2}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v3, v2}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    goto :goto_6
+    goto :goto_5
 
     .line 941
     :cond_b
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
     invoke-static/range {v20 .. v21}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->formatBytes(J)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v4
 
-    new-instance v4, Ljava/lang/StringBuilder;
-
-    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -7682,7 +7683,7 @@
     move-result-object v2
 
     .line 942
-    :goto_6
+    :goto_5
     iget-object v4, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;->speedTxt:Landroid/widget/TextView;
 
     invoke-virtual {v4, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
@@ -7692,7 +7693,7 @@
 
     move-object/from16 v4, v16
 
-    invoke-virtual {v10, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v16
 
@@ -7702,11 +7703,11 @@
 
     move/from16 v26, v16
 
-    move-object/from16 v16, v3
+    move-object/from16 v16, v10
 
-    move/from16 v3, v26
+    move/from16 v10, v26
 
-    goto :goto_8
+    goto :goto_7
 
     .line 944
     :cond_c
@@ -7714,43 +7715,43 @@
 
     const v16, -0x440dc
 
-    :goto_7
+    :goto_6
     move/from16 v26, v16
 
-    move-object/from16 v16, v3
+    move-object/from16 v16, v10
 
-    move/from16 v3, v26
+    move/from16 v10, v26
 
-    goto :goto_8
+    goto :goto_7
 
     :cond_d
     if-eqz v9, :cond_e
 
     const v16, -0x78e8f
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_e
-    move-object/from16 v16, v3
+    move-object/from16 v16, v10
 
-    move-object/from16 v3, p1
+    move-object/from16 v10, p1
 
-    iget v3, v3, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textSecondary:I
+    iget v10, v10, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textSecondary:I
 
     .line 943
-    :goto_8
-    invoke-virtual {v2, v3}, Landroid/widget/TextView;->setTextColor(I)V
+    :goto_7
+    invoke-virtual {v2, v10}, Landroid/widget/TextView;->setTextColor(I)V
 
-    goto :goto_9
+    goto :goto_8
 
     .line 936
     :cond_f
     move-object/from16 v4, v16
 
-    move-object/from16 v16, v3
+    move-object/from16 v16, v10
 
     .line 946
-    :goto_9
+    :goto_8
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;->etaTxt:Landroid/widget/TextView;
 
     if-eqz v2, :cond_11
@@ -7758,23 +7759,23 @@
     .line 947
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;->etaTxt:Landroid/widget/TextView;
 
-    invoke-virtual {v10, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v3
+    move-result v4
 
-    if-eqz v3, :cond_10
+    if-eqz v4, :cond_10
 
     invoke-static/range {v24 .. v25}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->formatEtaHuman(J)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    goto :goto_a
+    goto :goto_9
 
     :cond_10
-    move-object/from16 v3, v17
+    move-object/from16 v4, v16
 
-    :goto_a
-    invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    :goto_9
+    invoke-virtual {v2, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 949
     :cond_11
@@ -7792,59 +7793,59 @@
     check-cast v2, Landroid/widget/LinearLayout$LayoutParams;
 
     .line 951
-    const/high16 v3, 0x3f800000    # 1.0f
+    const/high16 v4, 0x3f800000    # 1.0f
 
-    int-to-float v4, v12
+    int-to-float v10, v12
 
-    invoke-static {v3, v4}, Ljava/lang/Math;->max(FF)F
-
-    move-result v3
-
-    iput v3, v2, Landroid/widget/LinearLayout$LayoutParams;->weight:F
-
-    .line 952
-    iget-object v3, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;->progFill:Landroid/view/View;
-
-    invoke-virtual {v3, v2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 953
-    iget-object v3, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;->progFill:Landroid/view/View;
-
-    invoke-virtual {v3}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object v3
-
-    check-cast v3, Landroid/view/View;
-
-    .line 954
-    instance-of v4, v3, Landroid/widget/LinearLayout;
-
-    if-eqz v4, :cond_12
-
-    .line 955
-    check-cast v3, Landroid/widget/LinearLayout;
-
-    .line 956
-    invoke-virtual {v3}, Landroid/widget/LinearLayout;->getChildCount()I
+    invoke-static {v4, v10}, Ljava/lang/Math;->max(FF)F
 
     move-result v4
 
-    const/4 v10, 0x2
+    iput v4, v2, Landroid/widget/LinearLayout$LayoutParams;->weight:F
 
-    if-lt v4, v10, :cond_12
+    .line 952
+    iget-object v4, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;->progFill:Landroid/view/View;
+
+    invoke-virtual {v4, v2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 953
+    iget-object v4, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;->progFill:Landroid/view/View;
+
+    invoke-virtual {v4}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v4
+
+    check-cast v4, Landroid/view/View;
+
+    .line 954
+    instance-of v10, v4, Landroid/widget/LinearLayout;
+
+    if-eqz v10, :cond_12
+
+    .line 955
+    check-cast v4, Landroid/widget/LinearLayout;
+
+    .line 956
+    invoke-virtual {v4}, Landroid/widget/LinearLayout;->getChildCount()I
+
+    move-result v10
+
+    const/4 v11, 0x2
+
+    if-lt v10, v11, :cond_12
 
     .line 957
-    const/4 v4, 0x1
+    const/4 v10, 0x1
 
-    invoke-virtual {v3, v4}, Landroid/widget/LinearLayout;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {v4, v10}, Landroid/widget/LinearLayout;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v10
+    move-result-object v11
 
-    invoke-virtual {v10}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v11}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v10
+    move-result-object v11
 
-    check-cast v10, Landroid/widget/LinearLayout$LayoutParams;
+    check-cast v11, Landroid/widget/LinearLayout$LayoutParams;
 
     .line 958
     const/high16 v12, 0x42c80000    # 100.0f
@@ -7859,14 +7860,14 @@
 
     move-result v2
 
-    iput v2, v10, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+    iput v2, v11, Landroid/widget/LinearLayout$LayoutParams;->weight:F
 
     .line 959
-    invoke-virtual {v3, v4}, Landroid/widget/LinearLayout;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {v4, v10}, Landroid/widget/LinearLayout;->getChildAt(I)Landroid/view/View;
 
     move-result-object v2
 
-    invoke-virtual {v2, v10}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {v2, v11}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 963
     :cond_12
@@ -7878,9 +7879,9 @@
 
     invoke-static {v13, v14}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->formatBytes(J)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v2, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 964
     :cond_13
@@ -7890,23 +7891,23 @@
 
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;->kvRemaining:Landroid/widget/TextView;
 
-    const-wide/16 v3, 0x0
+    const-wide/16 v10, 0x0
 
-    cmp-long v3, v7, v3
+    cmp-long v4, v7, v10
 
-    if-lez v3, :cond_14
+    if-lez v4, :cond_14
 
     invoke-static/range {v18 .. v19}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->formatBytes(J)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    goto :goto_b
+    goto :goto_a
 
     :cond_14
-    const-string v3, "Estimating..."
+    const-string v4, "Estimating..."
 
-    :goto_b
-    invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    :goto_a
+    invoke-virtual {v2, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 965
     :cond_15
@@ -7919,19 +7920,19 @@
 
     if-eqz v15, :cond_16
 
-    invoke-virtual {v1, v11, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v3, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto :goto_c
+    goto :goto_b
 
     .line 967
     :cond_16
     if-eqz v5, :cond_17
 
-    move-object/from16 v3, v16
+    move-object/from16 v3, v17
 
-    goto :goto_c
+    goto :goto_b
 
     .line 968
     :cond_17
@@ -7939,31 +7940,31 @@
 
     const-string v3, "Error"
 
-    goto :goto_c
+    goto :goto_b
 
     .line 969
     :cond_18
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
     invoke-static/range {v20 .. v21}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->formatBytes(J)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v2, "/s \u2022 "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
     invoke-static/range {v24 .. v25}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->formatEtaHuman(J)Ljava/lang/String;
 
     move-result-object v2
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    const-string v3, "/s \u2022 "
-
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -7974,7 +7975,7 @@
     move-result-object v3
 
     .line 966
-    :goto_c
+    :goto_b
     invoke-virtual {v0, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 971

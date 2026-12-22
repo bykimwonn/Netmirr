@@ -12,11 +12,11 @@
 
 
 # static fields
-.field public static final APP_BUILD:I = 0x177
+.field public static final APP_BUILD:I = 0x17c
 
 .field public static final APP_CHANNEL:Ljava/lang/String; = "Stable"
 
-.field public static final APP_VERSION:Ljava/lang/String; = "3.7.5"
+.field public static final APP_VERSION:Ljava/lang/String; = "3.8.0"
 
 .field public static final DEF_BLUR_PX:I = 0xc
 
@@ -67,32 +67,6 @@
 
 
 # direct methods
-.method static bridge synthetic -$$Nest$sfgetIMG_CACHE()Landroid/util/LruCache;
-    .locals 1
-
-    sget-object v0, Lcom/reactnativecommunity/webview/NMSettingsStore;->IMG_CACHE:Landroid/util/LruCache;
-
-    return-object v0
-.end method
-
-.method static bridge synthetic -$$Nest$sfgetMAIN()Landroid/os/Handler;
-    .locals 1
-
-    sget-object v0, Lcom/reactnativecommunity/webview/NMSettingsStore;->MAIN:Landroid/os/Handler;
-
-    return-object v0
-.end method
-
-.method static bridge synthetic -$$Nest$smdecodeBitmapSource(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
-    .locals 0
-
-    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMSettingsStore;->decodeBitmapSource(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
 .method static constructor <clinit>()V
     .locals 2
 
@@ -135,6 +109,35 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
+.end method
+
+.method static synthetic access$000(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
+    .locals 0
+
+    .line 30
+    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMSettingsStore;->decodeBitmapSource(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$100()Landroid/util/LruCache;
+    .locals 1
+
+    .line 30
+    sget-object v0, Lcom/reactnativecommunity/webview/NMSettingsStore;->IMG_CACHE:Landroid/util/LruCache;
+
+    return-object v0
+.end method
+
+.method static synthetic access$200()Landroid/os/Handler;
+    .locals 1
+
+    .line 30
+    sget-object v0, Lcom/reactnativecommunity/webview/NMSettingsStore;->MAIN:Landroid/os/Handler;
+
+    return-object v0
 .end method
 
 .method public static clampFloat(FFF)F
@@ -2160,36 +2163,34 @@
     if-eqz p3, :cond_1
 
     .line 236
-    nop
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string p3, "try{window.__NM_SYNC_LIBRARY_FROM_NATIVE__&&window.__NM_SYNC_LIBRARY_FROM_NATIVE__("
+
+    invoke-virtual {p0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
 
     .line 237
     invoke-static {p1}, Lorg/json/JSONObject;->quote(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    const-string p1, ","
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
     invoke-static {p2}, Lorg/json/JSONObject;->quote(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
-
-    new-instance p2, Ljava/lang/StringBuilder;
-
-    invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string p3, "try{window.__NM_SYNC_LIBRARY_FROM_NATIVE__&&window.__NM_SYNC_LIBRARY_FROM_NATIVE__("
-
-    invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p2
-
-    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p0
-
-    const-string p2, ","
-
-    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p0
 
     invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

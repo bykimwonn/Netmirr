@@ -34,7 +34,7 @@
         }
     .end annotation
 
-    .line 196
+    .line 198
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDisplayController$1;->val$activity:Landroid/app/Activity;
 
     iput p2, p0, Lcom/reactnativecommunity/webview/NMDisplayController$1;->val$modeId:I
@@ -51,7 +51,7 @@
 .method public run()V
     .locals 4
 
-    .line 200
+    .line 202
     :try_start_0
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$1;->val$activity:Landroid/app/Activity;
 
@@ -59,39 +59,39 @@
 
     move-result-object v0
 
-    .line 201
+    .line 203
     if-nez v0, :cond_0
 
     return-void
 
-    .line 202
+    .line 204
     :cond_0
     invoke-virtual {v0}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
 
     move-result-object v1
 
-    .line 203
+    .line 205
     if-nez v1, :cond_1
 
     return-void
 
-    .line 204
+    .line 206
     :cond_1
     nop
 
-    .line 205
+    .line 207
     iget v2, p0, Lcom/reactnativecommunity/webview/NMDisplayController$1;->val$modeId:I
 
     iput v2, v1, Landroid/view/WindowManager$LayoutParams;->preferredDisplayModeId:I
 
-    .line 207
+    .line 209
     sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
 
     const/16 v3, 0x1a
 
     if-lt v2, v3, :cond_3
 
-    .line 208
+    .line 210
     iget v2, p0, Lcom/reactnativecommunity/webview/NMDisplayController$1;->val$targetHz:I
 
     if-lez v2, :cond_2
@@ -108,26 +108,26 @@
     :goto_0
     iput v2, v1, Landroid/view/WindowManager$LayoutParams;->preferredRefreshRate:F
 
-    .line 210
+    .line 212
     :cond_3
     invoke-virtual {v0, v1}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
 
-    .line 211
+    .line 213
     iget v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$1;->val$targetHz:I
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfputsCurrentAppliedHz(I)V
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$002(I)I
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     goto :goto_1
 
-    .line 212
+    .line 214
     :catchall_0
     move-exception v0
 
     :goto_1
     nop
 
-    .line 213
+    .line 215
     return-void
 .end method

@@ -52,7 +52,7 @@
     move-result-object v0
 
     .line 1513
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$sfgetMAIN()Landroid/os/Handler;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$500()Landroid/os/Handler;
 
     move-result-object v1
 

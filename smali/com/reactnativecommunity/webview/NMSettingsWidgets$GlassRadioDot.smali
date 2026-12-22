@@ -27,31 +27,23 @@
 
 
 # direct methods
-.method static bridge synthetic -$$Nest$fputdotScale(Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;F)V
-    .locals 0
-
-    iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotScale:F
-
-    return-void
-.end method
-
 .method public constructor <init>(Landroid/content/Context;)V
     .locals 1
 
-    .line 655
+    .line 671
     invoke-direct {p0, p1}, Landroid/view/View;-><init>(Landroid/content/Context;)V
 
-    .line 648
+    .line 664
     const/4 p1, 0x0
 
     iput-boolean p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->selected:Z
 
-    .line 649
+    .line 665
     const/4 p1, 0x0
 
     iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotScale:F
 
-    .line 651
+    .line 667
     new-instance p1, Landroid/graphics/Paint;
 
     const/4 v0, 0x1
@@ -60,29 +52,38 @@
 
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->ringPaint:Landroid/graphics/Paint;
 
-    .line 652
+    .line 668
     new-instance p1, Landroid/graphics/Paint;
 
     invoke-direct {p1, v0}, Landroid/graphics/Paint;-><init>(I)V
 
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->fillPaint:Landroid/graphics/Paint;
 
-    .line 656
+    .line 672
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->ringPaint:Landroid/graphics/Paint;
 
     sget-object v0, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
     invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 657
+    .line 673
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->fillPaint:Landroid/graphics/Paint;
 
     sget-object v0, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
     invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 658
+    .line 674
     return-void
+.end method
+
+.method static synthetic access$202(Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;F)F
+    .locals 0
+
+    .line 663
+    iput p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotScale:F
+
+    return p1
 .end method
 
 
@@ -90,7 +91,7 @@
 .method protected onDraw(Landroid/graphics/Canvas;)V
     .locals 7
 
-    .line 689
+    .line 705
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->getWidth()I
 
     move-result v0
@@ -101,7 +102,7 @@
 
     mul-float/2addr v0, v1
 
-    .line 690
+    .line 706
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->getHeight()I
 
     move-result v2
@@ -110,7 +111,7 @@
 
     mul-float/2addr v2, v1
 
-    .line 691
+    .line 707
     invoke-static {v0, v2}, Ljava/lang/Math;->min(FF)F
 
     move-result v1
@@ -127,7 +128,7 @@
 
     sub-float/2addr v1, v3
 
-    .line 692
+    .line 708
     iget v3, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotScale:F
 
     const v4, 0x3ca3d70a    # 0.02f
@@ -140,7 +141,7 @@
 
     if-lez v3, :cond_1
 
-    .line 693
+    .line 709
     iget v3, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotScale:F
 
     const v6, 0x3f7d70a4    # 0.99f
@@ -149,7 +150,7 @@
 
     if-gez v3, :cond_0
 
-    .line 694
+    .line 710
     iget-object v3, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->ringPaint:Landroid/graphics/Paint;
 
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->getContext()Landroid/content/Context;
@@ -162,17 +163,17 @@
 
     invoke-virtual {v3, v5}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    .line 695
+    .line 711
     iget-object v3, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->ringPaint:Landroid/graphics/Paint;
 
     invoke-virtual {v3, v4}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 696
+    .line 712
     iget-object v3, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->ringPaint:Landroid/graphics/Paint;
 
     invoke-virtual {p1, v0, v2, v1, v3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    .line 698
+    .line 714
     :cond_0
     const v3, 0x3f933333    # 1.15f
 
@@ -188,14 +189,14 @@
 
     move-result v3
 
-    .line 699
+    .line 715
     iget-object v4, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->fillPaint:Landroid/graphics/Paint;
 
     const v5, -0xe4d3
 
     invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 700
+    .line 716
     const/high16 v4, 0x3f800000    # 1.0f
 
     invoke-static {v4, v3}, Ljava/lang/Math;->min(FF)F
@@ -208,14 +209,14 @@
 
     invoke-virtual {p1, v0, v2, v4, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    .line 701
+    .line 717
     iget-object v4, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->fillPaint:Landroid/graphics/Paint;
 
     const/4 v5, -0x1
 
     invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 702
+    .line 718
     const v4, 0x3eae147b    # 0.34f
 
     mul-float/2addr v1, v4
@@ -226,10 +227,10 @@
 
     invoke-virtual {p1, v0, v2, v1, v3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    .line 703
+    .line 719
     goto :goto_0
 
-    .line 704
+    .line 720
     :cond_1
     iget-object v3, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->ringPaint:Landroid/graphics/Paint;
 
@@ -243,17 +244,17 @@
 
     invoke-virtual {v3, v5}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    .line 705
+    .line 721
     iget-object v3, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->ringPaint:Landroid/graphics/Paint;
 
     invoke-virtual {v3, v4}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 706
+    .line 722
     iget-object v3, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->ringPaint:Landroid/graphics/Paint;
 
     invoke-virtual {p1, v0, v2, v1, v3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    .line 708
+    .line 724
     :goto_0
     return-void
 .end method
@@ -261,7 +262,7 @@
 .method protected onMeasure(II)V
     .locals 0
 
-    .line 683
+    .line 699
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->getContext()Landroid/content/Context;
 
     move-result-object p1
@@ -272,28 +273,28 @@
 
     move-result p1
 
-    .line 684
+    .line 700
     invoke-virtual {p0, p1, p1}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->setMeasuredDimension(II)V
 
-    .line 685
+    .line 701
     return-void
 .end method
 
 .method public setRadioSelected(Z)V
     .locals 4
 
-    .line 661
+    .line 677
     iget-boolean v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->selected:Z
 
     if-ne v0, p1, :cond_0
 
     return-void
 
-    .line 662
+    .line 678
     :cond_0
     iput-boolean p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->selected:Z
 
-    .line 663
+    .line 679
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotAnim:Landroid/animation/ValueAnimator;
 
     if-eqz v0, :cond_1
@@ -302,7 +303,7 @@
 
     invoke-virtual {v0}, Landroid/animation/ValueAnimator;->cancel()V
 
-    .line 664
+    .line 680
     :cond_1
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->isAttachedToWindow()Z
 
@@ -314,7 +315,7 @@
 
     if-eqz v0, :cond_5
 
-    .line 665
+    .line 681
     iget v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotScale:F
 
     if-eqz p1, :cond_2
@@ -343,7 +344,7 @@
 
     iput-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotAnim:Landroid/animation/ValueAnimator;
 
-    .line 666
+    .line 682
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotAnim:Landroid/animation/ValueAnimator;
 
     if-eqz p1, :cond_3
@@ -358,7 +359,7 @@
     :goto_1
     invoke-virtual {v0, v1, v2}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    .line 667
+    .line 683
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotAnim:Landroid/animation/ValueAnimator;
 
     if-eqz p1, :cond_4
@@ -381,7 +382,7 @@
     :goto_2
     invoke-virtual {v0, p1}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    .line 668
+    .line 684
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotAnim:Landroid/animation/ValueAnimator;
 
     new-instance v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot$1;
@@ -390,14 +391,14 @@
 
     invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    .line 674
+    .line 690
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotAnim:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p1}, Landroid/animation/ValueAnimator;->start()V
 
     goto :goto_4
 
-    .line 676
+    .line 692
     :cond_5
     if-eqz p1, :cond_6
 
@@ -409,10 +410,10 @@
     :goto_3
     iput v1, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->dotScale:F
 
-    .line 677
+    .line 693
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassRadioDot;->invalidate()V
 
-    .line 679
+    .line 695
     :goto_4
     return-void
 .end method

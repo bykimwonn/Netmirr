@@ -26,10 +26,10 @@
 .method public constructor <init>(Landroid/content/Context;)V
     .locals 2
 
-    .line 1176
+    .line 1192
     invoke-direct {p0, p1}, Landroid/view/View;-><init>(Landroid/content/Context;)V
 
-    .line 1171
+    .line 1187
     new-instance v0, Landroid/graphics/Paint;
 
     const/4 v1, 0x3
@@ -38,7 +38,7 @@
 
     iput-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->p:Landroid/graphics/Paint;
 
-    .line 1172
+    .line 1188
     new-instance v0, Landroid/graphics/Paint;
 
     const/4 v1, 0x1
@@ -47,21 +47,21 @@
 
     iput-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->sp:Landroid/graphics/Paint;
 
-    .line 1177
+    .line 1193
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->sp:Landroid/graphics/Paint;
 
     const v1, -0x271d1710
 
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1178
+    .line 1194
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->sp:Landroid/graphics/Paint;
 
     sget-object v1, Landroid/graphics/Paint$Align;->CENTER:Landroid/graphics/Paint$Align;
 
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
 
-    .line 1180
+    .line 1196
     :try_start_0
     const-string v0, "nm_quality_compare.webp"
 
@@ -75,14 +75,14 @@
 
     goto :goto_0
 
-    .line 1181
+    .line 1197
     :catchall_0
     move-exception p1
 
     :goto_0
     nop
 
-    .line 1182
+    .line 1198
     return-void
 .end method
 
@@ -91,24 +91,24 @@
 .method protected onDraw(Landroid/graphics/Canvas;)V
     .locals 14
 
-    .line 1193
+    .line 1209
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->getWidth()I
 
     move-result v0
 
-    .line 1194
+    .line 1210
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->getHeight()I
 
     move-result v1
 
-    .line 1195
+    .line 1211
     if-lez v0, :cond_2
 
     if-gtz v1, :cond_0
 
     goto/16 :goto_1
 
-    .line 1196
+    .line 1212
     :cond_0
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->getContext()Landroid/content/Context;
 
@@ -120,12 +120,12 @@
 
     move-result v2
 
-    .line 1197
+    .line 1213
     new-instance v3, Landroid/graphics/Path;
 
     invoke-direct {v3}, Landroid/graphics/Path;-><init>()V
 
-    .line 1198
+    .line 1214
     new-instance v4, Landroid/graphics/RectF;
 
     int-to-float v0, v0
@@ -140,13 +140,13 @@
 
     invoke-virtual {v3, v4, v2, v2, v6}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Path$Direction;)V
 
-    .line 1199
+    .line 1215
     invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    .line 1200
+    .line 1216
     invoke-virtual {p1, v3}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
 
-    .line 1202
+    .line 1218
     const v3, 0x43f18000    # 483.0f
 
     mul-float/2addr v3, v0
@@ -161,7 +161,7 @@
 
     int-to-float v3, v3
 
-    .line 1203
+    .line 1219
     iget-object v4, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->cmpBmp:Landroid/graphics/Bitmap;
 
     if-eqz v4, :cond_1
@@ -174,7 +174,7 @@
 
     if-nez v4, :cond_1
 
-    .line 1204
+    .line 1220
     new-instance v4, Landroid/graphics/Rect;
 
     iget-object v6, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->cmpBmp:Landroid/graphics/Bitmap;
@@ -193,22 +193,22 @@
 
     invoke-direct {v4, v8, v8, v6, v7}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    .line 1205
+    .line 1221
     new-instance v6, Landroid/graphics/RectF;
 
     invoke-direct {v6, v5, v5, v0, v3}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    .line 1206
+    .line 1222
     iget-object v5, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->cmpBmp:Landroid/graphics/Bitmap;
 
     iget-object v7, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->p:Landroid/graphics/Paint;
 
     invoke-virtual {p1, v5, v4, v6, v7}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/RectF;Landroid/graphics/Paint;)V
 
-    .line 1207
+    .line 1223
     goto :goto_0
 
-    .line 1208
+    .line 1224
     :cond_1
     iget-object v4, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->p:Landroid/graphics/Paint;
 
@@ -242,21 +242,21 @@
 
     invoke-virtual {v4, v13}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1210
+    .line 1226
     iget-object v10, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->p:Landroid/graphics/Paint;
 
     move-object v5, p1
 
     invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    .line 1211
+    .line 1227
     iget-object v4, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->p:Landroid/graphics/Paint;
 
     const/4 v5, 0x0
 
     invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    .line 1215
+    .line 1231
     :goto_0
     iget-object v4, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->p:Landroid/graphics/Paint;
 
@@ -264,7 +264,7 @@
 
     invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1216
+    .line 1232
     const/4 v6, 0x0
 
     iget-object v10, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->p:Landroid/graphics/Paint;
@@ -279,14 +279,14 @@
 
     invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    .line 1217
+    .line 1233
     iget-object v4, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->p:Landroid/graphics/Paint;
 
     const v5, 0x1effffff
 
     invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1218
+    .line 1234
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->getContext()Landroid/content/Context;
 
     move-result-object v4
@@ -305,7 +305,7 @@
 
     invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    .line 1220
+    .line 1236
     iget-object v4, p0, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->sp:Landroid/graphics/Paint;
 
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->getContext()Landroid/content/Context;
@@ -320,7 +320,7 @@
 
     invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    .line 1221
+    .line 1237
     const/high16 v4, 0x3f000000    # 0.5f
 
     mul-float v5, v0, v4
@@ -339,7 +339,7 @@
 
     invoke-virtual {p1, v9, v5, v7, v8}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    .line 1223
+    .line 1239
     const v7, 0x3f47ae14    # 0.78f
 
     mul-float/2addr v6, v7
@@ -352,22 +352,22 @@
 
     invoke-virtual {p1, v7, v5, v3, v6}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    .line 1224
+    .line 1240
     invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
 
-    .line 1227
+    .line 1243
     new-instance v3, Landroid/graphics/Paint;
 
     const/4 v5, 0x1
 
     invoke-direct {v3, v5}, Landroid/graphics/Paint;-><init>(I)V
 
-    .line 1228
+    .line 1244
     sget-object v5, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
     invoke-virtual {v3, v5}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    .line 1229
+    .line 1245
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->getContext()Landroid/content/Context;
 
     move-result-object v5
@@ -378,12 +378,12 @@
 
     invoke-virtual {v3, v5}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    .line 1230
+    .line 1246
     const v5, 0x22ffffff
 
     invoke-virtual {v3, v5}, Landroid/graphics/Paint;->setColor(I)V
 
-    .line 1231
+    .line 1247
     new-instance v5, Landroid/graphics/RectF;
 
     sub-float/2addr v0, v4
@@ -394,10 +394,10 @@
 
     invoke-virtual {p1, v5, v2, v2, v3}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
 
-    .line 1232
+    .line 1248
     return-void
 
-    .line 1195
+    .line 1211
     :cond_2
     :goto_1
     return-void
@@ -406,12 +406,12 @@
 .method protected onMeasure(II)V
     .locals 2
 
-    .line 1186
+    .line 1202
     invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
     move-result p1
 
-    .line 1187
+    .line 1203
     if-lez p1, :cond_0
 
     int-to-float p2, p1
@@ -441,7 +441,7 @@
 
     move-result p2
 
-    .line 1188
+    .line 1204
     :goto_0
     invoke-virtual {p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->getContext()Landroid/content/Context;
 
@@ -457,6 +457,6 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$QualityCompareView;->setMeasuredDimension(II)V
 
-    .line 1189
+    .line 1205
     return-void
 .end method

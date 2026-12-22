@@ -33,13 +33,13 @@
     .locals 2
 
     .line 82
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsContext()Landroid/content/Context;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$000()Landroid/content/Context;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsContext()Landroid/content/Context;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$000()Landroid/content/Context;
 
     move-result-object v0
 
@@ -50,13 +50,13 @@
     if-nez v0, :cond_1
 
     .line 83
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsCurrentActivityRef()Ljava/lang/ref/WeakReference;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$100()Ljava/lang/ref/WeakReference;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsCurrentActivityRef()Ljava/lang/ref/WeakReference;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$100()Ljava/lang/ref/WeakReference;
 
     move-result-object v0
 

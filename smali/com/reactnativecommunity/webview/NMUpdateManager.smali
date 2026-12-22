@@ -36,134 +36,6 @@
 
 
 # direct methods
-.method static bridge synthetic -$$Nest$sfgetsActiveDialog()Ljava/lang/ref/WeakReference;
-    .locals 1
-
-    sget-object v0, Lcom/reactnativecommunity/webview/NMUpdateManager;->sActiveDialog:Ljava/lang/ref/WeakReference;
-
-    return-object v0
-.end method
-
-.method static bridge synthetic -$$Nest$sfgetsPromptedThisSession()Z
-    .locals 1
-
-    sget-boolean v0, Lcom/reactnativecommunity/webview/NMUpdateManager;->sPromptedThisSession:Z
-
-    return v0
-.end method
-
-.method static bridge synthetic -$$Nest$sfputsPrewarmRunning(Z)V
-    .locals 0
-
-    sput-boolean p0, Lcom/reactnativecommunity/webview/NMUpdateManager;->sPrewarmRunning:Z
-
-    return-void
-.end method
-
-.method static bridge synthetic -$$Nest$sfputsPromptedThisSession(Z)V
-    .locals 0
-
-    sput-boolean p0, Lcom/reactnativecommunity/webview/NMUpdateManager;->sPromptedThisSession:Z
-
-    return-void
-.end method
-
-.method static bridge synthetic -$$Nest$smextractApkDownloadUrl(Lorg/json/JSONObject;Ljava/lang/String;)Ljava/lang/String;
-    .locals 0
-
-    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->extractApkDownloadUrl(Lorg/json/JSONObject;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method static bridge synthetic -$$Nest$smextractApkSize(Lorg/json/JSONObject;)J
-    .locals 2
-
-    invoke-static {p0}, Lcom/reactnativecommunity/webview/NMUpdateManager;->extractApkSize(Lorg/json/JSONObject;)J
-
-    move-result-wide v0
-
-    return-wide v0
-.end method
-
-.method static bridge synthetic -$$Nest$smhttpGetString(Ljava/lang/String;I)Ljava/lang/String;
-    .locals 0
-
-    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->httpGetString(Ljava/lang/String;I)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method static bridge synthetic -$$Nest$sminstallApkFile(Landroid/app/Activity;Ljava/io/File;Ljava/lang/String;)V
-    .locals 0
-
-    invoke-static {p0, p1, p2}, Lcom/reactnativecommunity/webview/NMUpdateManager;->installApkFile(Landroid/app/Activity;Ljava/io/File;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method static bridge synthetic -$$Nest$smmatchFirst(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-    .locals 0
-
-    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->matchFirst(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method static bridge synthetic -$$Nest$smmaybeShowMiniPopup(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZZ)V
-    .locals 0
-
-    invoke-static/range {p0 .. p9}, Lcom/reactnativecommunity/webview/NMUpdateManager;->maybeShowMiniPopup(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZZ)V
-
-    return-void
-.end method
-
-.method static bridge synthetic -$$Nest$smopenExternalUrl(Landroid/app/Activity;Ljava/lang/String;)V
-    .locals 0
-
-    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->openExternalUrl(Landroid/app/Activity;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method static bridge synthetic -$$Nest$smpostUpdateNotification(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 0
-
-    invoke-static {p0, p1, p2, p3, p4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->postUpdateNotification(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method static bridge synthetic -$$Nest$smshowMiniDialogInternal(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZ)V
-    .locals 0
-
-    invoke-static/range {p0 .. p8}, Lcom/reactnativecommunity/webview/NMUpdateManager;->showMiniDialogInternal(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZ)V
-
-    return-void
-.end method
-
-.method static bridge synthetic -$$Nest$smshowToastOnUi(Landroid/app/Activity;Ljava/lang/String;)V
-    .locals 0
-
-    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->showToastOnUi(Landroid/app/Activity;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method static bridge synthetic -$$Nest$smstartApkDownload(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Landroid/widget/ProgressBar;Landroid/widget/TextView;Landroid/widget/Button;[Z[Ljava/io/File;)V
-    .locals 0
-
-    invoke-static/range {p0 .. p7}, Lcom/reactnativecommunity/webview/NMUpdateManager;->startApkDownload(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Landroid/widget/ProgressBar;Landroid/widget/TextView;Landroid/widget/Button;[Z[Ljava/io/File;)V
-
-    return-void
-.end method
-
 .method static constructor <clinit>()V
     .locals 2
 
@@ -190,6 +62,149 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
+.end method
+
+.method static synthetic access$000(Lorg/json/JSONObject;Ljava/lang/String;)Ljava/lang/String;
+    .locals 0
+
+    .line 62
+    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->extractApkDownloadUrl(Lorg/json/JSONObject;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$100(Lorg/json/JSONObject;)J
+    .locals 2
+
+    .line 62
+    invoke-static {p0}, Lcom/reactnativecommunity/webview/NMUpdateManager;->extractApkSize(Lorg/json/JSONObject;)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method static synthetic access$1000(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZ)V
+    .locals 0
+
+    .line 62
+    invoke-static/range {p0 .. p8}, Lcom/reactnativecommunity/webview/NMUpdateManager;->showMiniDialogInternal(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZ)V
+
+    return-void
+.end method
+
+.method static synthetic access$1100(Landroid/app/Activity;Ljava/io/File;Ljava/lang/String;)V
+    .locals 0
+
+    .line 62
+    invoke-static {p0, p1, p2}, Lcom/reactnativecommunity/webview/NMUpdateManager;->installApkFile(Landroid/app/Activity;Ljava/io/File;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method static synthetic access$1200(Landroid/app/Activity;Ljava/lang/String;)V
+    .locals 0
+
+    .line 62
+    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->openExternalUrl(Landroid/app/Activity;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method static synthetic access$1300(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Landroid/widget/ProgressBar;Landroid/widget/TextView;Landroid/widget/Button;[Z[Ljava/io/File;)V
+    .locals 0
+
+    .line 62
+    invoke-static/range {p0 .. p7}, Lcom/reactnativecommunity/webview/NMUpdateManager;->startApkDownload(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Landroid/widget/ProgressBar;Landroid/widget/TextView;Landroid/widget/Button;[Z[Ljava/io/File;)V
+
+    return-void
+.end method
+
+.method static synthetic access$200(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    .line 62
+    invoke-static {p0, p1, p2, p3, p4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->postUpdateNotification(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method static synthetic access$300(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZZ)V
+    .locals 0
+
+    .line 62
+    invoke-static/range {p0 .. p9}, Lcom/reactnativecommunity/webview/NMUpdateManager;->maybeShowMiniPopup(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZZ)V
+
+    return-void
+.end method
+
+.method static synthetic access$400(Ljava/lang/String;I)Ljava/lang/String;
+    .locals 0
+
+    .line 62
+    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->httpGetString(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$500(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 0
+
+    .line 62
+    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->matchFirst(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$602(Z)Z
+    .locals 0
+
+    .line 62
+    sput-boolean p0, Lcom/reactnativecommunity/webview/NMUpdateManager;->sPrewarmRunning:Z
+
+    return p0
+.end method
+
+.method static synthetic access$700(Landroid/app/Activity;Ljava/lang/String;)V
+    .locals 0
+
+    .line 62
+    invoke-static {p0, p1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->showToastOnUi(Landroid/app/Activity;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method static synthetic access$800()Ljava/lang/ref/WeakReference;
+    .locals 1
+
+    .line 62
+    sget-object v0, Lcom/reactnativecommunity/webview/NMUpdateManager;->sActiveDialog:Ljava/lang/ref/WeakReference;
+
+    return-object v0
+.end method
+
+.method static synthetic access$900()Z
+    .locals 1
+
+    .line 62
+    sget-boolean v0, Lcom/reactnativecommunity/webview/NMUpdateManager;->sPromptedThisSession:Z
+
+    return v0
+.end method
+
+.method static synthetic access$902(Z)Z
+    .locals 0
+
+    .line 62
+    sput-boolean p0, Lcom/reactnativecommunity/webview/NMUpdateManager;->sPromptedThisSession:Z
+
+    return p0
 .end method
 
 .method public static checkNowAndPrompt(Landroid/app/Activity;Z)V
@@ -2442,7 +2457,7 @@
 .end method
 
 .method private static installApkFile(Landroid/app/Activity;Ljava/io/File;Ljava/lang/String;)V
-    .locals 5
+    .locals 4
 
     .line 773
     :try_start_0
@@ -2481,21 +2496,21 @@
 
     const-string v1, "android.settings.MANAGE_UNKNOWN_APP_SOURCES"
 
-    invoke-virtual {p0}, Landroid/app/Activity;->getPackageName()Ljava/lang/String;
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "package:"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v4, "package:"
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0}, Landroid/app/Activity;->getPackageName()Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -2529,15 +2544,15 @@
     .line 782
     :cond_0
     :try_start_2
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
     invoke-virtual {p0}, Landroid/app/Activity;->getPackageName()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -3302,15 +3317,15 @@
 
     if-le p4, v4, :cond_3
 
-    const/4 p4, 0x0
-
-    invoke-virtual {p2, p4, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
-    move-result-object p2
-
     new-instance p4, Ljava/lang/StringBuilder;
 
     invoke-direct {p4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const/4 v5, 0x0
+
+    invoke-virtual {p2, v5, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p2
 
     invoke-virtual {p4, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

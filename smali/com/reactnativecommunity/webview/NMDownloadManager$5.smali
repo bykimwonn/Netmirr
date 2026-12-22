@@ -85,7 +85,7 @@
     .line 804
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$5;->val$waitForPrev:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$smabortConn(Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;)V
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$700(Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;)V
 
     .line 805
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$5;->val$waitForPrev:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
@@ -137,7 +137,7 @@
 
     iget-object v1, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$5;->val$ctrl:Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;
 
-    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$smrunJob(Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;)V
+    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$900(Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;)V
 
     .line 813
     return-void
@@ -145,7 +145,7 @@
     .line 809
     :cond_2
     :goto_1
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$sfgetsActiveJobs()Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$800()Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v0
 

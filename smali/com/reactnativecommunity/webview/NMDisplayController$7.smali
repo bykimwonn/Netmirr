@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 515
+    .line 554
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMDisplayController$7;->val$activity:Landroid/app/Activity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,7 +43,7 @@
 .method public run()V
     .locals 8
 
-    .line 519
+    .line 558
     :try_start_0
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$7;->val$activity:Landroid/app/Activity;
 
@@ -51,8 +51,8 @@
 
     move-result v2
 
-    .line 520
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfgetsFloatingBtnRef()Ljava/lang/ref/WeakReference;
+    .line 559
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$600()Ljava/lang/ref/WeakReference;
 
     move-result-object v0
 
@@ -60,7 +60,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfgetsFloatingBtnRef()Ljava/lang/ref/WeakReference;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$600()Ljava/lang/ref/WeakReference;
 
     move-result-object v0
 
@@ -75,18 +75,18 @@
     :cond_0
     move-object v0, v1
 
-    .line 521
+    .line 560
     :goto_0
     if-eqz v0, :cond_3
 
-    .line 522
+    .line 561
     invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v3
 
     if-eqz v3, :cond_1
 
-    .line 523
+    .line 562
     invoke-virtual {v0}, Landroid/view/View;->isAttachedToWindow()Z
 
     move-result v3
@@ -100,24 +100,26 @@
     :cond_1
     const/4 v3, 0x0
 
-    .line 524
+    .line 563
     :goto_1
     if-eqz v3, :cond_2
 
-    .line 525
-    invoke-static {v0, v2}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$smapplyAssistiveState(Landroid/view/View;Z)V
+    .line 564
+    invoke-static {v0, v2}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$700(Landroid/view/View;Z)V
 
-    .line 526
-    if-eqz v2, :cond_3
+    .line 565
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$7;->val$activity:Landroid/app/Activity;
 
-    .line 527
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDisplayController;->detachAssistiveObserver(Landroid/app/Activity;)V
+
+    .line 566
     return-void
 
-    .line 530
+    .line 568
     :cond_2
-    invoke-static {v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$sfputsFloatingBtnRef(Ljava/lang/ref/WeakReference;)V
+    invoke-static {v1}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$602(Ljava/lang/ref/WeakReference;)Ljava/lang/ref/WeakReference;
 
-    .line 534
+    .line 572
     :cond_3
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$7;->val$activity:Landroid/app/Activity;
 
@@ -125,23 +127,23 @@
 
     move-result-object v0
 
-    .line 535
+    .line 573
     if-nez v0, :cond_4
 
     return-void
 
-    .line 536
+    .line 574
     :cond_4
     invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 
     move-result-object v1
 
-    .line 537
+    .line 575
     if-nez v1, :cond_5
 
     return-void
 
-    .line 539
+    .line 577
     :cond_5
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDisplayController$7;->val$activity:Landroid/app/Activity;
 
@@ -153,7 +155,7 @@
 
     move-result-object v0
 
-    .line 540
+    .line 578
     if-eqz v0, :cond_6
 
     iget v3, v0, Landroid/util/DisplayMetrics;->density:F
@@ -171,7 +173,7 @@
     :cond_6
     const/high16 v3, 0x40200000    # 2.5f
 
-    .line 541
+    .line 579
     :goto_2
     if-eqz v0, :cond_7
 
@@ -184,7 +186,7 @@
 
     move-result v4
 
-    .line 542
+    .line 580
     :goto_3
     if-eqz v0, :cond_8
 
@@ -197,7 +199,7 @@
 
     move-result v0
 
-    .line 543
+    .line 581
     :goto_4
     if-gtz v4, :cond_9
 
@@ -208,7 +210,7 @@
     :cond_9
     move v6, v4
 
-    .line 544
+    .line 582
     if-gtz v0, :cond_a
 
     invoke-virtual {v1}, Landroid/view/View;->getHeight()I
@@ -218,7 +220,7 @@
     :cond_a
     move v7, v0
 
-    .line 546
+    .line 584
     const/high16 v0, 0x42100000    # 36.0f
 
     mul-float/2addr v0, v3
@@ -227,7 +229,7 @@
 
     move-result v0
 
-    .line 547
+    .line 585
     const/high16 v4, 0x42b00000    # 88.0f
 
     mul-float/2addr v4, v3
@@ -236,7 +238,7 @@
 
     move-result v4
 
-    .line 548
+    .line 586
     const/high16 v5, 0x41600000    # 14.0f
 
     mul-float/2addr v3, v5
@@ -245,22 +247,22 @@
 
     move-result v5
 
-    .line 550
+    .line 588
     move v3, v0
 
-    invoke-static/range {v1 .. v7}, Lcom/reactnativecommunity/webview/NMDisplayController;->-$$Nest$smapplyAssistiveRecursive(Landroid/view/View;ZIIIII)V
+    invoke-static/range {v1 .. v7}, Lcom/reactnativecommunity/webview/NMDisplayController;->access$800(Landroid/view/View;ZIIIII)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     goto :goto_5
 
-    .line 551
+    .line 589
     :catchall_0
     move-exception v0
 
     :goto_5
     nop
 
-    .line 552
+    .line 590
     return-void
 .end method

@@ -51,7 +51,7 @@
         }
     .end annotation
 
-    .line 1587
+    .line 1595
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$55;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     iput-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$55;->val$updateLabels:Ljava/lang/Runnable;
@@ -70,10 +70,10 @@
 .method public onChanged(FZZ)V
     .locals 1
 
-    .line 1589
+    .line 1597
     iget-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$55;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    invoke-static {p2}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetuiState(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
+    invoke-static {p2}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1600(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
 
     move-result-object p2
 
@@ -89,7 +89,7 @@
 
     div-float/2addr p1, v0
 
-    const/high16 v0, 0x40800000    # 4.0f
+    const/high16 v0, 0x3f800000    # 1.0f
 
     invoke-static {v0, p1}, Ljava/lang/Math;->min(FF)F
 
@@ -101,9 +101,9 @@
 
     move-result p1
 
-    iput p1, p2, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->lgBend:F
+    iput p1, p2, Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;->lgDepth:F
 
-    .line 1590
+    .line 1598
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$55;->val$updateLabels:Ljava/lang/Runnable;
 
     invoke-interface {p1}, Ljava/lang/Runnable;->run()V
@@ -112,14 +112,14 @@
 
     invoke-interface {p1}, Ljava/lang/Runnable;->run()V
 
-    .line 1591
+    .line 1599
     if-eqz p3, :cond_0
 
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$55;->val$ctx:Landroid/content/Context;
 
     iget-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$55;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    invoke-static {p2}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$fgetuiState(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
+    invoke-static {p2}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$1600(Lcom/reactnativecommunity/webview/NMSettingsController;)Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;
 
     move-result-object p2
 
@@ -127,7 +127,7 @@
 
     invoke-static {p1, p2, p3}, Lcom/reactnativecommunity/webview/NMSettingsStore;->save(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsStore$UiState;Z)V
 
-    .line 1592
+    .line 1600
     :cond_0
     return-void
 .end method

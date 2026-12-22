@@ -63,7 +63,7 @@
     .locals 2
 
     .line 598
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->-$$Nest$sfgetMAIN()Landroid/os/Handler;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->access$500()Landroid/os/Handler;
 
     move-result-object p1
 

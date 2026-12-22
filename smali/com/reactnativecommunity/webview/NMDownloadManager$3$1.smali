@@ -61,7 +61,7 @@
     .line 323
     iget-object v0, p0, Lcom/reactnativecommunity/webview/NMDownloadManager$3$1;->val$sock:Ljava/net/Socket;
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->-$$Nest$smhandleHttpClient(Ljava/net/Socket;)V
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->access$500(Ljava/net/Socket;)V
 
     .line 324
     return-void

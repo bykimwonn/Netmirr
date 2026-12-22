@@ -101,13 +101,13 @@
 
     .line 420
     :cond_1
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfgetsActiveDialog()Ljava/lang/ref/WeakReference;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$800()Ljava/lang/ref/WeakReference;
 
     move-result-object v0
 
     if-eqz v0, :cond_2
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfgetsActiveDialog()Ljava/lang/ref/WeakReference;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$800()Ljava/lang/ref/WeakReference;
 
     move-result-object v0
 
@@ -161,7 +161,7 @@
 
     if-nez v0, :cond_5
 
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfgetsPromptedThisSession()Z
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$900()Z
 
     move-result v0
 
@@ -173,7 +173,7 @@
     :cond_5
     const/4 v0, 0x1
 
-    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfputsPromptedThisSession(Z)V
+    invoke-static {v0}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$902(Z)Z
 
     .line 428
     iget-object v1, p0, Lcom/reactnativecommunity/webview/NMUpdateManager$4;->val$activity:Landroid/app/Activity;
@@ -192,7 +192,7 @@
 
     iget-boolean v9, p0, Lcom/reactnativecommunity/webview/NMUpdateManager$4;->val$autoStartDownload:Z
 
-    invoke-static/range {v1 .. v9}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smshowMiniDialogInternal(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZ)V
+    invoke-static/range {v1 .. v9}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$1000(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZ)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 

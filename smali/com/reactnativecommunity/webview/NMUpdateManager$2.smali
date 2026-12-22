@@ -61,7 +61,7 @@
 
     const/16 v6, 0x1770
 
-    invoke-static {v0, v6}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smhttpGetString(Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v6}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$400(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -105,7 +105,7 @@
     if-eqz v7, :cond_1
 
     .line 221
-    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfputsPrewarmRunning(Z)V
+    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$602(Z)Z
 
     .line 222
     nop
@@ -143,7 +143,7 @@
     if-nez v0, :cond_2
 
     .line 221
-    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfputsPrewarmRunning(Z)V
+    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$602(Z)Z
 
     .line 222
     nop
@@ -188,7 +188,7 @@
     if-eqz v0, :cond_3
 
     .line 221
-    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfputsPrewarmRunning(Z)V
+    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$602(Z)Z
 
     .line 222
     nop
@@ -370,7 +370,7 @@
 
     .line 221
     :cond_8
-    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfputsPrewarmRunning(Z)V
+    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$602(Z)Z
 
     .line 222
     if-eqz v14, :cond_9
@@ -545,7 +545,7 @@
     if-eqz v6, :cond_11
 
     .line 221
-    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfputsPrewarmRunning(Z)V
+    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$602(Z)Z
 
     .line 222
     if-eqz v14, :cond_10
@@ -573,7 +573,7 @@
     :try_start_c
     const-string v6, "data-addhash=\"([^\"]+)\""
 
-    invoke-static {v5, v6}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smmatchFirst(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v6}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$500(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -591,7 +591,7 @@
     if-eqz v8, :cond_13
 
     .line 221
-    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfputsPrewarmRunning(Z)V
+    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$602(Z)Z
 
     .line 222
     if-eqz v14, :cond_12
@@ -626,7 +626,7 @@
     .line 198
     const-string v8, "var\\s+Vsite2\\s*=\\s*[\"\']([^\"\']+)[\"\']"
 
-    invoke-static {v5, v8}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smmatchFirst(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v8}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$500(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -647,7 +647,7 @@
     :cond_14
     const-string v11, "var\\s+Qury\\s*=\\s*[\"\']([^\"\']+)[\"\']"
 
-    invoke-static {v5, v11}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smmatchFirst(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v11}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$500(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -677,47 +677,40 @@
     move-result-object v0
 
     .line 204
-    nop
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v11, "https://"
+
+    invoke-virtual {v2, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    const-string v8, "."
+
+    invoke-virtual {v2, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    const-string v2, "/?"
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
 
     .line 205
     invoke-static {v5, v3}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
-
-    .line 206
-    invoke-static {v6, v3}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v3
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v6, "https://"
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    invoke-virtual {v5, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    const-string v6, "."
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    const-string v5, "/?"
-
-    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -729,7 +722,12 @@
 
     move-result-object v0
 
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 206
+    invoke-static {v6, v3}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -800,7 +798,7 @@
     .catchall {:try_start_f .. :try_end_f} :catchall_6
 
     .line 221
-    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfputsPrewarmRunning(Z)V
+    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$602(Z)Z
 
     .line 222
     if-eqz v14, :cond_17
@@ -840,7 +838,7 @@
     .line 221
     :cond_18
     :goto_7
-    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfputsPrewarmRunning(Z)V
+    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$602(Z)Z
 
     .line 222
     if-eqz v14, :cond_19
@@ -882,7 +880,7 @@
 
     .line 221
     :goto_9
-    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfputsPrewarmRunning(Z)V
+    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$602(Z)Z
 
     .line 222
     nop
@@ -907,7 +905,7 @@
 
     .line 221
     :goto_c
-    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$sfputsPrewarmRunning(Z)V
+    invoke-static {v4}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$602(Z)Z
 
     .line 222
     if-eqz v5, :cond_1b

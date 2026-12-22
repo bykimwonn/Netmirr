@@ -3,12 +3,12 @@
 .source "NMSettingsController.java"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSegmentedTabs$OnTabSelectListener;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/reactnativecommunity/webview/NMSettingsController;->buildTextSwitchRow(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;)Landroid/widget/LinearLayout;
+    value = Lcom/reactnativecommunity/webview/NMSettingsController;->buildFeedbackReportPage(Landroid/content/Context;)Landroid/view/View;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -20,18 +20,26 @@
 # instance fields
 .field final synthetic this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-.field final synthetic val$sw:Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;
+.field final synthetic val$descInput:Landroid/widget/EditText;
+
+.field final synthetic val$selectedCat:[I
+
+.field final synthetic val$titleInput:Landroid/widget/EditText;
 
 
 # direct methods
-.method constructor <init>(Lcom/reactnativecommunity/webview/NMSettingsController;Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;)V
+.method constructor <init>(Lcom/reactnativecommunity/webview/NMSettingsController;[ILandroid/widget/EditText;Landroid/widget/EditText;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x8010,
+            0x1010,
+            0x1010,
             0x1010
         }
         names = {
+            null,
+            null,
             null,
             null
         }
@@ -43,10 +51,14 @@
         }
     .end annotation
 
-    .line 1856
+    .line 1876
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    iput-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$sw:Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;
+    iput-object p2, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$selectedCat:[I
+
+    iput-object p3, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$titleInput:Landroid/widget/EditText;
+
+    iput-object p4, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$descInput:Landroid/widget/EditText;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -55,23 +67,73 @@
 
 
 # virtual methods
-.method public onClick(Landroid/view/View;)V
+.method public onSelect(I)V
     .locals 2
 
-    .line 1857
-    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$sw:Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;
+    .line 1879
+    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$selectedCat:[I
 
-    iget-object v0, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$sw:Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;
+    const/4 v1, 0x0
 
-    invoke-virtual {v0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->isChecked()Z
+    aput p1, v0, v1
 
-    move-result v0
+    .line 1880
+    if-nez p1, :cond_0
 
-    const/4 v1, 0x1
+    .line 1881
+    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$titleInput:Landroid/widget/EditText;
 
-    xor-int/2addr v0, v1
+    const-string v0, "e.g. Describe the bug briefly"
 
-    invoke-virtual {p1, v0, v1, v1}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->setChecked(ZZZ)V
+    invoke-virtual {p1, v0}, Landroid/widget/EditText;->setHint(Ljava/lang/CharSequence;)V
 
+    .line 1882
+    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$descInput:Landroid/widget/EditText;
+
+    const-string v0, "Steps to reproduce, what happened, and what you expected..."
+
+    invoke-virtual {p1, v0}, Landroid/widget/EditText;->setHint(Ljava/lang/CharSequence;)V
+
+    goto :goto_0
+
+    .line 1883
+    :cond_0
+    const/4 v0, 0x1
+
+    if-ne p1, v0, :cond_1
+
+    .line 1884
+    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$titleInput:Landroid/widget/EditText;
+
+    const-string v0, "e.g. Thoughts on NetMirror UI or playback"
+
+    invoke-virtual {p1, v0}, Landroid/widget/EditText;->setHint(Ljava/lang/CharSequence;)V
+
+    .line 1885
+    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$descInput:Landroid/widget/EditText;
+
+    const-string v0, "Share your feedback or suggestions to help improve the app..."
+
+    invoke-virtual {p1, v0}, Landroid/widget/EditText;->setHint(Ljava/lang/CharSequence;)V
+
+    goto :goto_0
+
+    .line 1887
+    :cond_1
+    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$titleInput:Landroid/widget/EditText;
+
+    const-string v0, "e.g. Add support for a new feature"
+
+    invoke-virtual {p1, v0}, Landroid/widget/EditText;->setHint(Ljava/lang/CharSequence;)V
+
+    .line 1888
+    iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$descInput:Landroid/widget/EditText;
+
+    const-string v0, "Explain the feature you would like and why it would be useful..."
+
+    invoke-virtual {p1, v0}, Landroid/widget/EditText;->setHint(Ljava/lang/CharSequence;)V
+
+    .line 1890
+    :goto_0
     return-void
 .end method

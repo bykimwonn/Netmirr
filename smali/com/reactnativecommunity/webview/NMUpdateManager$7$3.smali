@@ -98,7 +98,7 @@
 
     iget-object v1, v1, Lcom/reactnativecommunity/webview/NMUpdateManager$7;->val$apkUrl:Ljava/lang/String;
 
-    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->-$$Nest$smopenExternalUrl(Landroid/app/Activity;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMUpdateManager;->access$1200(Landroid/app/Activity;Ljava/lang/String;)V
 
     .line 758
     return-void

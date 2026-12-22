@@ -33,7 +33,7 @@
         }
     .end annotation
 
-    .line 152
+    .line 157
     iput-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$4;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -46,10 +46,10 @@
 .method public onClick(Landroid/view/View;)V
     .locals 0
 
-    .line 153
+    .line 158
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$4;->this$0:Lcom/reactnativecommunity/webview/NMSettingsController;
 
-    invoke-static {p1}, Lcom/reactnativecommunity/webview/NMSettingsController;->-$$Nest$mhideDropdown(Lcom/reactnativecommunity/webview/NMSettingsController;)V
+    invoke-static {p1}, Lcom/reactnativecommunity/webview/NMSettingsController;->access$600(Lcom/reactnativecommunity/webview/NMSettingsController;)V
 
     return-void
 .end method

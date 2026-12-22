@@ -88,7 +88,7 @@
     .line 311
     iget-object v3, p0, Lcom/reactnativecommunity/webview/NMSettingsStore$3;->val$appCtx:Landroid/content/Context;
 
-    invoke-static {v3, v2}, Lcom/reactnativecommunity/webview/NMSettingsStore;->-$$Nest$smdecodeBitmapSource(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
+    invoke-static {v3, v2}, Lcom/reactnativecommunity/webview/NMSettingsStore;->access$000(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
 
     move-result-object v3
 
@@ -117,7 +117,7 @@
     if-eqz v2, :cond_2
 
     .line 318
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsStore;->-$$Nest$sfgetIMG_CACHE()Landroid/util/LruCache;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsStore;->access$100()Landroid/util/LruCache;
 
     move-result-object v0
 
@@ -137,7 +137,7 @@
     if-nez v0, :cond_2
 
     .line 320
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsStore;->-$$Nest$sfgetIMG_CACHE()Landroid/util/LruCache;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsStore;->access$100()Landroid/util/LruCache;
 
     move-result-object v0
 
@@ -148,7 +148,7 @@
     nop
 
     .line 324
-    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsStore;->-$$Nest$sfgetMAIN()Landroid/os/Handler;
+    invoke-static {}, Lcom/reactnativecommunity/webview/NMSettingsStore;->access$200()Landroid/os/Handler;
 
     move-result-object v0
 
