@@ -192,7 +192,7 @@
     :goto_0
     nop
 
-    .line 1772
+    .line 1774
     sput-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sOfflineWv:Landroid/webkit/WebView;
 
     return-void
@@ -210,12 +210,12 @@
 .method private static abortConn(Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;)V
     .locals 2
 
-    .line 1612
+    .line 1614
     if-nez p0, :cond_0
 
     return-void
 
-    .line 1613
+    .line 1615
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
 
@@ -223,14 +223,14 @@
 
     invoke-direct {v0, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    .line 1614
+    .line 1616
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
     move-result p0
 
     if-nez p0, :cond_1
 
-    .line 1615
+    .line 1617
     new-instance p0, Ljava/lang/Thread;
 
     new-instance v1, Lcom/reactnativecommunity/webview/NMDownloadManager$9;
@@ -241,15 +241,15 @@
 
     invoke-direct {p0, v1, v0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
-    .line 1623
+    .line 1625
     const/4 v0, 0x1
 
     invoke-virtual {p0, v0}, Ljava/lang/Thread;->setDaemon(Z)V
 
-    .line 1624
+    .line 1626
     invoke-virtual {p0}, Ljava/lang/Thread;->start()V
 
-    .line 1626
+    .line 1628
     :cond_1
     return-void
 .end method
@@ -389,7 +389,7 @@
 .method public static checkGithubReleasesNative()Ljava/lang/String;
     .locals 16
 
-    .line 1952
+    .line 1954
     const-string v0, "name"
 
     const-string v1, ".apk"
@@ -407,16 +407,16 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_8
 
-    .line 1953
-    nop
-
-    .line 1954
-    nop
-
     .line 1955
     nop
 
-    .line 1958
+    .line 1956
+    nop
+
+    .line 1957
+    nop
+
+    .line 1960
     const/16 v7, 0x2710
 
     const/4 v8, 0x1
@@ -444,7 +444,7 @@
 
     move-result-object v9
 
-    .line 1959
+    .line 1961
     const-string v10, "<entry>([\\s\\S]*?)</entry>"
 
     invoke-static {v10}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
@@ -455,19 +455,19 @@
 
     move-result-object v9
 
-    .line 1960
+    .line 1962
     invoke-virtual {v9}, Ljava/util/regex/Matcher;->find()Z
 
     move-result v10
 
     if-eqz v10, :cond_3
 
-    .line 1961
+    .line 1963
     invoke-virtual {v9, v8}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
     move-result-object v9
 
-    .line 1962
+    .line 1964
     const-string v10, "/releases/tag/([^\"<\\s]+)"
 
     invoke-static {v10}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
@@ -478,7 +478,7 @@
 
     move-result-object v10
 
-    .line 1963
+    .line 1965
     invoke-virtual {v10}, Ljava/util/regex/Matcher;->find()Z
 
     move-result v11
@@ -500,7 +500,7 @@
     :cond_0
     move-object v10, v4
 
-    .line 1964
+    .line 1966
     :goto_0
     :try_start_2
     const-string v11, "<title[^>]*>([\\s\\S]*?)</title>"
@@ -513,7 +513,7 @@
 
     move-result-object v11
 
-    .line 1965
+    .line 1967
     invoke-virtual {v11}, Ljava/util/regex/Matcher;->find()Z
 
     move-result v12
@@ -539,7 +539,7 @@
     :cond_1
     move-object v11, v4
 
-    .line 1966
+    .line 1968
     :goto_1
     :try_start_3
     const-string v12, "<content[^>]*>([\\s\\S]*?)</content>"
@@ -552,14 +552,14 @@
 
     move-result-object v9
 
-    .line 1967
+    .line 1969
     invoke-virtual {v9}, Ljava/util/regex/Matcher;->find()Z
 
     move-result v12
 
     if-eqz v12, :cond_2
 
-    .line 1968
+    .line 1970
     invoke-virtual {v9, v8}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
     move-result-object v9
@@ -568,7 +568,7 @@
 
     move-result-object v9
 
-    .line 1969
+    .line 1971
     const-string v12, "(?i)<li[^>]*>"
 
     const-string v13, "\n- "
@@ -581,19 +581,19 @@
 
     const-string v13, "\n"
 
-    .line 1970
+    .line 1972
     invoke-virtual {v9, v12, v13}, Ljava/lang/String;->replaceAll(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v9
 
     const-string v12, "<[^>]+>"
 
-    .line 1971
+    .line 1973
     invoke-virtual {v9, v12, v4}, Ljava/lang/String;->replaceAll(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v9
 
-    .line 1972
+    .line 1974
     invoke-static {v9}, Lcom/reactnativecommunity/webview/NMDownloadManager;->unescapeBasicHtml(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v9
@@ -612,14 +612,14 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 1973
+    .line 1975
     move-object v9, v4
 
     move-object v4, v10
 
     goto :goto_2
 
-    .line 1967
+    .line 1969
     :cond_2
     move-object v9, v4
 
@@ -627,7 +627,7 @@
 
     goto :goto_2
 
-    .line 1976
+    .line 1978
     :catchall_0
     move-exception v9
 
@@ -640,13 +640,13 @@
 
     goto :goto_3
 
-    .line 1960
+    .line 1962
     :cond_3
     move-object v9, v4
 
     move-object v11, v9
 
-    .line 1976
+    .line 1978
     :goto_2
     goto :goto_4
 
@@ -662,7 +662,7 @@
 
     move-object v4, v10
 
-    .line 1978
+    .line 1980
     :goto_4
     :try_start_4
     invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
@@ -675,10 +675,10 @@
 
     if-eqz v10, :cond_8
 
-    .line 1979
+    .line 1981
     nop
 
-    .line 1981
+    .line 1983
     const/4 v10, 0x0
 
     :try_start_5
@@ -704,7 +704,7 @@
 
     invoke-direct {v13, v14}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
 
-    .line 1982
+    .line 1984
     invoke-virtual {v13}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
 
     move-result-object v13
@@ -713,36 +713,36 @@
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_5
 
-    .line 1983
+    .line 1985
     :try_start_6
     invoke-virtual {v13, v5}, Ljava/net/HttpURLConnection;->setInstanceFollowRedirects(Z)V
 
-    .line 1984
+    .line 1986
     invoke-virtual {v13, v7}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
 
-    .line 1985
+    .line 1987
     invoke-virtual {v13, v7}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
 
-    .line 1986
+    .line 1988
     const-string v10, "User-Agent"
 
     const-string v14, "Mozilla/5.0"
 
     invoke-virtual {v13, v10, v14}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1987
+    .line 1989
     invoke-virtual {v13}, Ljava/net/HttpURLConnection;->getResponseCode()I
 
     move-result v10
 
-    .line 1988
+    .line 1990
     const-string v14, "Location"
 
     invoke-virtual {v13, v14}, Ljava/net/HttpURLConnection;->getHeaderField(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v14
 
-    .line 1989
+    .line 1991
     if-eqz v14, :cond_5
 
     invoke-virtual {v14, v12}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -751,7 +751,7 @@
 
     if-eqz v15, :cond_5
 
-    .line 1990
+    .line 1992
     invoke-virtual {v14, v12}, Ljava/lang/String;->lastIndexOf(Ljava/lang/String;)I
 
     move-result v4
@@ -766,21 +766,21 @@
 
     move-result-object v4
 
-    .line 1991
+    .line 1993
     const/16 v10, 0x3f
 
     invoke-virtual {v4, v10}, Ljava/lang/String;->indexOf(I)I
 
     move-result v10
 
-    .line 1992
+    .line 1994
     if-ltz v10, :cond_4
 
     invoke-virtual {v4, v5, v10}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 1993
+    .line 1995
     :cond_4
     goto :goto_5
 
@@ -793,7 +793,7 @@
 
     if-ge v10, v14, :cond_4
 
-    .line 1994
+    .line 1996
     invoke-virtual {v13}, Ljava/net/HttpURLConnection;->getURL()Ljava/net/URL;
 
     move-result-object v10
@@ -802,14 +802,14 @@
 
     move-result-object v10
 
-    .line 1995
+    .line 1997
     invoke-virtual {v10, v12}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v14
 
     if-eqz v14, :cond_6
 
-    .line 1996
+    .line 1998
     invoke-virtual {v10, v12}, Ljava/lang/String;->lastIndexOf(Ljava/lang/String;)I
 
     move-result v4
@@ -826,7 +826,7 @@
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_4
 
-    .line 2000
+    .line 2002
     :cond_6
     :goto_5
     if-eqz v13, :cond_8
@@ -866,13 +866,13 @@
     :catchall_6
     move-exception v1
 
-    .line 2001
+    .line 2003
     :cond_7
     :goto_7
     :try_start_9
     throw v0
 
-    .line 2004
+    .line 2006
     :cond_8
     :goto_8
     invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
@@ -881,27 +881,27 @@
 
     if-eqz v10, :cond_9
 
-    .line 2005
+    .line 2007
     new-instance v0, Lorg/json/JSONObject;
 
     invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
 
-    .line 2006
+    .line 2008
     invoke-virtual {v0, v3, v5}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
 
-    .line 2007
+    .line 2009
     const-string v1, "No published releases found on GitHub."
 
     invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 2008
+    .line 2010
     invoke-virtual {v0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object v0
 
     return-object v0
 
-    .line 2011
+    .line 2013
     :cond_9
     new-instance v10, Ljava/lang/StringBuilder;
 
@@ -939,7 +939,7 @@
 
     move-result-object v10
 
-    .line 2012
+    .line 2014
     new-instance v13, Ljava/lang/StringBuilder;
 
     invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
@@ -964,7 +964,7 @@
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_8
 
-    .line 2014
+    .line 2016
     :try_start_a
     new-instance v13, Ljava/lang/StringBuilder;
 
@@ -992,7 +992,7 @@
 
     move-result-object v7
 
-    .line 2015
+    .line 2017
     const-string v13, "href=\"(/smartworldarafath/Netmirror/releases/download/[^\"]+\\.apk)\""
 
     invoke-static {v13}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
@@ -1003,19 +1003,19 @@
 
     move-result-object v7
 
-    .line 2016
+    .line 2018
     invoke-virtual {v7}, Ljava/util/regex/Matcher;->find()Z
 
     move-result v13
 
     if-eqz v13, :cond_a
 
-    .line 2017
+    .line 2019
     invoke-virtual {v7, v8}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
     move-result-object v7
 
-    .line 2018
+    .line 2020
     new-instance v13, Ljava/lang/StringBuilder;
 
     invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
@@ -1034,14 +1034,14 @@
 
     move-result-object v10
 
-    .line 2019
+    .line 2021
     const/16 v13, 0x2f
 
     invoke-virtual {v7, v13}, Ljava/lang/String;->lastIndexOf(I)I
 
     move-result v13
 
-    .line 2020
+    .line 2022
     if-ltz v13, :cond_a
 
     invoke-virtual {v7}, Ljava/lang/String;->length()I
@@ -1062,7 +1062,7 @@
 
     goto :goto_9
 
-    .line 2022
+    .line 2024
     :catchall_7
     move-exception v7
 
@@ -1070,49 +1070,49 @@
     :goto_9
     nop
 
-    .line 2024
+    .line 2026
     :try_start_b
     new-instance v7, Lorg/json/JSONObject;
 
     invoke-direct {v7}, Lorg/json/JSONObject;-><init>()V
 
-    .line 2025
+    .line 2027
     invoke-virtual {v7, v0, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 2026
+    .line 2028
     const-string v1, "browser_download_url"
 
     invoke-virtual {v7, v1, v10}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 2027
+    .line 2029
     const-string v1, "size"
 
     const-wide/16 v13, 0x0
 
     invoke-virtual {v7, v1, v13, v14}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 2029
+    .line 2031
     new-instance v1, Lorg/json/JSONArray;
 
     invoke-direct {v1}, Lorg/json/JSONArray;-><init>()V
 
-    .line 2030
+    .line 2032
     invoke-virtual {v1, v7}, Lorg/json/JSONArray;->put(Ljava/lang/Object;)Lorg/json/JSONArray;
 
-    .line 2032
+    .line 2034
     new-instance v7, Lorg/json/JSONObject;
 
     invoke-direct {v7}, Lorg/json/JSONObject;-><init>()V
 
-    .line 2033
+    .line 2035
     invoke-virtual {v7, v3, v8}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
 
-    .line 2034
+    .line 2036
     const-string v8, "tag_name"
 
     invoke-virtual {v7, v8, v4}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 2035
+    .line 2037
     invoke-virtual {v11}, Ljava/lang/String;->isEmpty()Z
 
     move-result v8
@@ -1140,7 +1140,7 @@
     :cond_b
     invoke-virtual {v7, v0, v11}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 2036
+    .line 2038
     const-string v0, "body"
 
     invoke-virtual {v9}, Ljava/lang/String;->isEmpty()Z
@@ -1176,7 +1176,7 @@
     :cond_c
     invoke-virtual {v7, v0, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 2037
+    .line 2039
     const-string v0, "html_url"
 
     new-instance v8, Ljava/lang/StringBuilder;
@@ -1201,12 +1201,12 @@
 
     invoke-virtual {v7, v0, v4}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 2038
+    .line 2040
     const-string v0, "assets"
 
     invoke-virtual {v7, v0, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 2039
+    .line 2041
     invoke-virtual {v7}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object v0
@@ -1215,20 +1215,20 @@
 
     return-object v0
 
-    .line 2040
+    .line 2042
     :catchall_8
     move-exception v0
 
-    .line 2042
+    .line 2044
     :try_start_c
     new-instance v1, Lorg/json/JSONObject;
 
     invoke-direct {v1}, Lorg/json/JSONObject;-><init>()V
 
-    .line 2043
+    .line 2045
     invoke-virtual {v1, v3, v5}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
 
-    .line 2044
+    .line 2046
     invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     move-result-object v3
@@ -1247,7 +1247,7 @@
     :goto_a
     invoke-virtual {v1, v2, v0}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 2045
+    .line 2047
     invoke-virtual {v1}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object v0
@@ -1256,11 +1256,11 @@
 
     return-object v0
 
-    .line 2046
+    .line 2048
     :catchall_9
     move-exception v0
 
-    .line 2047
+    .line 2049
     const-string v0, "{\"ok\":false,\"error\":\"Network error\"}"
 
     return-object v0
@@ -1269,12 +1269,12 @@
 .method public static checkLaunchOffline(Landroid/app/Activity;)V
     .locals 4
 
-    .line 1794
+    .line 1796
     if-nez p0, :cond_0
 
     return-void
 
-    .line 1795
+    .line 1797
     :cond_0
     new-instance v0, Ljava/lang/ref/WeakReference;
 
@@ -1282,17 +1282,17 @@
 
     sput-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sCurrentActivityRef:Ljava/lang/ref/WeakReference;
 
-    .line 1796
+    .line 1798
     invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->init(Landroid/content/Context;)V
 
-    .line 1797
+    .line 1799
     invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->isNetworkOnline(Landroid/content/Context;)Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    .line 1798
+    .line 1800
     new-instance v0, Landroid/os/Handler;
 
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
@@ -1309,7 +1309,7 @@
 
     invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    .line 1807
+    .line 1809
     :cond_1
     return-void
 .end method
@@ -1399,7 +1399,7 @@
 .method private static computeCalibratedEstimate(Lorg/json/JSONObject;JJIIII)J
     .locals 15
 
-    .line 1196
+    .line 1197
     move-wide/from16 v0, p1
 
     move/from16 v2, p5
@@ -1420,7 +1420,7 @@
 
     move-result-wide v9
 
-    .line 1197
+    .line 1198
     const/4 v6, 0x6
 
     if-lt v2, v6, :cond_2
@@ -1431,21 +1431,21 @@
 
     if-lez v6, :cond_2
 
-    .line 1198
+    .line 1199
     int-to-long v11, v2
 
     div-long v13, p3, v11
 
     int-to-long v7, v5
 
-    mul-long/2addr v13, v7
+    mul-long v13, v13, v7
 
-    .line 1199
+    .line 1200
     if-le v5, v3, :cond_0
 
     if-le v4, v2, :cond_0
 
-    .line 1200
+    .line 1201
     int-to-long v6, v3
 
     mul-long v6, v6, p3
@@ -1458,7 +1458,7 @@
 
     int-to-long v13, v3
 
-    mul-long/2addr v11, v13
+    mul-long v11, v11, v13
 
     const/4 v3, 0x1
 
@@ -1474,15 +1474,15 @@
 
     add-long v13, v6, v11
 
-    .line 1202
+    .line 1203
     :cond_0
     const-wide/16 v3, 0x0
 
-    cmp-long v3, v9, v3
+    cmp-long v5, v9, v3
 
-    if-lez v3, :cond_1
+    if-lez v5, :cond_1
 
-    .line 1204
+    .line 1205
     int-to-float v2, v2
 
     const/high16 v3, 0x41c00000    # 24.0f
@@ -1495,18 +1495,18 @@
 
     move-result v2
 
-    .line 1205
+    .line 1206
     long-to-float v3, v9
 
     const/high16 v4, 0x3f800000    # 1.0f
 
     sub-float/2addr v4, v2
 
-    mul-float/2addr v3, v4
+    mul-float v3, v3, v4
 
     long-to-float v4, v13
 
-    mul-float/2addr v4, v2
+    mul-float v4, v4, v2
 
     add-float/2addr v3, v4
 
@@ -1516,14 +1516,14 @@
 
     int-to-long v2, v2
 
-    .line 1206
+    .line 1207
     invoke-static {v0, v1, v2, v3}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide v0
 
     return-wide v0
 
-    .line 1208
+    .line 1209
     :cond_1
     invoke-static {v0, v1, v13, v14}, Ljava/lang/Math;->max(JJ)J
 
@@ -1531,7 +1531,7 @@
 
     return-wide v0
 
-    .line 1210
+    .line 1211
     :cond_2
     invoke-static {v0, v1, v9, v10}, Ljava/lang/Math;->max(JJ)J
 
@@ -1775,7 +1775,7 @@
 .method private static deleteRecursive(Ljava/io/File;)V
     .locals 4
 
-    .line 1726
+    .line 1728
     if-eqz p0, :cond_2
 
     invoke-virtual {p0}, Ljava/io/File;->exists()Z
@@ -1786,16 +1786,16 @@
 
     goto :goto_1
 
-    .line 1727
+    .line 1729
     :cond_0
     invoke-virtual {p0}, Ljava/io/File;->listFiles()[Ljava/io/File;
 
     move-result-object v0
 
-    .line 1728
+    .line 1730
     if-eqz v0, :cond_1
 
-    .line 1729
+    .line 1731
     array-length v1, v0
 
     const/4 v2, 0x0
@@ -1811,36 +1811,36 @@
 
     goto :goto_0
 
-    .line 1731
+    .line 1733
     :cond_1
     invoke-virtual {p0}, Ljava/io/File;->delete()Z
 
-    .line 1732
+    .line 1734
     return-void
 
-    .line 1726
+    .line 1728
     :cond_2
     :goto_1
     return-void
 .end method
 
 .method private static downloadMp4MultiRange(Ljava/lang/String;Ljava/io/File;Ljava/io/File;Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;[J)Z
-    .locals 37
+    .locals 38
 
-    .line 1333
+    .line 1335
     move-object/from16 v1, p1
 
     move-object/from16 v2, p2
 
     move-object/from16 v15, p7
 
-    .line 1334
-    nop
-
-    .line 1335
+    .line 1336
     nop
 
     .line 1337
+    nop
+
+    .line 1339
     const-wide/16 v7, 0x0
 
     const/4 v14, 0x1
@@ -1862,7 +1862,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_3
 
-    .line 1338
+    .line 1340
     :try_start_1
     const-string v0, "Range"
 
@@ -1870,24 +1870,24 @@
 
     invoke-virtual {v3, v0, v4}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1339
+    .line 1341
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v3}, Ljava/util/concurrent/CopyOnWriteArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 1340
+    .line 1342
     invoke-virtual {v3}, Ljava/net/HttpURLConnection;->getResponseCode()I
 
     move-result v0
 
-    .line 1341
+    .line 1343
     const-string v4, "Content-Range"
 
     invoke-virtual {v3, v4}, Ljava/net/HttpURLConnection;->getHeaderField(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 1342
+    .line 1344
     const/16 v5, 0xce
 
     if-ne v0, v5, :cond_1
@@ -1904,10 +1904,10 @@
 
     if-eqz v5, :cond_1
 
-    .line 1343
+    .line 1345
     nop
 
-    .line 1345
+    .line 1347
     const/16 v0, 0x2f
 
     :try_start_2
@@ -1925,7 +1925,7 @@
 
     move-result-object v0
 
-    .line 1346
+    .line 1348
     const-string v4, "*"
 
     invoke-virtual {v4, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -1944,17 +1944,17 @@
 
     goto :goto_0
 
-    .line 1347
+    .line 1349
     :catchall_0
     move-exception v0
 
     :cond_0
     :goto_0
-    move v4, v14
+    const/4 v4, 0x1
 
     goto :goto_2
 
-    .line 1348
+    .line 1350
     :cond_1
     const/16 v4, 0xc8
 
@@ -1964,20 +1964,20 @@
 
     if-ge v0, v4, :cond_3
 
-    .line 1349
+    .line 1351
     :try_start_3
     invoke-virtual {v3}, Ljava/net/HttpURLConnection;->getContentLengthLong()J
 
     move-result-wide v9
 
-    .line 1350
+    .line 1352
     const-string v0, "Accept-Ranges"
 
     invoke-virtual {v3, v0}, Ljava/net/HttpURLConnection;->getHeaderField(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 1351
+    .line 1353
     if-eqz v0, :cond_2
 
     const-string v4, "bytes"
@@ -1994,7 +1994,7 @@
 
     if-eqz v0, :cond_2
 
-    move v0, v14
+    const/4 v0, 0x1
 
     goto :goto_1
 
@@ -2006,19 +2006,19 @@
 
     goto :goto_2
 
-    .line 1355
+    .line 1357
     :cond_3
     const/4 v4, 0x0
 
     :goto_2
     if-eqz v3, :cond_4
 
-    .line 1356
+    .line 1358
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v3}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1357
+    .line 1359
     :try_start_4
     invoke-virtual {v3}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_4
@@ -2029,14 +2029,14 @@
     :catchall_1
     move-exception v0
 
-    .line 1361
+    .line 1363
     :cond_4
     :goto_3
     move-wide v11, v9
 
     goto :goto_6
 
-    .line 1353
+    .line 1355
     :catchall_2
     move-exception v0
 
@@ -2047,16 +2047,16 @@
 
     const/4 v3, 0x0
 
-    .line 1355
+    .line 1357
     :goto_4
     if-eqz v3, :cond_5
 
-    .line 1356
+    .line 1358
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v3}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1357
+    .line 1359
     :try_start_5
     invoke-virtual {v3}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_5
@@ -2067,7 +2067,7 @@
     :catchall_4
     move-exception v0
 
-    .line 1361
+    .line 1363
     :cond_5
     :goto_5
     move-wide v11, v9
@@ -2081,7 +2081,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_19
+    if-nez v0, :cond_1a
 
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->canceled:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -2095,17 +2095,17 @@
 
     goto/16 :goto_1d
 
-    .line 1363
+    .line 1365
     :cond_6
-    if-eqz v4, :cond_15
+    if-eqz v4, :cond_16
 
     const-wide/32 v3, 0x200000
 
     cmp-long v0, v11, v3
 
-    if-ltz v0, :cond_15
+    if-ltz v0, :cond_16
 
-    .line 1365
+    .line 1367
     :try_start_6
     const-string v0, "estTotalBytes"
 
@@ -2113,27 +2113,27 @@
 
     invoke-virtual {v8, v0, v11, v12}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1366
+    .line 1368
     new-instance v7, Ljava/io/File;
 
     const-string v0, "chunks.meta"
 
     invoke-direct {v7, v1, v0}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    .line 1367
+    .line 1369
     invoke-virtual {v7}, Ljava/io/File;->exists()Z
 
     move-result v0
     :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_18
+    .catchall {:try_start_6 .. :try_end_6} :catchall_17
 
     const-string v3, "media.p"
 
-    const/16 v6, 0x8
+    const/16 v4, 0x8
 
     if-eqz v0, :cond_8
 
-    .line 1369
+    .line 1371
     :try_start_7
     invoke-static {v7}, Lcom/reactnativecommunity/webview/NMDownloadManager;->readUtf8(Ljava/io/File;)Ljava/lang/String;
 
@@ -2145,40 +2145,40 @@
 
     invoke-static {v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
-    move-result-wide v4
+    move-result-wide v5
 
-    .line 1370
-    cmp-long v0, v4, v11
+    .line 1372
+    cmp-long v0, v5, v11
 
     if-eqz v0, :cond_7
 
-    .line 1371
+    .line 1373
     const/4 v0, 0x0
 
     :goto_7
-    if-ge v0, v6, :cond_7
+    if-ge v0, v4, :cond_7
 
-    new-instance v4, Ljava/io/File;
+    new-instance v5, Ljava/io/File;
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    new-instance v6, Ljava/lang/StringBuilder;
 
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-direct {v4, v1, v5}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    invoke-direct {v5, v1, v6}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    invoke-virtual {v4}, Ljava/io/File;->delete()Z
+    invoke-virtual {v5}, Ljava/io/File;->delete()Z
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_5
 
@@ -2186,14 +2186,14 @@
 
     goto :goto_7
 
-    .line 1373
+    .line 1375
     :catchall_5
     move-exception v0
 
     :cond_7
     nop
 
-    .line 1375
+    .line 1377
     :cond_8
     :try_start_8
     invoke-static {v11, v12}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
@@ -2202,167 +2202,186 @@
 
     invoke-static {v7, v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->writeUtf8(Ljava/io/File;Ljava/lang/String;)V
 
-    .line 1378
-    const-wide/16 v4, 0x8
+    .line 1379
+    sget-boolean v0, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->sIsLiteMode:Z
+
+    if-eqz v0, :cond_9
+
+    const/4 v0, 0x2
+
+    invoke-static {v0, v4}, Ljava/lang/Math;->min(II)I
+
+    move-result v4
+
+    move v0, v4
+
+    goto :goto_8
+
+    :cond_9
+    const/16 v0, 0x8
+
+    .line 1380
+    :goto_8
+    int-to-long v4, v0
 
     div-long v4, v11, v4
 
-    .line 1379
+    .line 1381
     nop
 
-    .line 1380
-    new-array v0, v6, [Ljava/io/File;
-
-    .line 1381
-    new-array v13, v6, [J
-
     .line 1382
-    new-array v9, v6, [J
-    :try_end_8
-    .catchall {:try_start_8 .. :try_end_8} :catchall_18
+    new-array v6, v0, [Ljava/io/File;
 
     .line 1383
+    new-array v13, v0, [J
+
+    .line 1384
+    new-array v9, v0, [J
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_17
+
+    .line 1385
     const/4 v10, 0x0
 
     const-wide/16 v14, 0x0
 
-    :goto_8
-    if-ge v10, v6, :cond_b
-
-    .line 1384
-    move-object/from16 v20, v7
-
-    int-to-long v6, v10
-
-    mul-long/2addr v6, v4
-
-    :try_start_9
-    aput-wide v6, v13, v10
-
-    .line 1385
-    const/4 v6, 0x7
-
-    const-wide/16 v22, 0x1
-
-    if-ne v10, v6, :cond_9
-
-    sub-long v6, v11, v22
-
-    goto :goto_9
-
-    :cond_9
-    add-int/lit8 v6, v10, 0x1
-
-    int-to-long v6, v6
-
-    mul-long/2addr v6, v4
-
-    sub-long v6, v6, v22
-
     :goto_9
-    aput-wide v6, v9, v10
+    if-ge v10, v0, :cond_c
 
     .line 1386
-    new-instance v6, Ljava/io/File;
+    move-object/from16 v20, v7
 
-    new-instance v7, Ljava/lang/StringBuilder;
+    int-to-long v7, v10
 
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    mul-long v7, v7, v4
 
-    invoke-virtual {v7, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v7
-
-    invoke-virtual {v7, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object v7
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-direct {v6, v1, v7}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
-    aput-object v6, v0, v10
+    :try_start_9
+    aput-wide v7, v13, v10
 
     .line 1387
-    aget-object v6, v0, v10
+    add-int/lit8 v7, v0, -0x1
 
-    invoke-virtual {v6}, Ljava/io/File;->exists()Z
+    const-wide/16 v21, 0x1
 
-    move-result v6
+    if-ne v10, v7, :cond_a
 
-    if-eqz v6, :cond_a
-
-    .line 1388
-    aget-object v6, v0, v10
-
-    invoke-virtual {v6}, Ljava/io/File;->length()J
-
-    move-result-wide v6
-
-    aget-wide v24, v9, v10
-
-    aget-wide v26, v13, v10
-
-    sub-long v24, v24, v26
-
-    move-object/from16 v26, v3
-
-    move-wide/from16 v27, v4
-
-    add-long v3, v24, v22
-
-    invoke-static {v6, v7, v3, v4}, Ljava/lang/Math;->min(JJ)J
-
-    move-result-wide v3
-
-    .line 1389
-    add-long/2addr v14, v3
+    sub-long v7, v11, v21
 
     goto :goto_a
 
-    .line 1387
     :cond_a
-    move-object/from16 v26, v3
+    add-int/lit8 v7, v10, 0x1
 
-    move-wide/from16 v27, v4
+    int-to-long v7, v7
 
-    .line 1383
+    mul-long v7, v7, v4
+
+    sub-long v7, v7, v21
+
     :goto_a
+    aput-wide v7, v9, v10
+
+    .line 1388
+    new-instance v7, Ljava/io/File;
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v8, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v8
+
+    invoke-virtual {v8, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-direct {v7, v1, v8}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    aput-object v7, v6, v10
+
+    .line 1389
+    aget-object v7, v6, v10
+
+    invoke-virtual {v7}, Ljava/io/File;->exists()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_b
+
+    .line 1390
+    aget-object v7, v6, v10
+
+    invoke-virtual {v7}, Ljava/io/File;->length()J
+
+    move-result-wide v7
+
+    aget-wide v23, v9, v10
+
+    aget-wide v25, v13, v10
+
+    sub-long v23, v23, v25
+
+    move-object/from16 v25, v3
+
+    move-wide/from16 v26, v4
+
+    add-long v3, v23, v21
+
+    invoke-static {v7, v8, v3, v4}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v3
+
+    .line 1391
+    add-long/2addr v14, v3
+
+    goto :goto_b
+
+    .line 1389
+    :cond_b
+    move-object/from16 v25, v3
+
+    move-wide/from16 v26, v4
+
+    .line 1385
+    :goto_b
     add-int/lit8 v10, v10, 0x1
+
+    move-object/from16 v8, p3
 
     move-object/from16 v7, v20
 
-    move-object/from16 v3, v26
+    move-object/from16 v3, v25
 
-    move-wide/from16 v4, v27
+    move-wide/from16 v4, v26
 
-    const/16 v6, 0x8
+    goto :goto_9
 
-    goto :goto_8
-
-    .line 1393
-    :cond_b
+    .line 1395
+    :cond_c
     move-object/from16 v20, v7
 
     new-instance v10, Ljava/util/concurrent/atomic/AtomicLong;
 
     invoke-direct {v10, v14, v15}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
 
-    .line 1394
+    .line 1396
     new-instance v15, Ljava/util/concurrent/atomic/AtomicLong;
     :try_end_9
-    .catchall {:try_start_9 .. :try_end_9} :catchall_17
+    .catchall {:try_start_9 .. :try_end_9} :catchall_16
 
     const-wide/16 v3, 0x0
 
     :try_start_a
     invoke-direct {v15, v3, v4}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
     :try_end_a
-    .catchall {:try_start_a .. :try_end_a} :catchall_16
+    .catchall {:try_start_a .. :try_end_a} :catchall_15
 
-    .line 1395
+    .line 1397
     :try_start_b
     new-instance v14, Ljava/util/concurrent/atomic/AtomicLong;
 
@@ -2372,113 +2391,110 @@
 
     invoke-direct {v14, v3, v4}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
 
-    .line 1396
-    new-instance v7, Ljava/util/concurrent/atomic/AtomicLong;
+    .line 1398
+    new-instance v8, Ljava/util/concurrent/atomic/AtomicLong;
     :try_end_b
-    .catchall {:try_start_b .. :try_end_b} :catchall_17
+    .catchall {:try_start_b .. :try_end_b} :catchall_16
 
-    const-wide/16 v5, 0x0
+    const-wide/16 v4, 0x0
 
     :try_start_c
-    invoke-direct {v7, v5, v6}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
+    invoke-direct {v8, v4, v5}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
 
-    .line 1397
-    new-instance v4, Ljava/util/concurrent/atomic/AtomicBoolean;
-    :try_end_c
-    .catchall {:try_start_c .. :try_end_c} :catchall_15
+    .line 1399
+    new-instance v7, Ljava/util/concurrent/atomic/AtomicBoolean;
 
     const/4 v3, 0x0
 
-    :try_start_d
-    invoke-direct {v4, v3}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
-    :try_end_d
-    .catchall {:try_start_d .. :try_end_d} :catchall_14
-
-    .line 1398
-    nop
+    invoke-direct {v7, v3}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
+    :try_end_c
+    .catchall {:try_start_c .. :try_end_c} :catchall_14
 
     .line 1400
-    :try_start_e
-    new-instance v2, Ljava/util/concurrent/CountDownLatch;
-    :try_end_e
-    .catchall {:try_start_e .. :try_end_e} :catchall_13
-
-    const/16 v6, 0x8
-
-    :try_start_f
-    invoke-direct {v2, v6}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
-
-    .line 1401
-    invoke-static {v6}, Ljava/util/concurrent/Executors;->newFixedThreadPool(I)Ljava/util/concurrent/ExecutorService;
-
-    move-result-object v5
-    :try_end_f
-    .catchall {:try_start_f .. :try_end_f} :catchall_12
-
-    .line 1402
-    move v1, v3
-
-    :goto_b
-    if-ge v1, v6, :cond_c
-
-    .line 1403
     nop
 
+    .line 1402
+    :try_start_d
+    new-instance v2, Ljava/util/concurrent/CountDownLatch;
+
+    invoke-direct {v2, v0}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
+    :try_end_d
+    .catchall {:try_start_d .. :try_end_d} :catchall_13
+
+    .line 1403
+    :try_start_e
+    invoke-static {v0}, Ljava/util/concurrent/Executors;->newFixedThreadPool(I)Ljava/util/concurrent/ExecutorService;
+
+    move-result-object v1
+    :try_end_e
+    .catchall {:try_start_e .. :try_end_e} :catchall_12
+
     .line 1404
-    move-object/from16 v23, v2
+    move-object/from16 v23, v1
 
-    :try_start_10
-    new-instance v2, Lcom/reactnativecommunity/webview/NMDownloadManager$8;
-    :try_end_10
-    .catchall {:try_start_10 .. :try_end_10} :catchall_6
+    const/4 v1, 0x0
 
-    move/from16 v16, v3
+    :goto_c
+    if-ge v1, v0, :cond_d
 
-    move-object v3, v2
+    .line 1405
+    nop
 
-    move-object/from16 v24, v4
+    .line 1406
+    move/from16 v24, v0
+
+    :try_start_f
+    new-instance v0, Lcom/reactnativecommunity/webview/NMDownloadManager$8;
+    :try_end_f
+    .catchall {:try_start_f .. :try_end_f} :catchall_6
+
+    const/16 v16, 0x0
+
+    move-object v3, v0
+
+    move-wide/from16 v17, v4
 
     move-object/from16 v4, p0
 
-    move-object/from16 v29, v5
+    move-object v5, v6
 
-    const-wide/16 v17, 0x0
-
-    move-object v5, v0
+    move-object/from16 v25, v6
 
     move v6, v1
 
-    move-object/from16 v26, v7
+    move-object/from16 v27, v7
 
-    move-object/from16 v25, v20
+    move-object/from16 v26, v20
 
     move-object v7, v13
 
+    move-object/from16 v28, v8
+
     move-object v8, v9
 
-    move-object/from16 v27, v9
+    move-object/from16 v29, v9
 
-    move-object/from16 v28, v10
+    move-object/from16 v30, v10
 
-    move-wide/from16 v30, v17
+    move-wide/from16 v31, v17
 
     move-wide v9, v11
 
-    move-wide/from16 v32, v11
+    move-wide/from16 v33, v11
 
     move-object/from16 v11, p3
 
-    move-object/from16 v12, v28
+    move-object/from16 v12, v30
 
-    move-object/from16 v34, v13
+    move-object/from16 v35, v13
 
     move-object v13, v15
 
-    move-object/from16 v35, v14
+    move-object/from16 v36, v14
 
-    move-object/from16 v36, v15
+    move-object/from16 v37, v15
 
-    move-object/from16 v15, v26
+    move-object/from16 v15, v28
 
     move-object/from16 v16, p4
 
@@ -2490,229 +2506,233 @@
 
     move-object/from16 v20, p8
 
-    move-object/from16 v21, v24
+    move-object/from16 v21, v27
 
-    move-object/from16 v22, v23
+    move-object/from16 v22, v2
 
-    :try_start_11
+    :try_start_10
     invoke-direct/range {v3 .. v22}, Lcom/reactnativecommunity/webview/NMDownloadManager$8;-><init>(Ljava/lang/String;[Ljava/io/File;I[J[JJLorg/json/JSONObject;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;[JLjava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/CountDownLatch;)V
 
-    move-object/from16 v3, v29
+    move-object/from16 v3, v23
 
-    invoke-interface {v3, v2}, Ljava/util/concurrent/ExecutorService;->execute(Ljava/lang/Runnable;)V
+    invoke-interface {v3, v0}, Ljava/util/concurrent/ExecutorService;->execute(Ljava/lang/Runnable;)V
 
-    .line 1402
+    .line 1404
     add-int/lit8 v1, v1, 0x1
 
-    move-object/from16 v8, p3
+    move-object/from16 v23, v3
 
-    move-object v5, v3
+    move/from16 v0, v24
 
-    move-object/from16 v2, v23
+    move-object/from16 v6, v25
 
-    move-object/from16 v4, v24
+    move-object/from16 v20, v26
 
-    move-object/from16 v20, v25
+    move-object/from16 v7, v27
 
-    move-object/from16 v7, v26
+    move-object/from16 v8, v28
 
-    move-object/from16 v9, v27
+    move-object/from16 v9, v29
 
-    move-object/from16 v10, v28
+    move-object/from16 v10, v30
 
-    move-wide/from16 v11, v32
+    move-wide/from16 v4, v31
 
-    move-object/from16 v13, v34
+    move-wide/from16 v11, v33
 
-    move-object/from16 v14, v35
+    move-object/from16 v13, v35
 
-    move-object/from16 v15, v36
+    move-object/from16 v14, v36
+
+    move-object/from16 v15, v37
 
     const/4 v3, 0x0
 
-    const/16 v6, 0x8
+    goto :goto_c
 
-    goto :goto_b
-
-    .line 1446
+    .line 1448
     :catchall_6
     move-exception v0
 
-    const-wide/16 v30, 0x0
+    move-wide/from16 v31, v4
 
-    goto/16 :goto_14
+    goto/16 :goto_15
 
-    .line 1422
-    :cond_c
-    move-object/from16 v23, v2
+    .line 1424
+    :cond_d
+    move/from16 v24, v0
 
-    move-object/from16 v24, v4
+    move-wide/from16 v31, v4
 
-    move-object v3, v5
+    move-object/from16 v25, v6
 
-    move-object/from16 v25, v20
+    move-object/from16 v27, v7
 
-    const-wide/16 v30, 0x0
+    move-object/from16 v26, v20
 
-    invoke-virtual/range {v23 .. v23}, Ljava/util/concurrent/CountDownLatch;->await()V
+    move-object/from16 v3, v23
 
-    .line 1423
-    invoke-interface {v3}, Ljava/util/concurrent/ExecutorService;->shutdownNow()Ljava/util/List;
-    :try_end_11
-    .catchall {:try_start_11 .. :try_end_11} :catchall_11
+    invoke-virtual {v2}, Ljava/util/concurrent/CountDownLatch;->await()V
 
     .line 1425
+    invoke-interface {v3}, Ljava/util/concurrent/ExecutorService;->shutdownNow()Ljava/util/List;
+    :try_end_10
+    .catchall {:try_start_10 .. :try_end_10} :catchall_11
+
+    .line 1427
     move-object/from16 v1, p7
 
-    :try_start_12
-    iget-object v2, v1, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
+    :try_start_11
+    iget-object v0, v1, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
-    move-result v2
+    move-result v0
 
-    if-nez v2, :cond_14
+    if-nez v0, :cond_15
 
-    iget-object v2, v1, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->canceled:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v0, v1, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->canceled:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
-    move-result v2
+    move-result v0
 
-    if-eqz v2, :cond_d
+    if-eqz v0, :cond_e
 
     const/4 v2, 0x0
 
-    goto/16 :goto_13
+    goto/16 :goto_14
 
-    .line 1426
-    :cond_d
-    invoke-virtual/range {v24 .. v24}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+    .line 1428
+    :cond_e
+    invoke-virtual/range {v27 .. v27}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
-    move-result v2
-    :try_end_12
-    .catchall {:try_start_12 .. :try_end_12} :catchall_10
+    move-result v0
+    :try_end_11
+    .catchall {:try_start_11 .. :try_end_11} :catchall_10
 
-    if-eqz v2, :cond_e
+    if-eqz v0, :cond_f
 
     const/4 v2, 0x0
 
     return v2
 
-    .line 1428
-    :cond_e
+    .line 1430
+    :cond_f
     const/4 v2, 0x0
 
+    :try_start_12
+    new-instance v0, Ljava/io/File;
+
+    const-string v3, "media.mp4.assembling"
+    :try_end_12
+    .catchall {:try_start_12 .. :try_end_12} :catchall_f
+
+    move-object/from16 v4, p1
+
     :try_start_13
-    new-instance v3, Ljava/io/File;
-
-    const-string v4, "media.mp4.assembling"
-    :try_end_13
-    .catchall {:try_start_13 .. :try_end_13} :catchall_f
-
-    move-object/from16 v5, p1
-
-    :try_start_14
-    invoke-direct {v3, v5, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
-    .line 1429
-    new-instance v4, Ljava/io/BufferedOutputStream;
-
-    new-instance v6, Ljava/io/FileOutputStream;
-
-    invoke-direct {v6, v3, v2}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;Z)V
-
-    const/high16 v7, 0x20000
-
-    invoke-direct {v4, v6, v7}, Ljava/io/BufferedOutputStream;-><init>(Ljava/io/OutputStream;I)V
-    :try_end_14
-    .catchall {:try_start_14 .. :try_end_14} :catchall_e
-
-    .line 1430
-    :try_start_15
-    new-array v6, v7, [B
-    :try_end_15
-    .catchall {:try_start_15 .. :try_end_15} :catchall_b
+    invoke-direct {v0, v4, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
     .line 1431
-    move v13, v2
+    new-instance v3, Ljava/io/BufferedOutputStream;
 
-    :goto_c
-    const/16 v8, 0x8
+    new-instance v5, Ljava/io/FileOutputStream;
 
-    if-ge v13, v8, :cond_10
+    invoke-direct {v5, v0, v2}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;Z)V
+
+    const/high16 v6, 0x20000
+
+    invoke-direct {v3, v5, v6}, Ljava/io/BufferedOutputStream;-><init>(Ljava/io/OutputStream;I)V
+    :try_end_13
+    .catchall {:try_start_13 .. :try_end_13} :catchall_e
 
     .line 1432
-    :try_start_16
-    new-instance v9, Ljava/io/BufferedInputStream;
+    :try_start_14
+    new-array v5, v6, [B
+    :try_end_14
+    .catchall {:try_start_14 .. :try_end_14} :catchall_b
 
-    new-instance v10, Ljava/io/FileInputStream;
+    .line 1433
+    const/4 v13, 0x0
 
-    aget-object v11, v0, v13
+    :goto_d
+    move/from16 v7, v24
 
-    invoke-direct {v10, v11}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
-
-    invoke-direct {v9, v10, v7}, Ljava/io/BufferedInputStream;-><init>(Ljava/io/InputStream;I)V
-    :try_end_16
-    .catchall {:try_start_16 .. :try_end_16} :catchall_9
+    if-ge v13, v7, :cond_11
 
     .line 1434
-    :goto_d
+    :try_start_15
+    new-instance v8, Ljava/io/BufferedInputStream;
+
+    new-instance v9, Ljava/io/FileInputStream;
+
+    aget-object v10, v25, v13
+
+    invoke-direct {v9, v10}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
+
+    invoke-direct {v8, v9, v6}, Ljava/io/BufferedInputStream;-><init>(Ljava/io/InputStream;I)V
+    :try_end_15
+    .catchall {:try_start_15 .. :try_end_15} :catchall_9
+
+    .line 1436
+    :goto_e
+    :try_start_16
+    invoke-virtual {v8, v5}, Ljava/io/InputStream;->read([B)I
+
+    move-result v9
+
+    const/4 v10, -0x1
+
+    if-eq v9, v10, :cond_10
+
+    .line 1437
+    invoke-virtual {v3, v5, v2, v9}, Ljava/io/BufferedOutputStream;->write([BII)V
+    :try_end_16
+    .catchall {:try_start_16 .. :try_end_16} :catchall_7
+
+    goto :goto_e
+
+    .line 1439
+    :cond_10
     :try_start_17
-    invoke-virtual {v9, v6}, Ljava/io/InputStream;->read([B)I
-
-    move-result v10
-
-    const/4 v11, -0x1
-
-    if-eq v10, v11, :cond_f
-
-    .line 1435
-    invoke-virtual {v4, v6, v2, v10}, Ljava/io/BufferedOutputStream;->write([BII)V
+    invoke-virtual {v8}, Ljava/io/InputStream;->close()V
     :try_end_17
-    .catchall {:try_start_17 .. :try_end_17} :catchall_7
+    .catchall {:try_start_17 .. :try_end_17} :catchall_9
+
+    .line 1433
+    add-int/lit8 v13, v13, 0x1
+
+    move/from16 v24, v7
 
     goto :goto_d
 
-    .line 1437
-    :cond_f
-    :try_start_18
-    invoke-virtual {v9}, Ljava/io/InputStream;->close()V
-    :try_end_18
-    .catchall {:try_start_18 .. :try_end_18} :catchall_9
-
-    .line 1431
-    add-int/lit8 v13, v13, 0x1
-
-    goto :goto_c
-
-    .line 1432
+    .line 1434
     :catchall_7
     move-exception v0
 
-    move-object v3, v0
+    move-object v5, v0
 
-    :try_start_19
-    invoke-virtual {v9}, Ljava/io/InputStream;->close()V
-    :try_end_19
-    .catchall {:try_start_19 .. :try_end_19} :catchall_8
+    :try_start_18
+    invoke-virtual {v8}, Ljava/io/InputStream;->close()V
+    :try_end_18
+    .catchall {:try_start_18 .. :try_end_18} :catchall_8
 
-    goto :goto_e
+    goto :goto_f
 
     :catchall_8
     move-exception v0
 
     move-object v6, v0
 
-    :try_start_1a
-    invoke-virtual {v3, v6}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+    :try_start_19
+    invoke-virtual {v5, v6}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
-    :goto_e
-    throw v3
-    :try_end_1a
-    .catchall {:try_start_1a .. :try_end_1a} :catchall_9
+    :goto_f
+    throw v5
+    :try_end_19
+    .catchall {:try_start_19 .. :try_end_19} :catchall_9
 
-    .line 1429
+    .line 1431
     :catchall_9
     move-exception v0
 
@@ -2720,109 +2740,109 @@
 
     move-object v6, v0
 
-    const/4 v3, 0x1
+    const/4 v5, 0x1
 
-    goto :goto_10
-
-    .line 1439
-    :cond_10
-    :try_start_1b
-    invoke-virtual {v4}, Ljava/io/BufferedOutputStream;->flush()V
-    :try_end_1b
-    .catchall {:try_start_1b .. :try_end_1b} :catchall_b
-
-    .line 1440
-    :try_start_1c
-    invoke-virtual {v4}, Ljava/io/BufferedOutputStream;->close()V
+    goto :goto_11
 
     .line 1441
-    invoke-virtual/range {p2 .. p2}, Ljava/io/File;->exists()Z
-
-    move-result v4
-
-    if-eqz v4, :cond_11
-
-    invoke-virtual/range {p2 .. p2}, Ljava/io/File;->delete()Z
-    :try_end_1c
-    .catchall {:try_start_1c .. :try_end_1c} :catchall_e
+    :cond_11
+    :try_start_1a
+    invoke-virtual {v3}, Ljava/io/BufferedOutputStream;->flush()V
+    :try_end_1a
+    .catchall {:try_start_1a .. :try_end_1a} :catchall_b
 
     .line 1442
-    :cond_11
-    move-object/from16 v13, p2
+    :try_start_1b
+    invoke-virtual {v3}, Ljava/io/BufferedOutputStream;->close()V
 
-    :try_start_1d
-    invoke-virtual {v3, v13}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
+    .line 1443
+    invoke-virtual/range {p2 .. p2}, Ljava/io/File;->exists()Z
 
     move-result v3
 
-    if-nez v3, :cond_12
+    if-eqz v3, :cond_12
+
+    invoke-virtual/range {p2 .. p2}, Ljava/io/File;->delete()Z
+    :try_end_1b
+    .catchall {:try_start_1b .. :try_end_1b} :catchall_e
+
+    .line 1444
+    :cond_12
+    move-object/from16 v13, p2
+
+    :try_start_1c
+    invoke-virtual {v0, v13}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_13
 
     return v2
 
-    .line 1443
-    :cond_12
-    move v3, v2
-
-    :goto_f
-    if-ge v3, v8, :cond_13
-
-    aget-object v4, v0, v3
-
-    invoke-virtual {v4}, Ljava/io/File;->delete()Z
-
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_f
-
-    .line 1444
-    :cond_13
-    invoke-virtual/range {v25 .. v25}, Ljava/io/File;->delete()Z
-    :try_end_1d
-    .catchall {:try_start_1d .. :try_end_1d} :catchall_a
-
     .line 1445
-    const/4 v3, 0x1
+    :cond_13
+    const/4 v0, 0x0
 
-    return v3
+    :goto_10
+    if-ge v0, v7, :cond_14
+
+    aget-object v3, v25, v0
+
+    invoke-virtual {v3}, Ljava/io/File;->delete()Z
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_10
 
     .line 1446
+    :cond_14
+    invoke-virtual/range {v26 .. v26}, Ljava/io/File;->delete()Z
+    :try_end_1c
+    .catchall {:try_start_1c .. :try_end_1c} :catchall_a
+
+    .line 1447
+    const/4 v5, 0x1
+
+    return v5
+
+    .line 1448
     :catchall_a
     move-exception v0
 
-    goto :goto_16
+    goto :goto_17
 
-    .line 1429
+    .line 1431
     :catchall_b
     move-exception v0
 
     move-object/from16 v13, p2
 
-    const/4 v3, 0x1
+    const/4 v5, 0x1
 
     move-object v6, v0
 
-    :goto_10
-    :try_start_1e
-    invoke-virtual {v4}, Ljava/io/BufferedOutputStream;->close()V
-    :try_end_1e
-    .catchall {:try_start_1e .. :try_end_1e} :catchall_c
+    :goto_11
+    :try_start_1d
+    invoke-virtual {v3}, Ljava/io/BufferedOutputStream;->close()V
+    :try_end_1d
+    .catchall {:try_start_1d .. :try_end_1d} :catchall_c
 
-    goto :goto_11
+    goto :goto_12
 
     :catchall_c
     move-exception v0
 
-    move-object v4, v0
+    move-object v3, v0
 
-    :try_start_1f
-    invoke-virtual {v6, v4}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+    :try_start_1e
+    invoke-virtual {v6, v3}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
-    :goto_11
+    :goto_12
     throw v6
-    :try_end_1f
-    .catchall {:try_start_1f .. :try_end_1f} :catchall_d
+    :try_end_1e
+    .catchall {:try_start_1e .. :try_end_1e} :catchall_d
 
-    .line 1446
+    .line 1448
     :catchall_d
     move-exception v0
 
@@ -2831,50 +2851,50 @@
     :catchall_e
     move-exception v0
 
-    goto :goto_12
+    goto :goto_13
 
     :catchall_f
     move-exception v0
 
-    move-object/from16 v5, p1
+    move-object/from16 v4, p1
 
-    :goto_12
+    :goto_13
+    move-object/from16 v13, p2
+
+    goto :goto_17
+
+    .line 1427
+    :cond_15
+    const/4 v2, 0x0
+
+    :goto_14
+    return v2
+
+    .line 1448
+    :catchall_10
+    move-exception v0
+
+    move-object/from16 v4, p1
+
     move-object/from16 v13, p2
 
     goto :goto_16
 
-    .line 1425
-    :cond_14
-    const/4 v2, 0x0
-
-    :goto_13
-    return v2
-
-    .line 1446
-    :catchall_10
-    move-exception v0
-
-    move-object/from16 v5, p1
-
-    move-object/from16 v13, p2
-
-    goto :goto_15
-
     :catchall_11
     move-exception v0
 
-    :goto_14
-    move-object/from16 v5, p1
+    :goto_15
+    move-object/from16 v4, p1
 
     move-object/from16 v13, p2
 
     move-object/from16 v1, p7
 
-    :goto_15
+    :goto_16
     const/4 v2, 0x0
 
-    :goto_16
-    const/4 v3, 0x1
+    :goto_17
+    const/4 v5, 0x1
 
     goto :goto_1b
 
@@ -2883,135 +2903,123 @@
 
     move-object/from16 v13, p2
 
-    move-object v5, v1
+    move-object/from16 v1, p7
 
-    move v2, v3
+    move-wide/from16 v31, v4
 
-    goto :goto_19
+    const/4 v2, 0x0
+
+    const/4 v5, 0x1
+
+    move-object/from16 v4, p1
+
+    goto :goto_1b
 
     :catchall_13
     move-exception v0
 
     move-object/from16 v13, p2
 
-    goto :goto_17
+    goto :goto_18
 
     :catchall_14
     move-exception v0
 
     move-object v13, v2
 
-    :goto_17
-    move v2, v3
+    :goto_18
+    move-wide/from16 v31, v4
 
-    move-wide/from16 v30, v5
-
-    goto :goto_18
+    goto :goto_19
 
     :catchall_15
     move-exception v0
 
     move-object v13, v2
 
-    move-wide/from16 v30, v5
+    move-wide/from16 v31, v3
 
+    :goto_19
     const/4 v2, 0x0
 
-    :goto_18
-    const/4 v3, 0x1
+    const/4 v5, 0x1
 
-    move-object v5, v1
+    move-object v4, v1
 
     goto :goto_1a
 
     :catchall_16
     move-exception v0
 
-    move-object v5, v1
-
-    move-object v13, v2
-
-    move-wide/from16 v30, v3
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x1
-
-    goto :goto_1a
-
-    :catchall_17
-    move-exception v0
-
-    move-object v5, v1
+    move-object v4, v1
 
     move-object v13, v2
 
     const/4 v2, 0x0
 
-    :goto_19
-    const/4 v3, 0x1
+    const/4 v5, 0x1
 
-    const-wide/16 v30, 0x0
+    const-wide/16 v31, 0x0
 
     :goto_1a
     move-object/from16 v1, p7
 
     goto :goto_1b
 
-    :catchall_18
+    :catchall_17
     move-exception v0
 
-    move-object v5, v1
+    move-object v4, v1
 
     move-object v13, v2
-
-    move v3, v14
 
     move-object v1, v15
 
     const/4 v2, 0x0
 
-    const-wide/16 v30, 0x0
+    const/4 v5, 0x1
+
+    const-wide/16 v31, 0x0
 
     goto :goto_1b
 
-    .line 1363
-    :cond_15
-    move-object v5, v1
+    .line 1365
+    :cond_16
+    move-object v4, v1
 
     move-object v13, v2
-
-    move v3, v14
 
     move-object v1, v15
 
     const/4 v2, 0x0
 
-    const-wide/16 v30, 0x0
+    const/4 v5, 0x1
 
-    .line 1450
+    const-wide/16 v31, 0x0
+
+    .line 1452
     :goto_1b
     new-instance v0, Ljava/io/File;
 
-    const-string v4, "media.mp4.part"
+    const-string v3, "media.mp4.part"
 
-    invoke-direct {v0, v5, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
-    .line 1451
-    new-array v10, v3, [J
-
-    aput-wide v30, v10, v2
-
-    .line 1452
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v4
-
-    new-array v11, v3, [J
-
-    aput-wide v4, v11, v2
+    invoke-direct {v0, v4, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
     .line 1453
+    new-array v10, v5, [J
+
+    aput-wide v31, v10, v2
+
+    .line 1454
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    new-array v11, v5, [J
+
+    aput-wide v3, v11, v2
+
+    .line 1455
     move-object/from16 v3, p0
 
     move-object v4, v0
@@ -3032,8 +3040,8 @@
 
     move-result v3
 
-    .line 1454
-    if-eqz v3, :cond_18
+    .line 1456
+    if-eqz v3, :cond_19
 
     iget-object v3, v1, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -3041,7 +3049,7 @@
 
     move-result v3
 
-    if-nez v3, :cond_18
+    if-nez v3, :cond_19
 
     iget-object v1, v1, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->canceled:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -3049,35 +3057,35 @@
 
     move-result v1
 
-    if-eqz v1, :cond_16
+    if-eqz v1, :cond_17
 
     goto :goto_1c
 
-    .line 1455
-    :cond_16
+    .line 1457
+    :cond_17
     invoke-virtual/range {p2 .. p2}, Ljava/io/File;->exists()Z
 
     move-result v1
 
-    if-eqz v1, :cond_17
+    if-eqz v1, :cond_18
 
     invoke-virtual/range {p2 .. p2}, Ljava/io/File;->delete()Z
 
-    .line 1456
-    :cond_17
+    .line 1458
+    :cond_18
     invoke-virtual {v0, v13}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
 
     move-result v0
 
     return v0
 
-    .line 1454
-    :cond_18
+    .line 1456
+    :cond_19
     :goto_1c
     return v2
 
-    .line 1361
-    :cond_19
+    .line 1363
+    :cond_1a
     const/4 v2, 0x0
 
     :goto_1d
@@ -3087,7 +3095,7 @@
 .method private static downloadRangeSlice(Ljava/lang/String;Ljava/io/File;JJJLorg/json/JSONObject;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;[J)Z
     .locals 31
 
-    .line 1464
+    .line 1466
     move-wide/from16 v1, p4
 
     move-object/from16 v14, p8
@@ -3102,7 +3110,7 @@
 
     add-long v16, v3, v10
 
-    .line 1465
+    .line 1467
     const/4 v8, 0x0
 
     :goto_0
@@ -3110,7 +3118,7 @@
 
     if-ge v8, v0, :cond_1c
 
-    .line 1466
+    .line 1468
     iget-object v0, v13, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
@@ -3129,9 +3137,9 @@
 
     const/16 v19, 0x0
 
-    goto/16 :goto_1c
+    goto/16 :goto_1b
 
-    .line 1467
+    .line 1469
     :cond_0
     invoke-virtual/range {p1 .. p1}, Ljava/io/File;->exists()Z
 
@@ -3150,21 +3158,21 @@
     :cond_1
     move-wide v3, v6
 
-    .line 1468
+    .line 1470
     :goto_1
-    cmp-long v0, v3, v16
-
     const/16 v18, 0x1
+
+    cmp-long v0, v3, v16
 
     if-ltz v0, :cond_2
 
     return v18
 
-    .line 1469
+    .line 1471
     :cond_2
     nop
 
-    .line 1471
+    .line 1473
     const-wide/16 v23, 0x0
 
     move-object/from16 v19, p0
@@ -3180,9 +3188,9 @@
 
     move-result-object v9
     :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_16
+    .catchall {:try_start_0 .. :try_end_0} :catchall_15
 
-    .line 1472
+    .line 1474
     :try_start_1
     const-string v0, "Range"
 
@@ -3190,7 +3198,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
     :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_15
+    .catchall {:try_start_1 .. :try_end_1} :catchall_14
 
     :try_start_2
     const-string v10, "bytes="
@@ -3221,42 +3229,42 @@
 
     invoke-virtual {v9, v0, v5}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1473
+    .line 1475
     const/16 v0, 0x2710
 
     invoke-virtual {v9, v0}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
 
-    .line 1474
+    .line 1476
     const/16 v0, 0x4e20
 
     invoke-virtual {v9, v0}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
 
-    .line 1475
+    .line 1477
     iget-object v0, v13, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v9}, Ljava/util/concurrent/CopyOnWriteArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 1476
+    .line 1478
     invoke-virtual {v9}, Ljava/net/HttpURLConnection;->getResponseCode()I
 
     move-result v0
     :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_14
+    .catchall {:try_start_2 .. :try_end_2} :catchall_13
 
-    .line 1477
+    .line 1479
     const/16 v5, 0x1a0
 
     if-ne v0, v5, :cond_4
 
-    .line 1515
+    .line 1517
     if-eqz v9, :cond_3
 
-    .line 1516
+    .line 1518
     iget-object v0, v13, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v9}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1517
+    .line 1519
     :try_start_3
     invoke-virtual {v9}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_3
@@ -3267,12 +3275,12 @@
     :catchall_0
     move-exception v0
 
-    .line 1477
+    .line 1479
     :cond_3
     :goto_2
     return v18
 
-    .line 1478
+    .line 1480
     :cond_4
     const/16 v5, 0xce
 
@@ -3282,7 +3290,7 @@
 
     if-eq v0, v10, :cond_6
 
-    .line 1479
+    .line 1481
     :try_start_4
     invoke-virtual {v9}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_4
@@ -3293,16 +3301,16 @@
     :catchall_1
     move-exception v0
 
-    .line 1515
+    .line 1517
     :goto_3
     if-eqz v9, :cond_5
 
-    .line 1516
+    .line 1518
     iget-object v0, v13, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v9}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1517
+    .line 1519
     :try_start_5
     invoke-virtual {v9}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_5
@@ -3317,14 +3325,14 @@
 
     const-wide/16 v29, 0x1
 
-    goto/16 :goto_18
+    goto/16 :goto_17
 
     :catchall_2
     move-exception v0
 
     goto :goto_4
 
-    .line 1515
+    .line 1517
     :cond_5
     move/from16 v25, v8
 
@@ -3334,18 +3342,18 @@
 
     const-wide/16 v29, 0x1
 
-    goto/16 :goto_18
+    goto/16 :goto_17
 
-    .line 1482
+    .line 1484
     :cond_6
     :try_start_6
     invoke-virtual {v9}, Ljava/net/HttpURLConnection;->getInputStream()Ljava/io/InputStream;
 
     move-result-object v10
     :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_14
+    .catchall {:try_start_6 .. :try_end_6} :catchall_13
 
-    .line 1483
+    .line 1485
     :try_start_7
     new-instance v11, Ljava/io/BufferedOutputStream;
 
@@ -3357,7 +3365,7 @@
 
     if-lez v0, :cond_7
 
-    move/from16 v0, v18
+    const/4 v0, 0x1
 
     goto :goto_5
 
@@ -3373,13 +3381,13 @@
 
     invoke-direct {v11, v12, v0}, Ljava/io/BufferedOutputStream;-><init>(Ljava/io/OutputStream;I)V
     :try_end_7
-    .catchall {:try_start_7 .. :try_end_7} :catchall_11
+    .catchall {:try_start_7 .. :try_end_7} :catchall_10
 
-    .line 1484
+    .line 1486
     :try_start_8
     new-array v0, v0, [B
 
-    .line 1486
+    .line 1488
     :goto_6
     invoke-virtual {v10, v0}, Ljava/io/InputStream;->read([B)I
 
@@ -3389,7 +3397,7 @@
 
     if-eq v3, v5, :cond_11
 
-    .line 1487
+    .line 1489
     iget-object v5, v13, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     invoke-virtual {v5}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
@@ -3403,8 +3411,6 @@
     invoke-virtual {v5}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
     move-result v5
-    :try_end_8
-    .catchall {:try_start_8 .. :try_end_8} :catchall_e
 
     if-eqz v5, :cond_8
 
@@ -3424,39 +3430,38 @@
 
     goto/16 :goto_c
 
-    .line 1488
+    .line 1490
     :cond_8
     const/4 v12, 0x0
 
-    :try_start_9
     invoke-virtual {v11, v0, v12, v3}, Ljava/io/BufferedOutputStream;->write([BII)V
-    :try_end_9
-    .catchall {:try_start_9 .. :try_end_9} :catchall_9
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_d
 
-    .line 1489
+    .line 1491
     int-to-long v12, v3
 
     move-object/from16 v5, p9
 
-    :try_start_a
+    :try_start_9
     invoke-virtual {v5, v12, v13}, Ljava/util/concurrent/atomic/AtomicLong;->addAndGet(J)J
 
     move-result-wide v22
 
-    .line 1490
+    .line 1492
     invoke-virtual {v15, v12, v13}, Ljava/util/concurrent/atomic/AtomicLong;->addAndGet(J)J
 
-    .line 1491
+    .line 1493
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v12
 
-    .line 1492
+    .line 1494
     invoke-virtual/range {p12 .. p12}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
 
     move-result-wide v6
 
-    .line 1493
+    .line 1495
     sub-long v26, v12, v6
 
     const-wide/16 v28, 0x12c
@@ -3473,22 +3478,22 @@
 
     if-eqz v6, :cond_d
 
-    .line 1494
+    .line 1496
     invoke-virtual/range {p11 .. p11}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
 
     move-result-wide v6
 
-    .line 1495
+    .line 1497
     move-object v2, v0
 
     sub-long v0, v12, v6
 
-    .line 1496
+    .line 1498
     move-object/from16 v26, v2
 
     const-string v2, "speedBps"
-    :try_end_a
-    .catchall {:try_start_a .. :try_end_a} :catchall_8
+    :try_end_9
+    .catchall {:try_start_9 .. :try_end_9} :catchall_8
 
     move/from16 v28, v8
 
@@ -3496,53 +3501,53 @@
 
     const-wide/16 v3, 0x0
 
-    :try_start_b
+    :try_start_a
     invoke-virtual {v14, v2, v3, v4}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;J)J
 
     move-result-wide v8
-    :try_end_b
-    .catchall {:try_start_b .. :try_end_b} :catchall_7
+    :try_end_a
+    .catchall {:try_start_a .. :try_end_a} :catchall_7
 
-    .line 1497
+    .line 1499
     const-wide/16 v2, 0x226
 
-    cmp-long v2, v0, v2
+    cmp-long v4, v0, v2
 
-    if-ltz v2, :cond_a
+    if-ltz v4, :cond_a
 
     move-object/from16 v2, p11
 
-    :try_start_c
+    :try_start_b
     invoke-virtual {v2, v6, v7, v12, v13}, Ljava/util/concurrent/atomic/AtomicLong;->compareAndSet(JJ)Z
 
     move-result v3
 
     if-eqz v3, :cond_b
 
-    .line 1498
+    .line 1500
     const-wide/16 v3, 0x0
 
     invoke-virtual {v15, v3, v4}, Ljava/util/concurrent/atomic/AtomicLong;->getAndSet(J)J
 
     move-result-wide v6
-    :try_end_c
-    .catchall {:try_start_c .. :try_end_c} :catchall_3
+    :try_end_b
+    .catchall {:try_start_b .. :try_end_b} :catchall_3
 
-    .line 1499
+    .line 1501
     const-wide/16 v12, 0x3e8
 
-    mul-long/2addr v6, v12
+    mul-long v6, v6, v12
 
     const-wide/16 v12, 0x1
 
-    :try_start_d
+    :try_start_c
     invoke-static {v12, v13, v0, v1}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide v0
 
     div-long/2addr v6, v0
 
-    .line 1500
+    .line 1502
     cmp-long v0, v8, v3
 
     if-lez v0, :cond_9
@@ -3551,13 +3556,13 @@
 
     const-wide v3, 0x3fdccccccccccccdL    # 0.45
 
-    mul-double/2addr v0, v3
+    mul-double v0, v0, v3
 
     long-to-double v3, v6
 
     const-wide v6, 0x3fe199999999999aL    # 0.55
 
-    mul-double/2addr v3, v6
+    mul-double v3, v3, v6
 
     add-double/2addr v0, v3
 
@@ -3568,7 +3573,7 @@
 
     goto :goto_8
 
-    .line 1482
+    .line 1484
     :catchall_3
     move-exception v0
 
@@ -3591,16 +3596,16 @@
 
     move-object/from16 v28, v11
 
-    goto/16 :goto_12
+    goto/16 :goto_11
 
-    .line 1497
+    .line 1499
     :cond_a
     move-object/from16 v2, p11
 
     :cond_b
     const-wide/16 v12, 0x1
 
-    .line 1502
+    .line 1504
     :goto_8
     const-wide/16 v0, 0x0
 
@@ -3615,31 +3620,31 @@
     sub-long v3, p6, v22
 
     div-long/2addr v3, v8
-    :try_end_d
-    .catchall {:try_start_d .. :try_end_d} :catchall_4
+    :try_end_c
+    .catchall {:try_start_c .. :try_end_c} :catchall_4
 
     move-wide/from16 v19, v3
 
     goto :goto_9
 
-    .line 1482
+    .line 1484
     :catchall_4
     move-exception v0
 
     goto :goto_7
 
-    .line 1502
+    .line 1504
     :cond_c
     move-wide/from16 v19, v0
 
-    .line 1503
+    .line 1505
     :goto_9
-    :try_start_e
+    :try_start_d
     monitor-enter p8
-    :try_end_e
-    .catchall {:try_start_e .. :try_end_e} :catchall_6
+    :try_end_d
+    .catchall {:try_start_d .. :try_end_d} :catchall_6
 
-    .line 1504
+    .line 1506
     const/4 v7, 0x1
 
     const/16 v24, 0x0
@@ -3670,10 +3675,10 @@
 
     move/from16 v13, v24
 
-    :try_start_f
+    :try_start_e
     invoke-static/range {v3 .. v13}, Lcom/reactnativecommunity/webview/NMDownloadManager;->updateProgress(Lorg/json/JSONObject;JIIJJ[JZ)V
 
-    .line 1505
+    .line 1507
     monitor-exit p8
 
     goto :goto_b
@@ -3682,15 +3687,15 @@
     move-exception v0
 
     monitor-exit p8
-    :try_end_f
-    .catchall {:try_start_f .. :try_end_f} :catchall_5
+    :try_end_e
+    .catchall {:try_start_e .. :try_end_e} :catchall_5
 
-    :try_start_10
+    :try_start_f
     throw v0
-    :try_end_10
-    .catchall {:try_start_10 .. :try_end_10} :catchall_d
+    :try_end_f
+    .catchall {:try_start_f .. :try_end_f} :catchall_c
 
-    .line 1482
+    .line 1484
     :catchall_6
     move-exception v0
 
@@ -3724,9 +3729,9 @@
 
     move-object/from16 v28, v11
 
-    goto/16 :goto_11
+    goto/16 :goto_10
 
-    .line 1493
+    .line 1495
     :cond_d
     move-object/from16 v2, p16
 
@@ -3744,7 +3749,7 @@
 
     const-wide/16 v29, 0x1
 
-    .line 1507
+    .line 1509
     :goto_b
     move-object/from16 v4, p1
 
@@ -3766,7 +3771,7 @@
 
     goto/16 :goto_6
 
-    .line 1482
+    .line 1484
     :catchall_8
     move-exception v0
 
@@ -3782,24 +3787,7 @@
 
     goto/16 :goto_f
 
-    :catchall_9
-    move-exception v0
-
-    move/from16 v25, v8
-
-    move-object v1, v9
-
-    move-object/from16 v27, v10
-
-    move-object/from16 v28, v11
-
-    move/from16 v19, v12
-
-    move-object v2, v13
-
-    goto/16 :goto_10
-
-    .line 1487
+    .line 1489
     :cond_e
     move/from16 v25, v8
 
@@ -3815,46 +3803,46 @@
 
     const-wide/16 v29, 0x1
 
-    .line 1509
+    .line 1511
     :goto_c
-    :try_start_11
+    :try_start_10
     invoke-virtual/range {v28 .. v28}, Ljava/io/BufferedOutputStream;->close()V
-    :try_end_11
-    .catchall {:try_start_11 .. :try_end_11} :catchall_10
+    :try_end_10
+    .catchall {:try_start_10 .. :try_end_10} :catchall_f
 
     if-eqz v27, :cond_f
 
-    :try_start_12
+    :try_start_11
     invoke-virtual/range {v27 .. v27}, Ljava/io/InputStream;->close()V
-    :try_end_12
-    .catchall {:try_start_12 .. :try_end_12} :catchall_13
+    :try_end_11
+    .catchall {:try_start_11 .. :try_end_11} :catchall_12
 
-    .line 1515
+    .line 1517
     :cond_f
     if-eqz v1, :cond_10
 
-    .line 1516
+    .line 1518
     iget-object v0, v2, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v1}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1517
-    :try_start_13
+    .line 1519
+    :try_start_12
     invoke-virtual {v1}, Ljava/net/HttpURLConnection;->disconnect()V
-    :try_end_13
-    .catchall {:try_start_13 .. :try_end_13} :catchall_a
+    :try_end_12
+    .catchall {:try_start_12 .. :try_end_12} :catchall_9
 
     goto :goto_d
 
-    :catchall_a
+    :catchall_9
     move-exception v0
 
-    .line 1487
+    .line 1489
     :cond_10
     :goto_d
     return v19
 
-    .line 1508
+    .line 1510
     :cond_11
     move/from16 v25, v8
 
@@ -3870,87 +3858,87 @@
 
     const-wide/16 v29, 0x1
 
-    :try_start_14
+    :try_start_13
     invoke-virtual/range {v28 .. v28}, Ljava/io/BufferedOutputStream;->flush()V
-    :try_end_14
-    .catchall {:try_start_14 .. :try_end_14} :catchall_d
+    :try_end_13
+    .catchall {:try_start_13 .. :try_end_13} :catchall_c
 
-    .line 1509
-    :try_start_15
+    .line 1511
+    :try_start_14
     invoke-virtual/range {v28 .. v28}, Ljava/io/BufferedOutputStream;->close()V
-    :try_end_15
-    .catchall {:try_start_15 .. :try_end_15} :catchall_10
+    :try_end_14
+    .catchall {:try_start_14 .. :try_end_14} :catchall_f
 
     if-eqz v27, :cond_12
 
-    :try_start_16
+    :try_start_15
     invoke-virtual/range {v27 .. v27}, Ljava/io/InputStream;->close()V
 
-    .line 1510
+    .line 1512
     :cond_12
     invoke-virtual/range {p1 .. p1}, Ljava/io/File;->length()J
 
     move-result-wide v3
-    :try_end_16
-    .catchall {:try_start_16 .. :try_end_16} :catchall_13
+    :try_end_15
+    .catchall {:try_start_15 .. :try_end_15} :catchall_12
 
     cmp-long v0, v3, v16
 
     if-ltz v0, :cond_14
 
-    .line 1515
+    .line 1517
     if-eqz v1, :cond_13
 
-    .line 1516
+    .line 1518
     iget-object v0, v2, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v1}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
+    .line 1519
+    :try_start_16
+    invoke-virtual {v1}, Ljava/net/HttpURLConnection;->disconnect()V
+    :try_end_16
+    .catchall {:try_start_16 .. :try_end_16} :catchall_a
+
+    goto :goto_e
+
+    :catchall_a
+    move-exception v0
+
+    .line 1512
+    :cond_13
+    :goto_e
+    return v18
+
     .line 1517
+    :cond_14
+    if-eqz v1, :cond_17
+
+    .line 1518
+    iget-object v0, v2, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
+
+    .line 1519
     :try_start_17
     invoke-virtual {v1}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_17
     .catchall {:try_start_17 .. :try_end_17} :catchall_b
 
-    goto :goto_e
+    goto/16 :goto_17
 
     :catchall_b
     move-exception v0
 
-    .line 1510
-    :cond_13
-    :goto_e
-    return v18
+    goto/16 :goto_17
 
-    .line 1515
-    :cond_14
-    if-eqz v1, :cond_17
-
-    .line 1516
-    iget-object v0, v2, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
-
-    invoke-virtual {v0, v1}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
-
-    .line 1517
-    :try_start_18
-    invoke-virtual {v1}, Ljava/net/HttpURLConnection;->disconnect()V
-    :try_end_18
-    .catchall {:try_start_18 .. :try_end_18} :catchall_c
-
-    goto/16 :goto_18
-
+    .line 1484
     :catchall_c
     move-exception v0
 
-    goto/16 :goto_18
+    goto :goto_10
 
-    .line 1482
     :catchall_d
-    move-exception v0
-
-    goto :goto_11
-
-    :catchall_e
     move-exception v0
 
     move/from16 v25, v8
@@ -3966,39 +3954,38 @@
     :goto_f
     const/16 v19, 0x0
 
-    :goto_10
     const-wide/16 v29, 0x1
 
-    :goto_11
+    :goto_10
     move-object v3, v0
 
-    :goto_12
-    :try_start_19
+    :goto_11
+    :try_start_18
     invoke-virtual/range {v28 .. v28}, Ljava/io/BufferedOutputStream;->close()V
-    :try_end_19
-    .catchall {:try_start_19 .. :try_end_19} :catchall_f
+    :try_end_18
+    .catchall {:try_start_18 .. :try_end_18} :catchall_e
 
-    goto :goto_13
+    goto :goto_12
 
-    :catchall_f
+    :catchall_e
     move-exception v0
 
     move-object v4, v0
 
-    :try_start_1a
+    :try_start_19
     invoke-virtual {v3, v4}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
-    :goto_13
+    :goto_12
     throw v3
-    :try_end_1a
-    .catchall {:try_start_1a .. :try_end_1a} :catchall_10
+    :try_end_19
+    .catchall {:try_start_19 .. :try_end_19} :catchall_f
 
-    :catchall_10
+    :catchall_f
     move-exception v0
 
-    goto :goto_14
+    goto :goto_13
 
-    :catchall_11
+    :catchall_10
     move-exception v0
 
     move/from16 v25, v8
@@ -4013,41 +4000,41 @@
 
     const-wide/16 v29, 0x1
 
-    :goto_14
+    :goto_13
     move-object v3, v0
 
     if-eqz v27, :cond_15
 
-    :try_start_1b
+    :try_start_1a
     invoke-virtual/range {v27 .. v27}, Ljava/io/InputStream;->close()V
-    :try_end_1b
-    .catchall {:try_start_1b .. :try_end_1b} :catchall_12
+    :try_end_1a
+    .catchall {:try_start_1a .. :try_end_1a} :catchall_11
 
-    goto :goto_15
+    goto :goto_14
 
-    :catchall_12
+    :catchall_11
     move-exception v0
 
     move-object v4, v0
 
-    :try_start_1c
+    :try_start_1b
     invoke-virtual {v3, v4}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
     :cond_15
-    :goto_15
+    :goto_14
     throw v3
-    :try_end_1c
-    .catchall {:try_start_1c .. :try_end_1c} :catchall_13
+    :try_end_1b
+    .catchall {:try_start_1b .. :try_end_1b} :catchall_12
 
-    .line 1511
-    :catchall_13
+    .line 1513
+    :catchall_12
     move-exception v0
 
     move-object v9, v1
 
-    goto :goto_16
+    goto :goto_15
 
-    :catchall_14
+    :catchall_13
     move-exception v0
 
     move/from16 v25, v8
@@ -4060,9 +4047,9 @@
 
     const-wide/16 v29, 0x1
 
-    goto :goto_16
+    goto :goto_15
 
-    :catchall_15
+    :catchall_14
     move-exception v0
 
     move/from16 v25, v8
@@ -4075,9 +4062,9 @@
 
     const/16 v19, 0x0
 
-    goto :goto_16
+    goto :goto_15
 
-    :catchall_16
+    :catchall_15
     move-exception v0
 
     move/from16 v25, v8
@@ -4090,9 +4077,9 @@
 
     const/4 v9, 0x0
 
-    .line 1512
-    :goto_16
-    :try_start_1d
+    .line 1514
+    :goto_15
+    :try_start_1c
     iget-object v0, v2, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
@@ -4106,45 +4093,45 @@
     invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
     move-result v0
-    :try_end_1d
-    .catchall {:try_start_1d .. :try_end_1d} :catchall_19
+    :try_end_1c
+    .catchall {:try_start_1c .. :try_end_1c} :catchall_18
 
     if-eqz v0, :cond_16
 
-    goto :goto_19
+    goto :goto_18
 
-    .line 1513
+    .line 1515
     :cond_16
     const-wide/16 v0, 0xc8
 
-    :try_start_1e
+    :try_start_1d
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
-    :try_end_1e
-    .catchall {:try_start_1e .. :try_end_1e} :catchall_17
+    :try_end_1d
+    .catchall {:try_start_1d .. :try_end_1d} :catchall_16
 
-    goto :goto_17
+    goto :goto_16
 
-    :catchall_17
+    :catchall_16
     move-exception v0
 
-    .line 1515
-    :goto_17
+    .line 1517
+    :goto_16
     if-eqz v9, :cond_17
 
-    .line 1516
+    .line 1518
     iget-object v0, v2, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v9}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1517
-    :try_start_1f
+    .line 1519
+    :try_start_1e
     invoke-virtual {v9}, Ljava/net/HttpURLConnection;->disconnect()V
-    :try_end_1f
-    .catchall {:try_start_1f .. :try_end_1f} :catchall_c
+    :try_end_1e
+    .catchall {:try_start_1e .. :try_end_1e} :catchall_b
 
-    .line 1465
+    .line 1467
     :cond_17
-    :goto_18
+    :goto_17
     add-int/lit8 v8, v25, 0x1
 
     move-object v13, v2
@@ -4155,69 +4142,69 @@
 
     goto/16 :goto_0
 
-    .line 1515
+    .line 1517
     :cond_18
-    :goto_19
+    :goto_18
     if-eqz v9, :cond_19
 
-    .line 1516
+    .line 1518
     iget-object v0, v2, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v9}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1517
-    :try_start_20
+    .line 1519
+    :try_start_1f
     invoke-virtual {v9}, Ljava/net/HttpURLConnection;->disconnect()V
-    :try_end_20
-    .catchall {:try_start_20 .. :try_end_20} :catchall_18
+    :try_end_1f
+    .catchall {:try_start_1f .. :try_end_1f} :catchall_17
 
-    goto :goto_1a
+    goto :goto_19
 
-    :catchall_18
+    :catchall_17
     move-exception v0
 
-    .line 1512
+    .line 1514
     :cond_19
-    :goto_1a
+    :goto_19
     return v19
 
-    .line 1515
-    :catchall_19
+    .line 1517
+    :catchall_18
     move-exception v0
 
     move-object v1, v0
 
     if-eqz v9, :cond_1a
 
-    .line 1516
+    .line 1518
     iget-object v0, v2, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v9}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1517
-    :try_start_21
+    .line 1519
+    :try_start_20
     invoke-virtual {v9}, Ljava/net/HttpURLConnection;->disconnect()V
-    :try_end_21
-    .catchall {:try_start_21 .. :try_end_21} :catchall_1a
+    :try_end_20
+    .catchall {:try_start_20 .. :try_end_20} :catchall_19
 
-    goto :goto_1b
+    goto :goto_1a
 
-    :catchall_1a
+    :catchall_19
     move-exception v0
 
-    .line 1519
+    .line 1521
     :cond_1a
-    :goto_1b
+    :goto_1a
     throw v1
 
-    .line 1466
+    .line 1468
     :cond_1b
     const/16 v19, 0x0
 
-    :goto_1c
+    :goto_1b
     return v19
 
-    .line 1521
+    .line 1523
     :cond_1c
     const/16 v19, 0x0
 
@@ -4227,7 +4214,7 @@
 .method private static downloadResumableFile(Ljava/lang/String;Ljava/io/File;Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;[J[J[J)Z
     .locals 26
 
-    .line 1525
+    .line 1527
     move-object/from16 v0, p2
 
     move-object/from16 v12, p6
@@ -4249,11 +4236,11 @@
     :cond_0
     move-wide v1, v13
 
-    .line 1526
+    .line 1528
     :goto_0
     nop
 
-    .line 1528
+    .line 1530
     const/4 v15, 0x0
 
     move-object/from16 v3, p0
@@ -4273,35 +4260,35 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_f
 
-    .line 1529
+    .line 1531
     :try_start_1
     iget-object v3, v12, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v3, v11}, Ljava/util/concurrent/CopyOnWriteArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 1530
+    .line 1532
     invoke-virtual {v11}, Ljava/net/HttpURLConnection;->getResponseCode()I
 
     move-result v3
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_e
 
-    .line 1531
+    .line 1533
     const/16 v4, 0x1a0
 
     const/16 v16, 0x1
 
     if-ne v3, v4, :cond_2
 
-    .line 1566
+    .line 1568
     if-eqz v11, :cond_1
 
-    .line 1567
+    .line 1569
     iget-object v0, v12, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v11}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1568
+    .line 1570
     :try_start_2
     invoke-virtual {v11}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_2
@@ -4312,12 +4299,12 @@
     :catchall_0
     move-exception v0
 
-    .line 1531
+    .line 1533
     :cond_1
     :goto_1
     return v16
 
-    .line 1532
+    .line 1534
     :cond_2
     const/16 v4, 0xc8
 
@@ -4331,7 +4318,7 @@
 
     goto/16 :goto_12
 
-    .line 1533
+    .line 1535
     :cond_3
     const/16 v4, 0xce
 
@@ -4341,20 +4328,20 @@
 
     if-lez v3, :cond_4
 
-    move/from16 v3, v16
+    const/4 v3, 0x1
 
     goto :goto_2
 
     :cond_4
-    move v3, v15
+    const/4 v3, 0x0
 
-    .line 1534
+    .line 1536
     :goto_2
     if-nez v3, :cond_5
 
     move-wide v1, v13
 
-    .line 1535
+    .line 1537
     :cond_5
     :try_start_3
     invoke-virtual {v11}, Ljava/net/HttpURLConnection;->getContentLengthLong()J
@@ -4363,12 +4350,12 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_e
 
-    .line 1536
-    cmp-long v6, v4, v13
+    .line 1538
+    const-string v6, "estTotalBytes"
 
-    const-string v7, "estTotalBytes"
+    cmp-long v7, v4, v13
 
-    if-lez v6, :cond_6
+    if-lez v7, :cond_6
 
     add-long/2addr v4, v1
 
@@ -4379,7 +4366,7 @@
 
     :cond_6
     :try_start_4
-    invoke-virtual {v0, v7, v13, v14}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;J)J
+    invoke-virtual {v0, v6, v13, v14}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;J)J
 
     move-result-wide v4
     :try_end_4
@@ -4387,31 +4374,31 @@
 
     goto :goto_3
 
-    .line 1537
+    .line 1539
     :goto_4
     cmp-long v4, v8, v13
 
     if-lez v4, :cond_7
 
     :try_start_5
-    invoke-virtual {v0, v7, v8, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
+    invoke-virtual {v0, v6, v8, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
     goto :goto_5
 
-    .line 1563
+    .line 1565
     :catchall_1
     move-exception v0
 
     goto/16 :goto_14
 
-    .line 1538
+    .line 1540
     :cond_7
     :goto_5
     nop
 
-    .line 1539
+    .line 1541
     :try_start_6
     new-instance v10, Ljava/io/BufferedInputStream;
 
@@ -4425,7 +4412,7 @@
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_e
 
-    .line 1540
+    .line 1542
     :try_start_7
     new-instance v6, Ljava/io/BufferedOutputStream;
 
@@ -4439,11 +4426,11 @@
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_a
 
-    .line 1541
+    .line 1543
     :try_start_8
     new-array v7, v5, [B
 
-    .line 1543
+    .line 1545
     :goto_6
     invoke-virtual {v10, v7}, Ljava/io/InputStream;->read([B)I
 
@@ -4453,7 +4440,7 @@
 
     if-eq v3, v4, :cond_e
 
-    .line 1544
+    .line 1546
     iget-object v4, v12, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     invoke-virtual {v4}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
@@ -4478,33 +4465,33 @@
 
     goto/16 :goto_9
 
-    .line 1545
+    .line 1547
     :cond_8
     invoke-virtual {v6, v7, v15, v3}, Ljava/io/BufferedOutputStream;->write([BII)V
 
-    .line 1546
+    .line 1548
     int-to-long v3, v3
 
     add-long v17, v1, v3
 
-    .line 1547
+    .line 1549
     aget-wide v1, p7, v15
 
     add-long/2addr v1, v3
 
     aput-wide v1, p7, v15
 
-    .line 1548
+    .line 1550
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v1
 
-    .line 1549
+    .line 1551
     aget-wide v3, p8, v15
 
     sub-long v3, v1, v3
 
-    .line 1550
+    .line 1552
     const-string v5, "speedBps"
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_7
@@ -4518,14 +4505,14 @@
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_3
 
-    .line 1551
+    .line 1553
     const-wide/16 v19, 0x226
 
-    cmp-long v19, v3, v19
+    cmp-long v21, v3, v19
 
-    if-ltz v19, :cond_a
+    if-ltz v21, :cond_a
 
-    .line 1552
+    .line 1554
     :try_start_a
     aget-wide v19, p7, v15
 
@@ -4541,7 +4528,7 @@
 
     div-long v3, v19, v3
 
-    .line 1553
+    .line 1555
     const-wide/16 v13, 0x0
 
     cmp-long v19, v5, v13
@@ -4552,30 +4539,30 @@
 
     const-wide/high16 v13, 0x3fe0000000000000L    # 0.5
 
-    mul-double/2addr v5, v13
+    mul-double v5, v5, v13
 
     long-to-double v3, v3
 
-    mul-double/2addr v3, v13
+    mul-double v3, v3, v13
 
     add-double/2addr v5, v3
 
     double-to-long v3, v5
 
-    .line 1554
+    .line 1556
     :cond_9
     const-wide/16 v5, 0x0
 
     aput-wide v5, p7, v15
 
-    .line 1555
+    .line 1557
     aput-wide v1, p8, v15
 
     move-wide v13, v3
 
     goto :goto_7
 
-    .line 1539
+    .line 1541
     :catchall_2
     move-exception v0
 
@@ -4589,11 +4576,11 @@
 
     goto/16 :goto_e
 
-    .line 1551
+    .line 1553
     :cond_a
     move-wide v13, v5
 
-    .line 1557
+    .line 1559
     :goto_7
     const-wide/16 v19, 0x0
 
@@ -4618,7 +4605,7 @@
     :cond_b
     move-wide/from16 v21, v19
 
-    .line 1558
+    .line 1560
     :goto_8
     const/4 v5, 0x1
 
@@ -4653,7 +4640,7 @@
     :try_end_b
     .catchall {:try_start_b .. :try_end_b} :catchall_6
 
-    .line 1559
+    .line 1561
     move-wide v8, v13
 
     move-object v11, v15
@@ -4672,7 +4659,7 @@
 
     goto/16 :goto_6
 
-    .line 1539
+    .line 1541
     :catchall_3
     move-exception v0
 
@@ -4680,7 +4667,7 @@
 
     goto :goto_c
 
-    .line 1544
+    .line 1546
     :cond_c
     move-object/from16 v24, v6
 
@@ -4688,7 +4675,7 @@
 
     move-object v15, v11
 
-    .line 1561
+    .line 1563
     :goto_9
     :try_start_c
     invoke-virtual/range {v24 .. v24}, Ljava/io/BufferedOutputStream;->close()V
@@ -4700,15 +4687,15 @@
     :try_end_d
     .catchall {:try_start_d .. :try_end_d} :catchall_c
 
-    .line 1566
+    .line 1568
     if-eqz v15, :cond_d
 
-    .line 1567
+    .line 1569
     iget-object v0, v12, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v15}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1568
+    .line 1570
     :try_start_e
     invoke-virtual {v15}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_e
@@ -4719,14 +4706,14 @@
     :catchall_4
     move-exception v0
 
-    .line 1544
+    .line 1546
     :cond_d
     :goto_a
     const/4 v1, 0x0
 
     return v1
 
-    .line 1560
+    .line 1562
     :cond_e
     move-object/from16 v24, v6
 
@@ -4739,7 +4726,7 @@
     :try_end_f
     .catchall {:try_start_f .. :try_end_f} :catchall_6
 
-    .line 1561
+    .line 1563
     :try_start_10
     invoke-virtual/range {v24 .. v24}, Ljava/io/BufferedOutputStream;->close()V
     :try_end_10
@@ -4750,18 +4737,18 @@
     :try_end_11
     .catchall {:try_start_11 .. :try_end_11} :catchall_c
 
-    .line 1562
+    .line 1564
     nop
 
-    .line 1566
+    .line 1568
     if-eqz v15, :cond_f
 
-    .line 1567
+    .line 1569
     iget-object v0, v12, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v15}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1568
+    .line 1570
     :try_start_12
     invoke-virtual {v15}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_12
@@ -4772,12 +4759,12 @@
     :catchall_5
     move-exception v0
 
-    .line 1562
+    .line 1564
     :cond_f
     :goto_b
     return v16
 
-    .line 1539
+    .line 1541
     :catchall_6
     move-exception v0
 
@@ -4852,7 +4839,7 @@
     :try_end_16
     .catchall {:try_start_16 .. :try_end_16} :catchall_c
 
-    .line 1563
+    .line 1565
     :catchall_c
     move-exception v0
 
@@ -4860,20 +4847,20 @@
 
     goto :goto_14
 
-    .line 1532
+    .line 1534
     :cond_10
     move-object v15, v11
 
-    .line 1566
+    .line 1568
     :goto_12
     if-eqz v15, :cond_11
 
-    .line 1567
+    .line 1569
     iget-object v0, v12, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v15}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1568
+    .line 1570
     :try_start_17
     invoke-virtual {v15}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_17
@@ -4884,14 +4871,14 @@
     :catchall_d
     move-exception v0
 
-    .line 1532
+    .line 1534
     :cond_11
     :goto_13
     const/4 v1, 0x0
 
     return v1
 
-    .line 1563
+    .line 1565
     :catchall_e
     move-exception v0
 
@@ -4904,19 +4891,19 @@
 
     const/4 v11, 0x0
 
-    .line 1564
+    .line 1566
     :goto_14
     nop
 
-    .line 1566
+    .line 1568
     if-eqz v11, :cond_12
 
-    .line 1567
+    .line 1569
     iget-object v0, v12, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v11}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1568
+    .line 1570
     :try_start_18
     invoke-virtual {v11}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_18
@@ -4927,7 +4914,7 @@
     :catchall_10
     move-exception v0
 
-    .line 1564
+    .line 1566
     :cond_12
     :goto_15
     const/4 v1, 0x0
@@ -4938,10 +4925,10 @@
 .method private static downloadSimpleFile(Ljava/lang/String;Ljava/io/File;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;)V
     .locals 6
 
-    .line 1574
+    .line 1576
     nop
 
-    .line 1576
+    .line 1578
     const-wide/16 v4, 0x0
 
     move-object v0, p0
@@ -4959,7 +4946,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_6
 
-    .line 1577
+    .line 1579
     if-eqz p5, :cond_0
 
     :try_start_1
@@ -4967,13 +4954,13 @@
 
     invoke-virtual {p2, p0}, Ljava/util/concurrent/CopyOnWriteArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 1578
+    .line 1580
     :cond_0
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->getResponseCode()I
 
     move-result p2
 
-    .line 1579
+    .line 1581
     const/16 p3, 0xc8
 
     if-lt p2, p3, :cond_3
@@ -4982,7 +4969,7 @@
 
     if-ge p2, p3, :cond_3
 
-    .line 1580
+    .line 1582
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->getInputStream()Ljava/io/InputStream;
 
     move-result-object p2
@@ -4998,13 +4985,13 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
-    .line 1581
+    .line 1583
     const/16 p1, 0x4000
 
     :try_start_3
     new-array p1, p1, [B
 
-    .line 1583
+    .line 1585
     :goto_0
     invoke-virtual {p2, p1}, Ljava/io/InputStream;->read([B)I
 
@@ -5020,7 +5007,7 @@
 
     goto :goto_0
 
-    .line 1584
+    .line 1586
     :cond_1
     :try_start_4
     invoke-virtual {p3}, Ljava/io/FileOutputStream;->close()V
@@ -5036,7 +5023,7 @@
 
     goto :goto_3
 
-    .line 1580
+    .line 1582
     :catchall_0
     move-exception p1
 
@@ -5082,19 +5069,19 @@
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_5
 
-    .line 1588
+    .line 1590
     :cond_3
     :goto_3
     if-eqz p0, :cond_6
 
-    .line 1589
+    .line 1591
     if-eqz p5, :cond_4
 
     iget-object p1, p5, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {p1, p0}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1590
+    .line 1592
     :cond_4
     :try_start_a
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
@@ -5108,7 +5095,7 @@
 
     goto :goto_5
 
-    .line 1586
+    .line 1588
     :catchall_5
     move-exception p1
 
@@ -5119,25 +5106,25 @@
 
     const/4 p0, 0x0
 
-    .line 1588
+    .line 1590
     :goto_4
     if-eqz p0, :cond_6
 
-    .line 1589
+    .line 1591
     if-eqz p5, :cond_5
 
     iget-object p1, p5, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {p1, p0}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1590
+    .line 1592
     :cond_5
     :try_start_b
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_b
     .catchall {:try_start_b .. :try_end_b} :catchall_4
 
-    .line 1593
+    .line 1595
     :cond_6
     :goto_5
     return-void
@@ -5146,7 +5133,7 @@
 .method private static downloadSingleSegmentParallel(Ljava/lang/String;Ljava/io/File;Ljava/io/File;ZLorg/json/JSONObject;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicInteger;IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;[JZ)Z
     .locals 30
 
-    .line 1108
+    .line 1109
     move-object/from16 v12, p4
 
     move-object/from16 v13, p5
@@ -5157,14 +5144,14 @@
 
     const/4 v11, 0x0
 
-    move v10, v11
+    const/4 v10, 0x0
 
     :goto_0
     const/4 v0, 0x4
 
     if-ge v10, v0, :cond_23
 
-    .line 1109
+    .line 1110
     iget-object v0, v14, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
@@ -5181,21 +5168,21 @@
 
     if-eqz v0, :cond_0
 
-    move/from16 v20, v11
+    const/16 v20, 0x0
 
-    goto/16 :goto_2c
-
-    .line 1110
-    :cond_0
-    nop
+    goto/16 :goto_2f
 
     .line 1111
+    :cond_0
     nop
 
     .line 1112
     nop
 
-    .line 1114
+    .line 1113
+    nop
+
+    .line 1115
     const-wide/16 v5, 0x0
 
     move-object/from16 v1, p0
@@ -5213,7 +5200,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_25
 
-    .line 1115
+    .line 1116
     if-eqz p19, :cond_1
 
     const/16 v0, 0x1194
@@ -5227,7 +5214,7 @@
     :try_start_1
     invoke-virtual {v7, v0}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
 
-    .line 1116
+    .line 1117
     if-eqz p19, :cond_2
 
     const/16 v0, 0x1964
@@ -5240,17 +5227,17 @@
     :goto_2
     invoke-virtual {v7, v0}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
 
-    .line 1117
+    .line 1118
     iget-object v0, v14, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v7}, Ljava/util/concurrent/CopyOnWriteArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 1118
+    .line 1119
     invoke-virtual {v7}, Ljava/net/HttpURLConnection;->getResponseCode()I
 
     move-result v0
 
-    .line 1119
+    .line 1120
     const/16 v1, 0xc8
 
     if-lt v0, v1, :cond_1b
@@ -5261,15 +5248,15 @@
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     move-object v15, v14
+
+    const/16 v20, 0x0
 
     move-object v14, v7
 
-    goto/16 :goto_23
+    goto/16 :goto_25
 
-    .line 1123
+    .line 1124
     :cond_3
     invoke-virtual {v7}, Ljava/net/HttpURLConnection;->getInputStream()Ljava/io/InputStream;
 
@@ -5277,7 +5264,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_24
 
-    .line 1124
+    .line 1125
     :try_start_2
     new-instance v4, Ljava/io/BufferedOutputStream;
 
@@ -5293,7 +5280,7 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1f
 
-    .line 1125
+    .line 1126
     :try_start_3
     new-array v0, v1, [B
     :try_end_3
@@ -5301,7 +5288,7 @@
 
     const-wide/16 v2, 0x0
 
-    .line 1127
+    .line 1128
     :goto_3
     :try_start_4
     invoke-virtual {v6, v0}, Ljava/io/InputStream;->read([B)I
@@ -5314,7 +5301,7 @@
 
     if-eq v1, v8, :cond_e
 
-    .line 1128
+    .line 1129
     :try_start_5
     iget-object v8, v14, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -5343,43 +5330,43 @@
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     const-wide/16 v14, 0x0
 
-    goto/16 :goto_e
+    const/16 v20, 0x0
 
-    .line 1132
+    goto/16 :goto_f
+
+    .line 1133
     :cond_4
     invoke-virtual {v4, v0, v11, v1}, Ljava/io/BufferedOutputStream;->write([BII)V
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_b
 
-    .line 1133
+    .line 1134
     int-to-long v8, v1
 
     add-long v18, v2, v8
 
-    .line 1134
+    .line 1135
     :try_start_7
     invoke-virtual {v13, v8, v9}, Ljava/util/concurrent/atomic/AtomicLong;->addAndGet(J)J
 
     move-result-wide v20
 
-    .line 1135
+    .line 1136
     invoke-virtual {v15, v8, v9}, Ljava/util/concurrent/atomic/AtomicLong;->addAndGet(J)J
 
-    .line 1137
+    .line 1138
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v1
 
-    .line 1138
+    .line 1139
     invoke-virtual/range {p17 .. p17}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
 
     move-result-wide v8
 
-    .line 1139
+    .line 1140
     sub-long v22, v1, v8
 
     const-wide/16 v24, 0x12c
@@ -5396,17 +5383,17 @@
 
     if-eqz v8, :cond_9
 
-    .line 1140
+    .line 1141
     invoke-virtual/range {p16 .. p16}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
 
     move-result-wide v8
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_a
 
-    .line 1141
+    .line 1142
     sub-long v11, v1, v8
 
-    .line 1142
+    .line 1143
     move-object/from16 v23, v0
 
     :try_start_8
@@ -5433,7 +5420,7 @@
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_8
 
-    .line 1143
+    .line 1144
     const-wide/16 v5, 0x226
 
     cmp-long v0, v3, v5
@@ -5451,7 +5438,7 @@
 
     if-eqz v0, :cond_7
 
-    .line 1144
+    .line 1145
     const-wide/16 v1, 0x0
 
     :try_start_b
@@ -5461,10 +5448,10 @@
     :try_end_b
     .catchall {:try_start_b .. :try_end_b} :catchall_0
 
-    .line 1145
+    .line 1146
     const-wide/16 v0, 0x3e8
 
-    mul-long/2addr v8, v0
+    mul-long v8, v8, v0
 
     const-wide/16 v0, 0x1
 
@@ -5477,7 +5464,7 @@
     :try_end_c
     .catchall {:try_start_c .. :try_end_c} :catchall_1
 
-    .line 1146
+    .line 1147
     const-wide/16 v16, 0x0
 
     cmp-long v0, v10, v16
@@ -5488,13 +5475,13 @@
 
     const-wide v2, 0x3fdccccccccccccdL    # 0.45
 
-    mul-double/2addr v0, v2
+    mul-double v0, v0, v2
 
     long-to-double v2, v8
 
     const-wide v4, 0x3fe199999999999aL    # 0.55
 
-    mul-double/2addr v2, v4
+    mul-double v2, v2, v4
 
     add-double/2addr v0, v2
 
@@ -5505,7 +5492,7 @@
 
     goto :goto_5
 
-    .line 1123
+    .line 1124
     :catchall_0
     move-exception v0
 
@@ -5533,28 +5520,28 @@
 
     move/from16 v17, v25
 
-    goto/16 :goto_1d
+    goto/16 :goto_1f
 
-    .line 1143
+    .line 1144
     :cond_6
     move-object/from16 v6, p16
 
     :cond_7
     const-wide/16 v16, 0x0
 
-    .line 1148
+    .line 1149
     :goto_5
     :try_start_d
     invoke-virtual/range {p7 .. p7}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
 
     move-result v0
 
-    .line 1149
+    .line 1150
     invoke-virtual/range {p8 .. p8}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
 
     move-result v8
 
-    .line 1150
+    .line 1151
     invoke-virtual/range {p6 .. p6}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
 
     move-result-wide v4
@@ -5586,7 +5573,7 @@
     :try_end_e
     .catchall {:try_start_e .. :try_end_e} :catchall_6
 
-    .line 1151
+    .line 1152
     cmp-long v3, v10, v14
 
     if-lez v3, :cond_8
@@ -5606,7 +5593,7 @@
 
     goto :goto_6
 
-    .line 1123
+    .line 1124
     :catchall_2
     move-exception v0
 
@@ -5618,20 +5605,20 @@
 
     const/16 v20, 0x0
 
-    goto/16 :goto_d
+    goto/16 :goto_e
 
-    .line 1151
+    .line 1152
     :cond_8
     move-wide v8, v14
 
-    .line 1152
+    .line 1153
     :goto_6
     :try_start_10
     monitor-enter p4
     :try_end_10
     .catchall {:try_start_10 .. :try_end_10} :catchall_6
 
-    .line 1153
+    .line 1154
     :try_start_11
     const-string v3, "estTotalBytes"
 
@@ -5639,7 +5626,7 @@
     :try_end_11
     .catchall {:try_start_11 .. :try_end_11} :catchall_3
 
-    .line 1154
+    .line 1155
     const/16 v16, 0x0
 
     move-object/from16 v1, p4
@@ -5663,10 +5650,10 @@
     :try_start_12
     invoke-static/range {v1 .. v11}, Lcom/reactnativecommunity/webview/NMDownloadManager;->updateProgress(Lorg/json/JSONObject;JIIJJ[JZ)V
 
-    .line 1155
+    .line 1156
     monitor-exit p4
 
-    goto :goto_a
+    goto :goto_9
 
     :catchall_3
     move-exception v0
@@ -5685,19 +5672,19 @@
     :try_end_13
     .catchall {:try_start_13 .. :try_end_13} :catchall_4
 
-    .line 1123
+    .line 1124
     :catchall_4
     move-exception v0
 
-    goto/16 :goto_b
+    goto :goto_c
 
-    .line 1155
+    .line 1156
     :catchall_5
     move-exception v0
 
     goto :goto_7
 
-    .line 1123
+    .line 1124
     :catchall_6
     move-exception v0
 
@@ -5722,29 +5709,16 @@
     :goto_8
     move/from16 v17, v25
 
-    goto :goto_9
+    goto :goto_b
 
     :catchall_9
     move-exception v0
 
     move-object/from16 v12, p4
 
-    move-object/from16 v26, v4
+    goto :goto_a
 
-    move-object/from16 v24, v6
-
-    move-object/from16 v27, v7
-
-    move/from16 v17, v10
-
-    const-wide/16 v14, 0x0
-
-    :goto_9
-    const/16 v20, 0x0
-
-    goto :goto_b
-
-    .line 1139
+    .line 1140
     :cond_9
     move-object/from16 v23, v0
 
@@ -5756,12 +5730,12 @@
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     const-wide/16 v14, 0x0
 
-    .line 1157
-    :goto_a
+    const/16 v20, 0x0
+
+    .line 1158
+    :goto_9
     move-object/from16 v5, p1
 
     move-object/from16 v14, p14
@@ -5772,8 +5746,6 @@
 
     move-wide/from16 v2, v18
 
-    move/from16 v11, v20
-
     move-object/from16 v0, v23
 
     move-object/from16 v6, v24
@@ -5782,12 +5754,15 @@
 
     move-object/from16 v7, v27
 
+    const/4 v11, 0x0
+
     goto/16 :goto_3
 
-    .line 1123
+    .line 1124
     :catchall_a
     move-exception v0
 
+    :goto_a
     move-object/from16 v26, v4
 
     move-object/from16 v24, v6
@@ -5796,16 +5771,17 @@
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     const-wide/16 v14, 0x0
 
     :goto_b
+    const/16 v20, 0x0
+
+    :goto_c
     move-object v1, v0
 
     move-wide/from16 v8, v18
 
-    goto :goto_d
+    goto :goto_e
 
     :catchall_b
     move-exception v0
@@ -5818,25 +5794,25 @@
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     const-wide/16 v14, 0x0
 
-    :goto_c
+    const/16 v20, 0x0
+
+    :goto_d
     move-object v1, v0
 
     move-wide v8, v2
 
-    :goto_d
+    :goto_e
     move-wide/from16 v18, v14
 
     move-object/from16 v14, v27
 
     move-object/from16 v15, p14
 
-    goto/16 :goto_1d
+    goto/16 :goto_1f
 
-    .line 1128
+    .line 1129
     :cond_a
     move-object/from16 v26, v4
 
@@ -5846,12 +5822,12 @@
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     const-wide/16 v14, 0x0
 
-    .line 1129
-    :goto_e
+    const/16 v20, 0x0
+
+    .line 1130
+    :goto_f
     cmp-long v0, v2, v14
 
     if-lez v0, :cond_b
@@ -5863,20 +5839,20 @@
     :try_end_14
     .catchall {:try_start_14 .. :try_end_14} :catchall_c
 
-    goto :goto_f
+    goto :goto_10
 
-    .line 1123
+    .line 1124
     :catchall_c
     move-exception v0
 
-    goto :goto_c
+    goto :goto_d
 
-    .line 1130
+    .line 1131
     :cond_b
-    :goto_f
+    :goto_10
     nop
 
-    .line 1159
+    .line 1160
     :try_start_15
     invoke-virtual/range {v26 .. v26}, Ljava/io/BufferedOutputStream;->close()V
     :try_end_15
@@ -5889,9 +5865,9 @@
     :try_end_16
     .catchall {:try_start_16 .. :try_end_16} :catchall_d
 
-    goto :goto_10
+    goto :goto_11
 
-    .line 1181
+    .line 1182
     :catchall_d
     move-exception v0
 
@@ -5899,45 +5875,45 @@
 
     move-wide/from16 v18, v14
 
-    move/from16 v11, v20
-
     move-object/from16 v7, v27
+
+    const/4 v11, 0x0
 
     move-object/from16 v15, p14
 
-    goto/16 :goto_26
+    goto/16 :goto_29
 
-    .line 1186
+    .line 1187
     :cond_c
-    :goto_10
+    :goto_11
     move-object/from16 v14, v27
 
     if-eqz v14, :cond_d
 
-    .line 1187
+    .line 1188
     move-object/from16 v15, p14
 
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v14}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1188
+    .line 1189
     :try_start_17
     invoke-virtual {v14}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_17
     .catchall {:try_start_17 .. :try_end_17} :catchall_e
 
-    goto :goto_11
+    goto :goto_12
 
     :catchall_e
     move-exception v0
 
-    .line 1130
+    .line 1131
     :cond_d
-    :goto_11
+    :goto_12
     return v20
 
-    .line 1123
+    .line 1124
     :catchall_f
     move-exception v0
 
@@ -5953,7 +5929,7 @@
 
     move-wide/from16 v18, v10
 
-    goto/16 :goto_20
+    goto/16 :goto_22
 
     :catchall_10
     move-exception v0
@@ -5964,11 +5940,11 @@
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     move-object v15, v14
 
     const-wide/16 v10, 0x0
+
+    const/16 v20, 0x0
 
     move-object v14, v7
 
@@ -5978,9 +5954,9 @@
 
     move-wide/from16 v18, v10
 
-    goto/16 :goto_1d
+    goto/16 :goto_1f
 
-    .line 1158
+    .line 1159
     :cond_e
     move-object/from16 v26, v4
 
@@ -5988,11 +5964,11 @@
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     move-object v15, v14
 
     const-wide/16 v10, 0x0
+
+    const/16 v20, 0x0
 
     move-object v14, v7
 
@@ -6001,7 +5977,7 @@
     :try_end_18
     .catchall {:try_start_18 .. :try_end_18} :catchall_1a
 
-    .line 1159
+    .line 1160
     :try_start_19
     invoke-virtual/range {v26 .. v26}, Ljava/io/BufferedOutputStream;->close()V
     :try_end_19
@@ -6014,9 +5990,9 @@
     :try_end_1a
     .catchall {:try_start_1a .. :try_end_1a} :catchall_11
 
-    goto :goto_12
+    goto :goto_13
 
-    .line 1181
+    .line 1182
     :catchall_11
     move-exception v0
 
@@ -6024,14 +6000,14 @@
 
     move-wide/from16 v18, v10
 
-    goto/16 :goto_22
-
-    .line 1160
-    :cond_f
-    :goto_12
-    nop
+    goto/16 :goto_24
 
     .line 1161
+    :cond_f
+    :goto_13
+    nop
+
+    .line 1162
     const/16 v16, 0x1
 
     :try_start_1b
@@ -6055,9 +6031,9 @@
 
     move-wide/from16 v18, v10
 
-    goto/16 :goto_19
+    goto/16 :goto_1a
 
-    .line 1165
+    .line 1166
     :cond_10
     invoke-virtual/range {p2 .. p2}, Ljava/io/File;->exists()Z
 
@@ -6067,7 +6043,7 @@
 
     invoke-virtual/range {p2 .. p2}, Ljava/io/File;->delete()Z
 
-    .line 1166
+    .line 1167
     :cond_11
     invoke-virtual/range {p1 .. p2}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
 
@@ -6077,7 +6053,7 @@
 
     if-eqz v0, :cond_16
 
-    .line 1167
+    .line 1168
     :try_start_1c
     invoke-virtual/range {p7 .. p7}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
 
@@ -6085,7 +6061,7 @@
     :try_end_1c
     .catchall {:try_start_1c .. :try_end_1c} :catchall_16
 
-    .line 1168
+    .line 1169
     if-eqz p3, :cond_12
 
     :try_start_1d
@@ -6095,7 +6071,7 @@
     :try_end_1d
     .catchall {:try_start_1d .. :try_end_1d} :catchall_18
 
-    goto :goto_13
+    goto :goto_14
 
     :cond_12
     :try_start_1e
@@ -6105,10 +6081,10 @@
     :try_end_1e
     .catchall {:try_start_1e .. :try_end_1e} :catchall_16
 
-    :goto_13
+    :goto_14
     move v6, v1
 
-    .line 1169
+    .line 1170
     if-eqz p3, :cond_13
 
     move-object/from16 v9, p6
@@ -6120,7 +6096,7 @@
     :try_end_1f
     .catchall {:try_start_1f .. :try_end_1f} :catchall_18
 
-    goto :goto_14
+    goto :goto_15
 
     :cond_13
     move-object/from16 v9, p6
@@ -6130,15 +6106,15 @@
 
     move-result-wide v4
 
-    .line 1170
-    :goto_14
+    .line 1171
+    :goto_15
     invoke-virtual/range {p5 .. p5}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
 
     move-result-wide v18
     :try_end_20
     .catchall {:try_start_20 .. :try_end_20} :catchall_16
 
-    .line 1171
+    .line 1172
     move-object/from16 v1, p4
 
     move-wide v7, v2
@@ -6158,25 +6134,25 @@
 
     move-result-wide v1
 
-    .line 1172
+    .line 1173
     monitor-enter p4
     :try_end_21
     .catchall {:try_start_21 .. :try_end_21} :catchall_15
 
-    .line 1173
+    .line 1174
     :try_start_22
     const-string v3, "estTotalBytes"
 
     invoke-virtual {v12, v3, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1174
+    .line 1175
     const-string v3, "speedBps"
 
     invoke-virtual {v12, v3, v10, v11}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;J)J
 
     move-result-wide v6
 
-    .line 1175
+    .line 1176
     cmp-long v3, v6, v10
 
     if-lez v3, :cond_14
@@ -6193,13 +6169,13 @@
 
     move-wide v8, v1
 
-    goto :goto_15
+    goto :goto_16
 
     :cond_14
     move-wide v8, v10
 
-    .line 1176
-    :goto_15
+    .line 1177
+    :goto_16
     const/16 v21, 0x0
 
     move-object/from16 v1, p4
@@ -6219,36 +6195,36 @@
     :try_start_23
     invoke-static/range {v1 .. v11}, Lcom/reactnativecommunity/webview/NMDownloadManager;->updateProgress(Lorg/json/JSONObject;JIIJJ[JZ)V
 
-    .line 1177
+    .line 1178
     monitor-exit p4
     :try_end_23
     .catchall {:try_start_23 .. :try_end_23} :catchall_14
 
-    .line 1178
+    .line 1179
     nop
 
-    .line 1186
+    .line 1187
     if-eqz v14, :cond_15
 
-    .line 1187
+    .line 1188
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v14}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1188
+    .line 1189
     nop
 
-    .line 1178
+    .line 1179
     :cond_15
     return v16
 
-    .line 1177
+    .line 1178
     :catchall_12
     move-exception v0
 
     move-wide/from16 v18, v10
 
-    :goto_16
+    :goto_17
     :try_start_24
     monitor-exit p4
     :try_end_24
@@ -6259,42 +6235,40 @@
     :try_end_25
     .catchall {:try_start_25 .. :try_end_25} :catchall_13
 
-    .line 1181
+    .line 1182
     :catchall_13
     move-exception v0
 
-    goto :goto_18
+    goto :goto_19
 
-    .line 1177
+    .line 1178
     :catchall_14
     move-exception v0
 
-    goto :goto_16
+    goto :goto_17
 
-    .line 1181
+    .line 1182
     :catchall_15
     move-exception v0
 
-    goto :goto_17
+    goto :goto_18
 
     :catchall_16
     move-exception v0
 
     move-wide/from16 v28, v2
 
-    :goto_17
+    :goto_18
     move-wide/from16 v18, v10
 
-    :goto_18
+    :goto_19
     move-object v7, v14
-
-    move/from16 v11, v16
 
     move-wide/from16 v8, v28
 
-    goto/16 :goto_26
+    goto :goto_1d
 
-    .line 1180
+    .line 1181
     :cond_16
     move-wide/from16 v28, v2
 
@@ -6309,25 +6283,25 @@
     :try_end_26
     .catchall {:try_start_26 .. :try_end_26} :catchall_17
 
-    .line 1186
+    .line 1187
     if-eqz v14, :cond_1e
 
-    .line 1187
+    .line 1188
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v14}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1188
-    goto/16 :goto_28
+    .line 1189
+    goto/16 :goto_2b
 
-    .line 1161
+    .line 1162
     :cond_17
     move-wide v8, v2
 
     move-wide/from16 v18, v10
 
-    .line 1162
-    :goto_19
+    .line 1163
+    :goto_1a
     cmp-long v0, v8, v18
 
     if-lez v0, :cond_18
@@ -6339,35 +6313,35 @@
     :try_end_27
     .catchall {:try_start_27 .. :try_end_27} :catchall_17
 
-    goto :goto_1a
+    goto :goto_1b
 
-    .line 1181
+    .line 1182
     :catchall_17
     move-exception v0
 
-    goto :goto_1b
+    goto :goto_1c
 
-    .line 1163
+    .line 1164
     :cond_18
-    :goto_1a
+    :goto_1b
     nop
 
-    .line 1186
+    .line 1187
     if-eqz v14, :cond_19
 
-    .line 1187
+    .line 1188
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v14}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1188
+    .line 1189
     nop
 
-    .line 1163
+    .line 1164
     :cond_19
     return v20
 
-    .line 1181
+    .line 1182
     :catchall_18
     move-exception v0
 
@@ -6375,14 +6349,15 @@
 
     move-wide/from16 v18, v10
 
-    :goto_1b
+    :goto_1c
     move-object v7, v14
 
-    move/from16 v11, v16
+    :goto_1d
+    const/4 v11, 0x1
 
-    goto/16 :goto_26
+    goto/16 :goto_29
 
-    .line 1123
+    .line 1124
     :catchall_19
     move-exception v0
 
@@ -6390,7 +6365,7 @@
 
     move-wide/from16 v18, v10
 
-    goto :goto_1f
+    goto :goto_21
 
     :catchall_1a
     move-exception v0
@@ -6399,7 +6374,7 @@
 
     move-wide/from16 v18, v10
 
-    goto :goto_1c
+    goto :goto_1e
 
     :catchall_1b
     move-exception v0
@@ -6412,18 +6387,18 @@
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     move-object v15, v14
 
     const-wide/16 v18, 0x0
 
+    const/16 v20, 0x0
+
     move-object v14, v7
 
-    :goto_1c
+    :goto_1e
     move-object v1, v0
 
-    goto :goto_1d
+    goto :goto_1f
 
     :catchall_1c
     move-exception v0
@@ -6434,11 +6409,11 @@
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     move-object v15, v14
 
     const-wide/16 v18, 0x0
+
+    const/16 v20, 0x0
 
     move-object v14, v7
 
@@ -6446,13 +6421,13 @@
 
     move-wide/from16 v8, v18
 
-    :goto_1d
+    :goto_1f
     :try_start_28
     invoke-virtual/range {v26 .. v26}, Ljava/io/BufferedOutputStream;->close()V
     :try_end_28
     .catchall {:try_start_28 .. :try_end_28} :catchall_1d
 
-    goto :goto_1e
+    goto :goto_20
 
     :catchall_1d
     move-exception v0
@@ -6462,7 +6437,7 @@
     :try_start_29
     invoke-virtual {v1, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
-    :goto_1e
+    :goto_20
     throw v1
     :try_end_29
     .catchall {:try_start_29 .. :try_end_29} :catchall_1e
@@ -6470,10 +6445,10 @@
     :catchall_1e
     move-exception v0
 
-    :goto_1f
+    :goto_21
     move-object v1, v0
 
-    goto :goto_20
+    goto :goto_22
 
     :catchall_1f
     move-exception v0
@@ -6482,11 +6457,11 @@
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     move-object v15, v14
 
     const-wide/16 v18, 0x0
+
+    const/16 v20, 0x0
 
     move-object v14, v7
 
@@ -6494,7 +6469,7 @@
 
     move-wide/from16 v8, v18
 
-    :goto_20
+    :goto_22
     if-eqz v24, :cond_1a
 
     :try_start_2a
@@ -6502,7 +6477,7 @@
     :try_end_2a
     .catchall {:try_start_2a .. :try_end_2a} :catchall_20
 
-    goto :goto_21
+    goto :goto_23
 
     :catchall_20
     move-exception v0
@@ -6513,100 +6488,101 @@
     invoke-virtual {v1, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
     :cond_1a
-    :goto_21
+    :goto_23
     throw v1
     :try_end_2b
     .catchall {:try_start_2b .. :try_end_2b} :catchall_21
 
-    .line 1181
+    .line 1182
     :catchall_21
     move-exception v0
 
-    :goto_22
+    :goto_24
     move-object v7, v14
 
-    move/from16 v11, v20
+    goto :goto_28
 
-    goto :goto_26
-
-    .line 1119
+    .line 1120
     :cond_1b
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     move-object v15, v14
+
+    const/16 v20, 0x0
 
     move-object v14, v7
 
-    .line 1120
-    :goto_23
+    .line 1121
+    :goto_25
     :try_start_2c
     invoke-virtual {v14}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_2c
     .catchall {:try_start_2c .. :try_end_2c} :catchall_22
 
-    goto :goto_24
+    goto :goto_26
 
     :catchall_22
     move-exception v0
 
-    .line 1186
-    :goto_24
+    .line 1187
+    :goto_26
     if-eqz v14, :cond_1e
 
-    .line 1187
+    .line 1188
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v14}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1188
+    .line 1189
     :try_start_2d
     invoke-virtual {v14}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_2d
     .catchall {:try_start_2d .. :try_end_2d} :catchall_23
 
-    goto :goto_28
+    goto :goto_2b
 
     :catchall_23
     move-exception v0
 
-    goto :goto_28
+    goto :goto_2b
 
-    .line 1181
+    .line 1182
     :catchall_24
     move-exception v0
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     move-object v15, v14
 
     const-wide/16 v18, 0x0
 
+    const/16 v20, 0x0
+
     move-object v14, v7
 
-    goto :goto_25
+    goto :goto_27
 
     :catchall_25
     move-exception v0
 
     move/from16 v17, v10
 
-    move/from16 v20, v11
-
     move-object v15, v14
 
     const-wide/16 v18, 0x0
 
+    const/16 v20, 0x0
+
     const/4 v7, 0x0
 
-    :goto_25
+    :goto_27
     move-wide/from16 v8, v18
 
-    .line 1182
-    :goto_26
+    :goto_28
+    const/4 v11, 0x0
+
+    .line 1183
+    :goto_29
     cmp-long v0, v8, v18
 
     if-lez v0, :cond_1c
@@ -6616,7 +6592,7 @@
     :try_start_2e
     invoke-virtual {v13, v0, v1}, Ljava/util/concurrent/atomic/AtomicLong;->addAndGet(J)J
 
-    .line 1183
+    .line 1184
     :cond_1c
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -6636,9 +6612,9 @@
 
     if-eqz v0, :cond_1d
 
-    goto :goto_29
+    goto :goto_2c
 
-    .line 1184
+    .line 1185
     :cond_1d
     const-wide/16 v0, 0x78
 
@@ -6647,21 +6623,21 @@
     :try_end_2f
     .catchall {:try_start_2f .. :try_end_2f} :catchall_26
 
-    goto :goto_27
+    goto :goto_2a
 
     :catchall_26
     move-exception v0
 
-    .line 1186
-    :goto_27
+    .line 1187
+    :goto_2a
     if-eqz v7, :cond_1e
 
-    .line 1187
+    .line 1188
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v7}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1188
+    .line 1189
     if-nez v11, :cond_1e
 
     :try_start_30
@@ -6669,30 +6645,30 @@
     :try_end_30
     .catchall {:try_start_30 .. :try_end_30} :catchall_23
 
-    .line 1108
+    .line 1109
     :cond_1e
-    :goto_28
+    :goto_2b
     add-int/lit8 v10, v17, 0x1
 
     move-object v14, v15
 
-    move/from16 v11, v20
+    const/4 v11, 0x0
 
     move-object/from16 v15, p15
 
     goto/16 :goto_0
 
-    .line 1186
+    .line 1187
     :cond_1f
-    :goto_29
+    :goto_2c
     if-eqz v7, :cond_20
 
-    .line 1187
+    .line 1188
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v7}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1188
+    .line 1189
     if-nez v11, :cond_20
 
     :try_start_31
@@ -6700,17 +6676,17 @@
     :try_end_31
     .catchall {:try_start_31 .. :try_end_31} :catchall_27
 
-    goto :goto_2a
+    goto :goto_2d
 
     :catchall_27
     move-exception v0
 
-    .line 1183
+    .line 1184
     :cond_20
-    :goto_2a
+    :goto_2d
     return v20
 
-    .line 1186
+    .line 1187
     :catchall_28
     move-exception v0
 
@@ -6718,12 +6694,12 @@
 
     if-eqz v7, :cond_21
 
-    .line 1187
+    .line 1188
     iget-object v0, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->activeConns:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {v0, v7}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 1188
+    .line 1189
     if-nez v11, :cond_21
 
     :try_start_32
@@ -6731,26 +6707,26 @@
     :try_end_32
     .catchall {:try_start_32 .. :try_end_32} :catchall_29
 
-    goto :goto_2b
+    goto :goto_2e
 
     :catchall_29
     move-exception v0
 
-    .line 1190
+    .line 1191
     :cond_21
-    :goto_2b
+    :goto_2e
     throw v1
 
-    .line 1109
+    .line 1110
     :cond_22
-    move/from16 v20, v11
+    const/16 v20, 0x0
 
-    :goto_2c
+    :goto_2f
     return v20
 
-    .line 1192
+    .line 1193
     :cond_23
-    move/from16 v20, v11
+    const/16 v20, 0x0
 
     return v20
 .end method
@@ -7119,12 +7095,12 @@
 .method private static finalizeMetaSuccess(Ljava/lang/String;J)V
     .locals 3
 
-    .line 1650
+    .line 1652
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->INDEX_LOCK:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 1651
+    .line 1653
     :try_start_0
     sget-object v1, Lcom/reactnativecommunity/webview/NMDownloadManager;->sItems:Ljava/util/concurrent/ConcurrentHashMap;
 
@@ -7134,7 +7110,7 @@
 
     check-cast p0, Lorg/json/JSONObject;
 
-    .line 1652
+    .line 1654
     if-nez p0, :cond_0
 
     monitor-exit v0
@@ -7143,7 +7119,7 @@
 
     return-void
 
-    .line 1654
+    .line 1656
     :cond_0
     :try_start_1
     const-string v1, "status"
@@ -7152,24 +7128,24 @@
 
     invoke-virtual {p0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 1655
+    .line 1657
     const-string v1, "waitingNetwork"
 
     const/4 v2, 0x0
 
     invoke-virtual {p0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
 
-    .line 1656
+    .line 1658
     const-string v1, "downloadedBytes"
 
     invoke-virtual {p0, v1, p1, p2}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1657
+    .line 1659
     const-string v1, "estTotalBytes"
 
     invoke-virtual {p0, v1, p1, p2}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1658
+    .line 1660
     const-string p1, "completedSegs"
 
     const-string p2, "totalSegs"
@@ -7182,26 +7158,26 @@
 
     invoke-virtual {p0, p1, p2}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
 
-    .line 1659
+    .line 1661
     const-string p1, "speedBps"
 
     const-wide/16 v1, 0x0
 
     invoke-virtual {p0, p1, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1660
+    .line 1662
     const-string p1, "etaSec"
 
     invoke-virtual {p0, p1, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1661
+    .line 1663
     const-string p1, "errorMsg"
 
     const-string p2, ""
 
     invoke-virtual {p0, p1, p2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 1662
+    .line 1664
     const-string p1, "updatedAt"
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -7210,28 +7186,28 @@
 
     invoke-virtual {p0, p1, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1663
+    .line 1665
     invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->saveIndexLocked()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     goto :goto_0
 
-    .line 1664
+    .line 1666
     :catchall_0
     move-exception p0
 
     :goto_0
     nop
 
-    .line 1665
+    .line 1667
     :try_start_2
     monitor-exit v0
 
-    .line 1666
+    .line 1668
     return-void
 
-    .line 1665
+    .line 1667
     :catchall_1
     move-exception p0
 
@@ -7243,7 +7219,7 @@
 .end method
 
 .method public static getActiveTransport(Landroid/content/Context;)Ljava/lang/String;
-    .locals 3
+    .locals 7
 
     .line 165
     const-string v0, "offline"
@@ -7272,9 +7248,22 @@
 
     .line 169
     :cond_1
-    nop
+    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    const/16 v3, 0x17
+
+    const-string v4, "cellular"
+
+    const-string v5, "other"
+
+    const/4 v6, 0x1
+
+    if-lt v2, v3, :cond_8
 
     .line 170
+    :try_start_1
     invoke-virtual {p0}, Landroid/net/ConnectivityManager;->getActiveNetwork()Landroid/net/Network;
 
     move-result-object v2
@@ -7305,9 +7294,7 @@
 
     .line 176
     :cond_3
-    const/4 v2, 0x1
-
-    invoke-virtual {p0, v2}, Landroid/net/NetworkCapabilities;->hasTransport(I)Z
+    invoke-virtual {p0, v6}, Landroid/net/NetworkCapabilities;->hasTransport(I)Z
 
     move-result v2
 
@@ -7334,17 +7321,11 @@
     if-eqz p0, :cond_5
 
     .line 180
-    const-string p0, "cellular"
-
-    return-object p0
+    return-object v4
 
     .line 182
     :cond_5
-    const-string p0, "other"
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    return-object p0
+    return-object v5
 
     .line 177
     :cond_6
@@ -7354,6 +7335,60 @@
     .line 174
     :cond_7
     :goto_1
+    return-object v0
+
+    .line 184
+    :cond_8
+    invoke-virtual {p0}, Landroid/net/ConnectivityManager;->getActiveNetworkInfo()Landroid/net/NetworkInfo;
+
+    move-result-object p0
+
+    .line 185
+    if-eqz p0, :cond_d
+
+    invoke-virtual {p0}, Landroid/net/NetworkInfo;->isConnected()Z
+
+    move-result v2
+
+    if-nez v2, :cond_9
+
+    goto :goto_3
+
+    .line 186
+    :cond_9
+    invoke-virtual {p0}, Landroid/net/NetworkInfo;->getType()I
+
+    move-result p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 187
+    if-eq p0, v6, :cond_c
+
+    const/16 v0, 0x9
+
+    if-ne p0, v0, :cond_a
+
+    goto :goto_2
+
+    .line 188
+    :cond_a
+    if-nez p0, :cond_b
+
+    return-object v4
+
+    .line 189
+    :cond_b
+    return-object v5
+
+    .line 187
+    :cond_c
+    :goto_2
+    return-object v1
+
+    .line 185
+    :cond_d
+    :goto_3
     return-object v0
 
     .line 191
@@ -8399,7 +8434,7 @@
 .method public static handleOfflineError(Landroid/webkit/WebView;ILjava/lang/String;)Z
     .locals 2
 
-    .line 1751
+    .line 1753
     const/4 v0, 0x0
 
     if-eqz p0, :cond_a
@@ -8408,7 +8443,7 @@
 
     goto :goto_3
 
-    .line 1752
+    .line 1754
     :cond_0
     const-string v1, "http://127.0.0.1:"
 
@@ -8428,7 +8463,7 @@
 
     goto :goto_2
 
-    .line 1753
+    .line 1755
     :cond_1
     const-string v1, "http://"
 
@@ -8448,7 +8483,7 @@
 
     return v0
 
-    .line 1754
+    .line 1756
     :cond_2
     const-string v1, "userver."
 
@@ -8468,13 +8503,13 @@
 
     goto :goto_1
 
-    .line 1755
+    .line 1757
     :cond_3
     if-ltz p1, :cond_4
 
     return v0
 
-    .line 1756
+    .line 1758
     :cond_4
     sget-object p1, Lcom/reactnativecommunity/webview/NMDownloadManager;->sContext:Landroid/content/Context;
 
@@ -8486,13 +8521,13 @@
 
     invoke-static {p1}, Lcom/reactnativecommunity/webview/NMDownloadManager;->init(Landroid/content/Context;)V
 
-    .line 1757
+    .line 1759
     :cond_5
     invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->getServerUrl()Ljava/lang/String;
 
     move-result-object p1
 
-    .line 1758
+    .line 1760
     if-eqz p1, :cond_7
 
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
@@ -8503,7 +8538,7 @@
 
     goto :goto_0
 
-    .line 1759
+    .line 1761
     :cond_6
     new-instance p2, Lcom/reactnativecommunity/webview/NMDownloadManager$10;
 
@@ -8511,27 +8546,27 @@
 
     invoke-virtual {p0, p2}, Landroid/webkit/WebView;->post(Ljava/lang/Runnable;)Z
 
-    .line 1769
+    .line 1771
     const/4 p0, 0x1
 
     return p0
 
-    .line 1758
+    .line 1760
     :cond_7
     :goto_0
     return v0
 
-    .line 1754
+    .line 1756
     :cond_8
     :goto_1
     return v0
 
-    .line 1752
+    .line 1754
     :cond_9
     :goto_2
     return v0
 
-    .line 1751
+    .line 1753
     :cond_a
     :goto_3
     return v0
@@ -8545,10 +8580,10 @@
         }
     .end annotation
 
-    .line 1914
+    .line 1916
     nop
 
-    .line 1916
+    .line 1918
     const/4 v0, 0x0
 
     :try_start_0
@@ -8556,7 +8591,7 @@
 
     invoke-direct {v1, p0}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
 
-    .line 1917
+    .line 1919
     invoke-virtual {v1}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
 
     move-result-object p0
@@ -8565,43 +8600,43 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_4
 
-    .line 1918
+    .line 1920
     const/4 v0, 0x1
 
     :try_start_1
     invoke-virtual {p0, v0}, Ljava/net/HttpURLConnection;->setInstanceFollowRedirects(Z)V
 
-    .line 1919
+    .line 1921
     const/4 v0, 0x0
 
     invoke-virtual {p0, v0}, Ljava/net/HttpURLConnection;->setUseCaches(Z)V
 
-    .line 1920
+    .line 1922
     invoke-virtual {p0, p1}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
 
-    .line 1921
+    .line 1923
     invoke-virtual {p0, p1}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
 
-    .line 1922
+    .line 1924
     const-string p1, "User-Agent"
 
     const-string v1, "Mozilla/5.0 (Linux; Android 15) AppleWebKit/537.36 Chrome/131.0 Mobile Safari/537.36"
 
     invoke-virtual {p0, p1, v1}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1923
+    .line 1925
     const-string p1, "Accept"
 
     const-string v1, "application/atom+xml,text/html,application/xhtml+xml,*/*"
 
     invoke-virtual {p0, p1, v1}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1924
+    .line 1926
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->getResponseCode()I
 
     move-result p1
 
-    .line 1925
+    .line 1927
     const/16 v1, 0xc8
 
     if-lt p1, v1, :cond_2
@@ -8610,12 +8645,12 @@
 
     if-ge p1, v1, :cond_2
 
-    .line 1928
+    .line 1930
     new-instance p1, Ljava/io/ByteArrayOutputStream;
 
     invoke-direct {p1}, Ljava/io/ByteArrayOutputStream;-><init>()V
 
-    .line 1929
+    .line 1931
     new-instance v1, Ljava/io/BufferedInputStream;
 
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->getInputStream()Ljava/io/InputStream;
@@ -8628,11 +8663,11 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_3
 
-    .line 1930
+    .line 1932
     :try_start_2
     new-array v2, v3, [B
 
-    .line 1932
+    .line 1934
     :goto_0
     invoke-virtual {v1, v2}, Ljava/io/InputStream;->read([B)I
 
@@ -8648,12 +8683,12 @@
 
     goto :goto_0
 
-    .line 1933
+    .line 1935
     :cond_0
     :try_start_3
     invoke-virtual {v1}, Ljava/io/InputStream;->close()V
 
-    .line 1934
+    .line 1936
     new-instance v0, Ljava/lang/String;
 
     invoke-virtual {p1}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
@@ -8666,7 +8701,7 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_3
 
-    .line 1936
+    .line 1938
     if-eqz p0, :cond_1
 
     :try_start_4
@@ -8679,12 +8714,12 @@
     :catchall_0
     move-exception p0
 
-    .line 1934
+    .line 1936
     :cond_1
     :goto_1
     return-object v0
 
-    .line 1929
+    .line 1931
     :catchall_1
     move-exception p1
 
@@ -8704,7 +8739,7 @@
     :goto_2
     throw p1
 
-    .line 1926
+    .line 1928
     :cond_2
     new-instance v0, Ljava/lang/Exception;
 
@@ -8732,7 +8767,7 @@
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_3
 
-    .line 1936
+    .line 1938
     :catchall_3
     move-exception p1
 
@@ -8756,7 +8791,7 @@
     :catchall_5
     move-exception p0
 
-    .line 1937
+    .line 1939
     :cond_3
     :goto_4
     throw p1
@@ -8876,16 +8911,16 @@
 .end method
 
 .method public static isNetworkOnline(Landroid/content/Context;)Z
-    .locals 3
+    .locals 4
 
-    .line 1775
+    .line 1777
     const/4 v0, 0x1
 
     if-nez p0, :cond_0
 
     return v0
 
-    .line 1777
+    .line 1779
     :cond_0
     :try_start_0
     const-string v1, "connectivity"
@@ -8896,34 +8931,38 @@
 
     check-cast p0, Landroid/net/ConnectivityManager;
 
-    .line 1778
+    .line 1780
     if-nez p0, :cond_1
 
     return v0
 
-    .line 1779
+    .line 1781
     :cond_1
-    nop
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
 
-    .line 1780
+    const/16 v2, 0x17
+
+    const/4 v3, 0x0
+
+    if-lt v1, v2, :cond_4
+
+    .line 1782
     invoke-virtual {p0}, Landroid/net/ConnectivityManager;->getActiveNetwork()Landroid/net/Network;
 
     move-result-object v1
 
-    .line 1781
-    const/4 v2, 0x0
-
+    .line 1783
     if-nez v1, :cond_2
 
-    return v2
+    return v3
 
-    .line 1782
+    .line 1784
     :cond_2
     invoke-virtual {p0, v1}, Landroid/net/ConnectivityManager;->getNetworkCapabilities(Landroid/net/Network;)Landroid/net/NetworkCapabilities;
 
     move-result-object p0
 
-    .line 1783
+    .line 1785
     if-eqz p0, :cond_3
 
     const/16 v1, 0xc
@@ -8931,24 +8970,47 @@
     invoke-virtual {p0, v1}, Landroid/net/NetworkCapabilities;->hasCapability(I)Z
 
     move-result p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     if-eqz p0, :cond_3
 
     goto :goto_0
 
     :cond_3
-    move v0, v2
+    const/4 v0, 0x0
 
     :goto_0
     return v0
 
+    .line 1787
+    :cond_4
+    invoke-virtual {p0}, Landroid/net/ConnectivityManager;->getActiveNetworkInfo()Landroid/net/NetworkInfo;
+
+    move-result-object p0
+
     .line 1788
+    if-eqz p0, :cond_5
+
+    invoke-virtual {p0}, Landroid/net/NetworkInfo;->isConnected()Z
+
+    move-result p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    if-eqz p0, :cond_5
+
+    goto :goto_1
+
+    :cond_5
+    const/4 v0, 0x0
+
+    :goto_1
+    return v0
+
+    .line 1790
     :catchall_0
     move-exception p0
 
-    .line 1789
+    .line 1791
     return v0
 .end method
 
@@ -9012,7 +9074,7 @@
 .method private static loadIndexLocked()V
     .locals 8
 
-    .line 1685
+    .line 1687
     const-string v0, "status"
 
     sget-object v1, Lcom/reactnativecommunity/webview/NMDownloadManager;->sRootDir:Ljava/io/File;
@@ -9021,7 +9083,7 @@
 
     return-void
 
-    .line 1686
+    .line 1688
     :cond_0
     new-instance v1, Ljava/io/File;
 
@@ -9031,7 +9093,7 @@
 
     invoke-direct {v1, v2, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    .line 1687
+    .line 1689
     invoke-virtual {v1}, Ljava/io/File;->exists()Z
 
     move-result v2
@@ -9040,7 +9102,7 @@
 
     return-void
 
-    .line 1689
+    .line 1691
     :cond_1
     :try_start_0
     new-instance v2, Lorg/json/JSONArray;
@@ -9051,13 +9113,13 @@
 
     invoke-direct {v2, v1}, Lorg/json/JSONArray;-><init>(Ljava/lang/String;)V
 
-    .line 1690
+    .line 1692
     nop
 
-    .line 1691
+    .line 1693
     const/4 v1, 0x0
 
-    move v3, v1
+    const/4 v3, 0x0
 
     :goto_0
     invoke-virtual {v2}, Lorg/json/JSONArray;->length()I
@@ -9066,17 +9128,17 @@
 
     if-ge v1, v4, :cond_5
 
-    .line 1692
+    .line 1694
     invoke-virtual {v2, v1}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
 
     move-result-object v4
 
-    .line 1693
+    .line 1695
     if-nez v4, :cond_2
 
     goto :goto_1
 
-    .line 1694
+    .line 1696
     :cond_2
     const-string v5, "id"
 
@@ -9090,7 +9152,7 @@
 
     move-result-object v5
 
-    .line 1695
+    .line 1697
     invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z
 
     move-result v6
@@ -9099,7 +9161,7 @@
 
     goto :goto_1
 
-    .line 1696
+    .line 1698
     :cond_3
     const-string v6, "downloading"
 
@@ -9113,44 +9175,44 @@
 
     if-eqz v6, :cond_4
 
-    .line 1697
+    .line 1699
     const-string v3, "paused"
 
     invoke-virtual {v4, v0, v3}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 1698
+    .line 1700
     const-string v3, "speedBps"
 
     const-wide/16 v6, 0x0
 
     invoke-virtual {v4, v3, v6, v7}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1699
+    .line 1701
     const-string v3, "etaSec"
 
     invoke-virtual {v4, v3, v6, v7}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1700
+    .line 1702
     const/4 v3, 0x1
 
-    .line 1702
+    .line 1704
     :cond_4
     sget-object v6, Lcom/reactnativecommunity/webview/NMDownloadManager;->sItems:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v6, v5, v4}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 1703
+    .line 1705
     sget-object v4, Lcom/reactnativecommunity/webview/NMDownloadManager;->sOrder:Ljava/util/ArrayList;
 
     invoke-virtual {v4, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 1691
+    .line 1693
     :goto_1
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
-    .line 1705
+    .line 1707
     :cond_5
     if-eqz v3, :cond_6
 
@@ -9160,7 +9222,7 @@
 
     goto :goto_2
 
-    .line 1706
+    .line 1708
     :catchall_0
     move-exception v0
 
@@ -9168,7 +9230,7 @@
     :goto_2
     nop
 
-    .line 1707
+    .line 1709
     return-void
 .end method
 
@@ -9233,12 +9295,12 @@
 .method private static markError(Ljava/lang/String;Ljava/lang/String;)V
     .locals 4
 
-    .line 1669
+    .line 1671
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->INDEX_LOCK:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 1670
+    .line 1672
     :try_start_0
     sget-object v1, Lcom/reactnativecommunity/webview/NMDownloadManager;->sItems:Ljava/util/concurrent/ConcurrentHashMap;
 
@@ -9248,7 +9310,7 @@
 
     check-cast p0, Lorg/json/JSONObject;
 
-    .line 1671
+    .line 1673
     if-nez p0, :cond_0
 
     monitor-exit v0
@@ -9257,7 +9319,7 @@
 
     return-void
 
-    .line 1673
+    .line 1675
     :cond_0
     :try_start_1
     const-string v1, "status"
@@ -9266,26 +9328,26 @@
 
     invoke-virtual {p0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 1674
+    .line 1676
     const-string v1, "waitingNetwork"
 
     const/4 v2, 0x0
 
     invoke-virtual {p0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
 
-    .line 1675
+    .line 1677
     const-string v1, "speedBps"
 
     const-wide/16 v2, 0x0
 
     invoke-virtual {p0, v1, v2, v3}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1676
+    .line 1678
     const-string v1, "etaSec"
 
     invoke-virtual {p0, v1, v2, v3}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1677
+    .line 1679
     const-string v1, "errorMsg"
 
     if-eqz p1, :cond_1
@@ -9298,7 +9360,7 @@
     :goto_0
     invoke-virtual {p0, v1, p1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 1678
+    .line 1680
     const-string p1, "updatedAt"
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -9307,28 +9369,28 @@
 
     invoke-virtual {p0, p1, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1679
+    .line 1681
     invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->saveIndexLocked()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     goto :goto_1
 
-    .line 1680
+    .line 1682
     :catchall_0
     move-exception p0
 
     :goto_1
     nop
 
-    .line 1681
+    .line 1683
     :try_start_2
     monitor-exit v0
 
-    .line 1682
+    .line 1684
     return-void
 
-    .line 1681
+    .line 1683
     :catchall_1
     move-exception p0
 
@@ -9347,53 +9409,53 @@
         }
     .end annotation
 
-    .line 1596
+    .line 1598
     new-instance v0, Ljava/net/URL;
 
     invoke-direct {v0, p0}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
 
-    .line 1597
+    .line 1599
     invoke-virtual {v0}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
 
     move-result-object p0
 
     check-cast p0, Ljava/net/HttpURLConnection;
 
-    .line 1598
+    .line 1600
     const/4 v0, 0x1
 
     invoke-virtual {p0, v0}, Ljava/net/HttpURLConnection;->setInstanceFollowRedirects(Z)V
 
-    .line 1599
+    .line 1601
     const/4 v0, 0x0
 
     invoke-virtual {p0, v0}, Ljava/net/HttpURLConnection;->setUseCaches(Z)V
 
-    .line 1600
+    .line 1602
     const/16 v0, 0x2710
 
     invoke-virtual {p0, v0}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
 
-    .line 1601
+    .line 1603
     const/16 v0, 0x4e20
 
     invoke-virtual {p0, v0}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
 
-    .line 1602
+    .line 1604
     const-string v0, "Accept-Encoding"
 
     const-string v1, "identity"
 
     invoke-virtual {p0, v0, v1}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1603
+    .line 1605
     const-string v0, "Connection"
 
     const-string v1, "keep-alive"
 
     invoke-virtual {p0, v0, v1}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1604
+    .line 1606
     if-eqz p1, :cond_0
 
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
@@ -9406,7 +9468,7 @@
 
     invoke-virtual {p0, v0, p1}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1605
+    .line 1607
     :cond_0
     if-eqz p3, :cond_1
 
@@ -9420,7 +9482,7 @@
 
     invoke-virtual {p0, p1, p3}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1606
+    .line 1608
     :cond_1
     if-eqz p2, :cond_2
 
@@ -9434,13 +9496,13 @@
 
     invoke-virtual {p0, p1, p2}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1607
+    .line 1609
     :cond_2
     const-wide/16 p1, 0x0
 
-    cmp-long p1, p4, p1
+    cmp-long p3, p4, p1
 
-    if-lez p1, :cond_3
+    if-lez p3, :cond_3
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -9470,7 +9532,7 @@
 
     invoke-virtual {p0, p2, p1}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1608
+    .line 1610
     :cond_3
     return-object p0
 .end method
@@ -9751,26 +9813,26 @@
 .method public static probeStreamSizesNative(Ljava/lang/String;)Ljava/lang/String;
     .locals 9
 
-    .line 1215
+    .line 1216
     new-instance v0, Lorg/json/JSONObject;
 
     invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
 
-    .line 1217
+    .line 1218
     :try_start_0
     new-instance v1, Lorg/json/JSONObject;
 
     invoke-direct {v1, p0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
 
-    .line 1218
+    .line 1219
     const-string p0, "tracks"
 
     invoke-virtual {v1, p0}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
     move-result-object p0
 
-    .line 1219
-    if-eqz p0, :cond_3
+    .line 1220
+    if-eqz p0, :cond_4
 
     invoke-virtual {p0}, Lorg/json/JSONArray;->length()I
 
@@ -9778,19 +9840,32 @@
 
     if-nez v1, :cond_0
 
-    goto/16 :goto_3
+    goto/16 :goto_4
 
-    .line 1220
+    .line 1221
     :cond_0
+    sget-boolean v1, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->sIsLiteMode:Z
+
+    const/4 v2, 0x2
+
+    if-eqz v1, :cond_1
+
+    const/4 v1, 0x2
+
+    goto :goto_0
+
+    :cond_1
+    const/16 v1, 0x8
+
+    .line 1222
+    :goto_0
     invoke-virtual {p0}, Lorg/json/JSONArray;->length()I
 
-    move-result v1
+    move-result v3
 
-    mul-int/lit8 v1, v1, 0x2
+    mul-int/lit8 v3, v3, 0x2
 
-    const/16 v2, 0x8
-
-    invoke-static {v2, v1}, Ljava/lang/Math;->min(II)I
+    invoke-static {v1, v3}, Ljava/lang/Math;->min(II)I
 
     move-result v1
 
@@ -9798,12 +9873,12 @@
 
     move-result-object v1
 
-    .line 1221
+    .line 1223
     new-instance v2, Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-direct {v2}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
-    .line 1222
+    .line 1224
     new-instance v3, Ljava/util/concurrent/CountDownLatch;
 
     invoke-virtual {p0}, Lorg/json/JSONArray;->length()I
@@ -9812,30 +9887,30 @@
 
     invoke-direct {v3, v4}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
 
-    .line 1224
+    .line 1226
     const/4 v4, 0x0
 
-    :goto_0
+    :goto_1
     invoke-virtual {p0}, Lorg/json/JSONArray;->length()I
 
     move-result v5
 
-    if-ge v4, v5, :cond_2
+    if-ge v4, v5, :cond_3
 
-    .line 1225
+    .line 1227
     invoke-virtual {p0, v4}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
 
     move-result-object v5
 
-    .line 1226
-    if-nez v5, :cond_1
+    .line 1228
+    if-nez v5, :cond_2
 
     invoke-virtual {v3}, Ljava/util/concurrent/CountDownLatch;->countDown()V
 
-    goto :goto_1
+    goto :goto_2
 
-    .line 1227
-    :cond_1
+    .line 1229
+    :cond_2
     const-string v6, "key"
 
     new-instance v7, Ljava/lang/StringBuilder;
@@ -9860,27 +9935,27 @@
 
     move-result-object v6
 
-    .line 1228
+    .line 1230
     new-instance v7, Lcom/reactnativecommunity/webview/NMDownloadManager$7;
 
     invoke-direct {v7, v5, v2, v6, v3}, Lcom/reactnativecommunity/webview/NMDownloadManager$7;-><init>(Lorg/json/JSONObject;Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;Ljava/util/concurrent/CountDownLatch;)V
 
     invoke-interface {v1, v7}, Ljava/util/concurrent/ExecutorService;->execute(Ljava/lang/Runnable;)V
 
-    .line 1224
-    :goto_1
+    .line 1226
+    :goto_2
     add-int/lit8 v4, v4, 0x1
 
-    goto :goto_0
-
-    .line 1276
-    :cond_2
-    invoke-virtual {v3}, Ljava/util/concurrent/CountDownLatch;->await()V
-
-    .line 1277
-    invoke-interface {v1}, Ljava/util/concurrent/ExecutorService;->shutdownNow()Ljava/util/List;
+    goto :goto_1
 
     .line 1278
+    :cond_3
+    invoke-virtual {v3}, Ljava/util/concurrent/CountDownLatch;->await()V
+
+    .line 1279
+    invoke-interface {v1}, Ljava/util/concurrent/ExecutorService;->shutdownNow()Ljava/util/List;
+
+    .line 1280
     invoke-virtual {v2}, Ljava/util/concurrent/ConcurrentHashMap;->keySet()Ljava/util/concurrent/ConcurrentHashMap$KeySetView;
 
     move-result-object p0
@@ -9889,12 +9964,12 @@
 
     move-result-object p0
 
-    :goto_2
+    :goto_3
     invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v1
 
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_5
 
     invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -9902,33 +9977,33 @@
 
     check-cast v1, Ljava/lang/String;
 
-    .line 1279
+    .line 1281
     invoke-virtual {v2, v1}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v3
 
     invoke-virtual {v0, v1, v3}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 1280
-    goto :goto_2
+    .line 1282
+    goto :goto_3
 
-    .line 1219
-    :cond_3
-    :goto_3
+    .line 1220
+    :cond_4
+    :goto_4
     const-string p0, "{}"
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     return-object p0
 
-    .line 1281
+    .line 1283
     :catchall_0
     move-exception p0
 
-    :cond_4
+    :cond_5
     nop
 
-    .line 1282
+    .line 1284
     invoke-virtual {v0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object p0
@@ -9939,7 +10014,7 @@
 .method private static probeUrlByteLength(Ljava/lang/String;)J
     .locals 15
 
-    .line 1286
+    .line 1288
     const-string v0, "identity"
 
     const-string v1, "Accept-Encoding"
@@ -9956,11 +10031,11 @@
 
     goto/16 :goto_7
 
-    .line 1287
+    .line 1289
     :cond_0
     nop
 
-    .line 1289
+    .line 1291
     const-wide/16 v4, 0x0
 
     const/16 v6, 0x12c
@@ -9986,47 +10061,47 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_3
 
-    .line 1290
+    .line 1292
     :try_start_1
     const-string v12, "HEAD"
 
     invoke-virtual {v11, v12}, Ljava/net/HttpURLConnection;->setRequestMethod(Ljava/lang/String;)V
 
-    .line 1291
+    .line 1293
     invoke-virtual {v11, v9}, Ljava/net/HttpURLConnection;->setInstanceFollowRedirects(Z)V
 
-    .line 1292
+    .line 1294
     invoke-virtual {v11, v10}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
 
-    .line 1293
+    .line 1295
     invoke-virtual {v11, v10}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
 
-    .line 1294
+    .line 1296
     invoke-virtual {v11, v1, v0}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1295
+    .line 1297
     invoke-virtual {v11}, Ljava/net/HttpURLConnection;->getResponseCode()I
 
     move-result v12
 
-    .line 1296
+    .line 1298
     if-lt v12, v7, :cond_2
 
     if-ge v12, v6, :cond_2
 
-    .line 1297
+    .line 1299
     invoke-virtual {v11}, Ljava/net/HttpURLConnection;->getContentLengthLong()J
 
     move-result-wide v12
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_2
 
-    .line 1298
+    .line 1300
     cmp-long v14, v12, v4
 
     if-lez v14, :cond_2
 
-    .line 1302
+    .line 1304
     if-eqz v11, :cond_1
 
     :try_start_2
@@ -10039,12 +10114,12 @@
     :catchall_0
     move-exception p0
 
-    .line 1298
+    .line 1300
     :cond_1
     :goto_0
     return-wide v12
 
-    .line 1302
+    .line 1304
     :cond_2
     if-eqz v11, :cond_3
 
@@ -10058,7 +10133,7 @@
 
     goto :goto_2
 
-    .line 1300
+    .line 1302
     :catchall_2
     move-exception v12
 
@@ -10069,7 +10144,7 @@
 
     move-object v11, v8
 
-    .line 1302
+    .line 1304
     :goto_1
     if-eqz v11, :cond_3
 
@@ -10077,12 +10152,12 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    .line 1304
+    .line 1306
     :cond_3
     :goto_2
     nop
 
-    .line 1306
+    .line 1308
     :try_start_4
     new-instance v11, Ljava/net/URL;
 
@@ -10096,7 +10171,7 @@
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_8
 
-    .line 1307
+    .line 1309
     :try_start_5
     const-string v8, "Range"
 
@@ -10104,31 +10179,31 @@
 
     invoke-virtual {p0, v8, v11}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1308
+    .line 1310
     invoke-virtual {p0, v9}, Ljava/net/HttpURLConnection;->setInstanceFollowRedirects(Z)V
 
-    .line 1309
+    .line 1311
     invoke-virtual {p0, v10}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
 
-    .line 1310
+    .line 1312
     invoke-virtual {p0, v10}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
 
-    .line 1311
+    .line 1313
     invoke-virtual {p0, v1, v0}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1312
+    .line 1314
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->getResponseCode()I
 
     move-result v0
 
-    .line 1313
+    .line 1315
     const-string v1, "Content-Range"
 
     invoke-virtual {p0, v1}, Ljava/net/HttpURLConnection;->getHeaderField(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 1314
+    .line 1316
     const/16 v8, 0xce
 
     if-ne v0, v8, :cond_5
@@ -10143,7 +10218,7 @@
 
     if-eqz v8, :cond_5
 
-    .line 1315
+    .line 1317
     const/16 v8, 0x2f
 
     invoke-virtual {v1, v8}, Ljava/lang/String;->lastIndexOf(I)I
@@ -10160,7 +10235,7 @@
 
     move-result-object v1
 
-    .line 1316
+    .line 1318
     const-string v8, "*"
 
     invoke-virtual {v8, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -10175,7 +10250,7 @@
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_7
 
-    .line 1324
+    .line 1326
     if-eqz p0, :cond_4
 
     :try_start_6
@@ -10188,18 +10263,18 @@
     :catchall_4
     move-exception p0
 
-    .line 1316
+    .line 1318
     :cond_4
     :goto_3
     return-wide v0
 
-    .line 1318
+    .line 1320
     :cond_5
     if-lt v0, v7, :cond_7
 
     if-ge v0, v6, :cond_7
 
-    .line 1319
+    .line 1321
     :try_start_7
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->getContentLengthLong()J
 
@@ -10207,12 +10282,12 @@
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_7
 
-    .line 1320
-    cmp-long v4, v0, v4
+    .line 1322
+    cmp-long v6, v0, v4
 
-    if-lez v4, :cond_7
+    if-lez v6, :cond_7
 
-    .line 1324
+    .line 1326
     if-eqz p0, :cond_6
 
     :try_start_8
@@ -10225,12 +10300,12 @@
     :catchall_5
     move-exception p0
 
-    .line 1320
+    .line 1322
     :cond_6
     :goto_4
     return-wide v0
 
-    .line 1324
+    .line 1326
     :cond_7
     if-eqz p0, :cond_8
 
@@ -10244,7 +10319,7 @@
 
     goto :goto_6
 
-    .line 1322
+    .line 1324
     :catchall_7
     move-exception v0
 
@@ -10255,7 +10330,7 @@
     :catchall_8
     move-exception p0
 
-    .line 1324
+    .line 1326
     :goto_5
     if-eqz v8, :cond_8
 
@@ -10263,12 +10338,12 @@
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_6
 
-    .line 1326
+    .line 1328
     :cond_8
     :goto_6
     return-wide v2
 
-    .line 1286
+    .line 1288
     :cond_9
     :goto_7
     return-wide v2
@@ -10282,23 +10357,23 @@
         }
     .end annotation
 
-    .line 1741
+    .line 1743
     new-instance v0, Ljava/io/ByteArrayOutputStream;
 
     invoke-direct {v0}, Ljava/io/ByteArrayOutputStream;-><init>()V
 
-    .line 1742
+    .line 1744
     new-instance v1, Ljava/io/FileInputStream;
 
     invoke-direct {v1, p0}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
 
-    .line 1743
+    .line 1745
     const/16 p0, 0x4000
 
     :try_start_0
     new-array p0, p0, [B
 
-    .line 1745
+    .line 1747
     :goto_0
     invoke-virtual {v1, p0}, Ljava/io/FileInputStream;->read([B)I
 
@@ -10316,11 +10391,11 @@
 
     goto :goto_0
 
-    .line 1746
+    .line 1748
     :cond_0
     invoke-virtual {v1}, Ljava/io/FileInputStream;->close()V
 
-    .line 1747
+    .line 1749
     new-instance p0, Ljava/lang/String;
 
     invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
@@ -10333,7 +10408,7 @@
 
     return-object p0
 
-    .line 1742
+    .line 1744
     :catchall_0
     move-exception p0
 
@@ -10359,13 +10434,22 @@
     .line 134
     sget-boolean v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sNetCallbackRegistered:Z
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_2
 
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sContext:Landroid/content/Context;
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x18
+
+    if-ge v0, v1, :cond_0
+
+    goto :goto_1
 
     .line 136
+    :cond_0
     :try_start_0
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sContext:Landroid/content/Context;
 
@@ -10378,12 +10462,12 @@
     check-cast v0, Landroid/net/ConnectivityManager;
 
     .line 137
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     return-void
 
     .line 138
-    :cond_0
+    :cond_1
     new-instance v1, Lcom/reactnativecommunity/webview/NMDownloadManager$2;
 
     invoke-direct {v1}, Lcom/reactnativecommunity/webview/NMDownloadManager$2;-><init>()V
@@ -10410,7 +10494,8 @@
     return-void
 
     .line 134
-    :cond_1
+    :cond_2
+    :goto_1
     return-void
 .end method
 
@@ -10690,7 +10775,7 @@
 .end method
 
 .method private static runJob(Ljava/lang/String;Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;)V
-    .locals 66
+    .locals 67
 
     .line 822
     move-object/from16 v1, p0
@@ -10727,7 +10812,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_4
 
-    .line 1059
+    .line 1060
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v0, v1, v15}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
@@ -10765,7 +10850,7 @@
     .line 831
     const-string v2, "referer"
 
-    const-string v3, "https://net52.cc/"
+    const-string v3, "https://net89.cc/"
 
     invoke-virtual {v13, v2, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -10804,9 +10889,9 @@
 
     move-result-wide v4
 
-    cmp-long v4, v4, v8
+    cmp-long v6, v4, v8
 
-    if-nez v4, :cond_2
+    if-nez v6, :cond_2
 
     .line 836
     :cond_1
@@ -10828,7 +10913,7 @@
 
     move-result v2
 
-    if-nez v2, :cond_37
+    if-nez v2, :cond_38
 
     iget-object v2, v15, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->canceled:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -10842,7 +10927,7 @@
 
     move-object v1, v15
 
-    goto/16 :goto_27
+    goto/16 :goto_28
 
     .line 841
     :cond_3
@@ -10870,7 +10955,7 @@
     .line 843
     if-nez v36, :cond_4
 
-    .line 1059
+    .line 1060
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v0, v1, v15}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
@@ -10915,7 +11000,7 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_4
 
-    .line 1059
+    .line 1060
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v0, v1, v15}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
@@ -10988,7 +11073,7 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_4
 
-    .line 1059
+    .line 1060
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v0, v1, v15}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
@@ -10996,7 +11081,7 @@
     .line 859
     return-void
 
-    .line 1059
+    .line 1060
     :cond_7
     :goto_0
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
@@ -11017,7 +11102,7 @@
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_4
 
-    .line 1059
+    .line 1060
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v0, v1, v15}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
@@ -11049,7 +11134,7 @@
     move-result-object v38
 
     .line 871
-    if-eqz v7, :cond_36
+    if-eqz v7, :cond_37
 
     invoke-virtual {v7}, Lorg/json/JSONArray;->length()I
 
@@ -11061,7 +11146,7 @@
 
     move-object v1, v15
 
-    goto/16 :goto_26
+    goto/16 :goto_27
 
     .line 876
     :cond_a
@@ -11274,7 +11359,7 @@
 
     goto :goto_5
 
-    .line 1054
+    .line 1055
     :catchall_0
     move-exception v0
 
@@ -11282,7 +11367,7 @@
 
     move-object/from16 v1, p1
 
-    goto/16 :goto_28
+    goto/16 :goto_29
 
     .line 886
     :cond_10
@@ -11498,7 +11583,7 @@
 
     move-result v3
 
-    if-nez v3, :cond_35
+    if-nez v3, :cond_36
 
     iget-object v3, v7, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->canceled:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -11512,7 +11597,7 @@
 
     move-object v1, v7
 
-    goto/16 :goto_25
+    goto/16 :goto_26
 
     .line 915
     :cond_17
@@ -11623,24 +11708,30 @@
 
     move-result-object v28
 
+    move-object/from16 v51, v0
+
     move-object/from16 v50, v13
 
-    filled-new-array/range {v28 .. v28}, [Ljava/lang/Object;
+    const/4 v13, 0x1
 
-    move-result-object v13
+    new-array v0, v13, [Ljava/lang/Object;
 
-    invoke-static {v11, v12, v13}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    const/4 v13, 0x0
 
-    move-result-object v11
+    aput-object v28, v0, v13
 
-    invoke-direct {v6, v14, v11}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    invoke-static {v11, v12, v0}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {v6, v14, v0}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
     .line 932
     invoke-virtual {v6}, Ljava/io/File;->exists()Z
 
-    move-result v11
+    move-result v0
 
-    if-eqz v11, :cond_1b
+    if-eqz v0, :cond_1b
 
     invoke-virtual {v6}, Ljava/io/File;->length()J
 
@@ -11648,9 +11739,9 @@
 
     const-wide/16 v19, 0x0
 
-    cmp-long v11, v11, v19
+    cmp-long v0, v11, v19
 
-    if-lez v11, :cond_1b
+    if-lez v0, :cond_1b
 
     .line 933
     invoke-virtual {v6}, Ljava/io/File;->length()J
@@ -11670,33 +11761,29 @@
     add-int/lit8 v7, v7, 0x1
 
     .line 938
-    move-object/from16 v51, v0
-
     move-object/from16 v28, v16
 
     goto :goto_d
 
     .line 939
     :cond_1b
-    new-instance v11, Lcom/reactnativecommunity/webview/NMDownloadManager$SegTask;
+    new-instance v0, Lcom/reactnativecommunity/webview/NMDownloadManager$SegTask;
 
-    move-object/from16 v12, v16
+    move-object/from16 v11, v16
 
-    invoke-virtual {v12, v3}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
+    invoke-virtual {v11, v3}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
 
-    move-result-object v13
+    move-result-object v12
+
+    new-instance v13, Ljava/io/File;
 
     move/from16 v16, v4
 
-    new-instance v4, Ljava/io/File;
+    sget-object v4, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    move-object/from16 v28, v12
+    move-object/from16 v28, v11
 
-    sget-object v12, Ljava/util/Locale;->US:Ljava/util/Locale;
-
-    move-object/from16 v51, v0
-
-    const-string v0, "v_%05d.part"
+    const-string v11, "v_%05d.part"
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -11704,27 +11791,33 @@
 
     move/from16 v52, v7
 
-    filled-new-array/range {v29 .. v29}, [Ljava/lang/Object;
+    move-wide/from16 v53, v9
 
-    move-result-object v7
+    const/4 v7, 0x1
 
-    invoke-static {v12, v0, v7}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    new-array v9, v7, [Ljava/lang/Object;
 
-    move-result-object v0
+    const/4 v10, 0x0
 
-    invoke-direct {v4, v14, v0}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    aput-object v29, v9, v10
 
-    const/4 v0, 0x1
+    invoke-static {v4, v11, v9}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
-    invoke-direct {v11, v13, v4, v6, v0}, Lcom/reactnativecommunity/webview/NMDownloadManager$SegTask;-><init>(Ljava/lang/String;Ljava/io/File;Ljava/io/File;Z)V
+    move-result-object v4
 
-    invoke-virtual {v5, v11}, Ljava/util/concurrent/ConcurrentLinkedQueue;->add(Ljava/lang/Object;)Z
+    invoke-direct {v13, v14, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    invoke-direct {v0, v12, v13, v6, v7}, Lcom/reactnativecommunity/webview/NMDownloadManager$SegTask;-><init>(Ljava/lang/String;Ljava/io/File;Ljava/io/File;Z)V
+
+    invoke-virtual {v5, v0}, Ljava/util/concurrent/ConcurrentLinkedQueue;->add(Ljava/lang/Object;)Z
     :try_end_b
     .catchall {:try_start_b .. :try_end_b} :catchall_0
 
     move/from16 v4, v16
 
     move/from16 v7, v52
+
+    move-wide/from16 v9, v53
 
     .line 930
     :goto_d
@@ -11742,7 +11835,7 @@
 
     move-object/from16 v0, v51
 
-    goto :goto_c
+    goto/16 :goto_c
 
     .line 942
     :cond_1c
@@ -11754,6 +11847,8 @@
 
     move/from16 v52, v7
 
+    move-wide/from16 v53, v9
+
     move-object/from16 v48, v11
 
     move-object/from16 v49, v12
@@ -11762,145 +11857,151 @@
 
     move-wide/from16 v6, v26
 
-    const/4 v0, 0x0
+    const/4 v13, 0x0
 
     :goto_e
-    const-string v13, "_"
+    const-string v0, "_"
 
-    const-string v53, "a_"
+    const-string v55, "a_"
 
-    if-ge v0, v15, :cond_22
+    const/4 v3, 0x2
+
+    if-ge v13, v15, :cond_22
 
     .line 943
     :try_start_c
-    invoke-virtual {v1, v0}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
+    invoke-virtual {v1, v13}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
 
-    move-result-object v3
+    move-result-object v9
 
     .line 944
-    if-eqz v3, :cond_1d
+    if-eqz v9, :cond_1d
 
-    invoke-virtual {v3, v8}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+    invoke-virtual {v9, v8}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
-    move-result-object v3
+    move-result-object v9
 
     goto :goto_f
 
     :cond_1d
-    const/4 v3, 0x0
+    const/4 v9, 0x0
 
     .line 945
     :goto_f
-    if-nez v3, :cond_1e
+    if-nez v9, :cond_1e
 
-    move-object/from16 v16, v2
+    move-object/from16 v56, v2
 
-    move-object/from16 v54, v8
+    move-object/from16 v57, v8
 
-    move/from16 v55, v15
+    const/16 v16, 0x1
 
     goto/16 :goto_14
 
     .line 946
     :cond_1e
-    const/4 v11, 0x1
+    const/4 v10, 0x1
 
-    if-ne v15, v11, :cond_1f
+    if-ne v15, v10, :cond_1f
 
     :goto_10
-    move-object/from16 v12, v53
-
     goto :goto_11
 
     :cond_1f
-    new-instance v12, Ljava/lang/StringBuilder;
+    new-instance v10, Ljava/lang/StringBuilder;
 
-    invoke-direct {v12}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v12, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v12
+    move-result-object v10
 
-    invoke-virtual {v12, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    move-result-object v12
+    move-result-object v10
 
-    invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v12
+    move-result-object v0
 
-    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v53
+    move-result-object v55
 
     goto :goto_10
 
     .line 947
     :goto_11
-    const/4 v13, 0x0
+    const/4 v0, 0x0
 
     :goto_12
-    invoke-virtual {v3}, Lorg/json/JSONArray;->length()I
+    invoke-virtual {v9}, Lorg/json/JSONArray;->length()I
 
-    move-result v11
+    move-result v10
 
-    if-ge v13, v11, :cond_21
+    if-ge v0, v10, :cond_21
 
     .line 948
-    new-instance v11, Ljava/io/File;
+    new-instance v10, Ljava/io/File;
 
-    move-object/from16 v16, v2
+    sget-object v11, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
+    const-string v12, "%s%05d.ts"
 
-    move-object/from16 v54, v8
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    const-string v8, "%s%05d.ts"
+    move-result-object v16
 
-    move/from16 v55, v15
+    move-object/from16 v56, v2
 
-    invoke-static {v13}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    new-array v2, v3, [Ljava/lang/Object;
 
-    move-result-object v15
+    const/16 v17, 0x0
 
-    filled-new-array {v12, v15}, [Ljava/lang/Object;
+    aput-object v55, v2, v17
 
-    move-result-object v15
+    const/16 v18, 0x1
 
-    invoke-static {v2, v8, v15}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    aput-object v16, v2, v18
+
+    invoke-static {v11, v12, v2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-direct {v11, v14, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    invoke-direct {v10, v14, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
     .line 949
-    invoke-virtual {v11}, Ljava/io/File;->exists()Z
+    invoke-virtual {v10}, Ljava/io/File;->exists()Z
 
     move-result v2
 
     if-eqz v2, :cond_20
 
-    invoke-virtual {v11}, Ljava/io/File;->length()J
+    invoke-virtual {v10}, Ljava/io/File;->length()J
 
-    move-result-wide v26
+    move-result-wide v11
 
     const-wide/16 v19, 0x0
 
-    cmp-long v2, v26, v19
+    cmp-long v2, v11, v19
 
     if-lez v2, :cond_20
 
     .line 950
-    invoke-virtual {v11}, Ljava/io/File;->length()J
+    invoke-virtual {v10}, Ljava/io/File;->length()J
 
-    move-result-wide v26
+    move-result-wide v10
 
-    add-long v6, v6, v26
+    add-long/2addr v6, v10
 
     .line 951
     add-int/lit8 v4, v4, 0x1
 
-    move-object/from16 v26, v3
+    move-object/from16 v57, v8
+
+    const/4 v8, 0x2
+
+    const/16 v16, 0x1
 
     goto :goto_13
 
@@ -11908,92 +12009,94 @@
     :cond_20
     new-instance v2, Lcom/reactnativecommunity/webview/NMDownloadManager$SegTask;
 
-    invoke-virtual {v3, v13}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
+    invoke-virtual {v9, v0}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
 
-    move-result-object v8
+    move-result-object v11
 
-    new-instance v15, Ljava/io/File;
-
-    move-object/from16 v26, v3
+    new-instance v12, Ljava/io/File;
 
     sget-object v3, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    move/from16 v27, v4
+    move/from16 v26, v4
 
     const-string v4, "%s%05d.part"
 
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v27
+
     move-wide/from16 v28, v6
 
-    invoke-static {v13}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-object/from16 v57, v8
 
-    move-result-object v6
+    const/4 v8, 0x2
 
-    filled-new-array {v12, v6}, [Ljava/lang/Object;
+    new-array v6, v8, [Ljava/lang/Object;
 
-    move-result-object v6
+    const/4 v7, 0x0
+
+    aput-object v55, v6, v7
+
+    const/16 v16, 0x1
+
+    aput-object v27, v6, v16
 
     invoke-static {v3, v4, v6}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-direct {v15, v14, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    invoke-direct {v12, v14, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    const/4 v3, 0x0
-
-    invoke-direct {v2, v8, v15, v11, v3}, Lcom/reactnativecommunity/webview/NMDownloadManager$SegTask;-><init>(Ljava/lang/String;Ljava/io/File;Ljava/io/File;Z)V
+    invoke-direct {v2, v11, v12, v10, v7}, Lcom/reactnativecommunity/webview/NMDownloadManager$SegTask;-><init>(Ljava/lang/String;Ljava/io/File;Ljava/io/File;Z)V
 
     invoke-virtual {v5, v2}, Ljava/util/concurrent/ConcurrentLinkedQueue;->add(Ljava/lang/Object;)Z
 
-    move/from16 v4, v27
+    move/from16 v4, v26
 
     move-wide/from16 v6, v28
 
     .line 947
     :goto_13
-    add-int/lit8 v13, v13, 0x1
+    add-int/lit8 v0, v0, 0x1
 
-    move-object/from16 v2, v16
+    move-object/from16 v2, v56
 
-    move-object/from16 v3, v26
+    move-object/from16 v8, v57
 
-    move-object/from16 v8, v54
-
-    move/from16 v15, v55
-
-    const/4 v11, 0x1
+    const/4 v3, 0x2
 
     goto :goto_12
 
     :cond_21
-    move-object/from16 v16, v2
+    move-object/from16 v56, v2
 
-    move/from16 v27, v4
+    move/from16 v26, v4
 
     move-wide/from16 v28, v6
 
-    move-object/from16 v54, v8
+    move-object/from16 v57, v8
 
-    move/from16 v55, v15
+    const/16 v16, 0x1
 
     .line 942
     :goto_14
-    add-int/lit8 v0, v0, 0x1
+    add-int/lit8 v13, v13, 0x1
 
-    move-object/from16 v2, v16
+    move-object/from16 v2, v56
 
-    move-object/from16 v8, v54
-
-    move/from16 v15, v55
+    move-object/from16 v8, v57
 
     goto/16 :goto_e
 
     .line 957
     :cond_22
-    move-object/from16 v16, v2
+    move-object/from16 v56, v2
 
-    move-object/from16 v54, v8
+    move-object/from16 v57, v8
 
-    move/from16 v55, v15
+    const/4 v8, 0x2
+
+    const/16 v16, 0x1
 
     const-wide/16 v32, 0x0
 
@@ -12016,18 +12119,20 @@
     .line 959
     invoke-virtual {v5}, Ljava/util/concurrent/ConcurrentLinkedQueue;->size()I
 
-    move-result v0
+    move-result v2
 
     .line 960
-    if-lez v0, :cond_28
+    if-lez v2, :cond_29
 
     .line 961
-    new-instance v15, Ljava/util/concurrent/atomic/AtomicLong;
+    new-instance v13, Ljava/util/concurrent/atomic/AtomicLong;
 
-    invoke-direct {v15, v6, v7}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
+    invoke-direct {v13, v6, v7}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
 
     .line 962
     new-instance v12, Ljava/util/concurrent/atomic/AtomicLong;
+
+    move-wide/from16 v9, v53
 
     invoke-direct {v12, v9, v10}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
 
@@ -12046,32 +12151,32 @@
     .line 965
     new-instance v9, Ljava/util/concurrent/atomic/AtomicLong;
 
-    const-wide/16 v2, 0x0
+    const-wide/16 v3, 0x0
 
-    invoke-direct {v9, v2, v3}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
+    invoke-direct {v9, v3, v4}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
 
     .line 966
-    new-instance v8, Ljava/util/concurrent/atomic/AtomicLong;
+    new-instance v7, Ljava/util/concurrent/atomic/AtomicLong;
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v2
+    move-result-wide v3
 
-    invoke-direct {v8, v2, v3}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
+    invoke-direct {v7, v3, v4}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
 
     .line 967
-    new-instance v7, Ljava/util/concurrent/atomic/AtomicLong;
+    new-instance v6, Ljava/util/concurrent/atomic/AtomicLong;
 
-    const-wide/16 v2, 0x0
+    const-wide/16 v3, 0x0
 
-    invoke-direct {v7, v2, v3}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
+    invoke-direct {v6, v3, v4}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
 
     .line 968
-    new-instance v6, Ljava/util/concurrent/atomic/AtomicBoolean;
+    new-instance v4, Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    const/4 v4, 0x0
+    const/4 v3, 0x0
 
-    invoke-direct {v6, v4}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
+    invoke-direct {v4, v3}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
 
     .line 969
     filled-new-array/range {v51 .. v51}, [Ljava/lang/String;
@@ -12079,114 +12184,119 @@
     move-result-object v25
 
     .line 971
-    const/16 v2, 0x8
+    sget-boolean v17, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->sIsLiteMode:Z
 
-    invoke-static {v2, v0}, Ljava/lang/Math;->min(II)I
+    if-eqz v17, :cond_23
 
-    move-result v0
+    goto :goto_15
+
+    :cond_23
+    const/16 v8, 0x8
 
     .line 972
-    new-instance v3, Ljava/util/concurrent/CountDownLatch;
+    :goto_15
+    invoke-static {v8, v2}, Ljava/lang/Math;->min(II)I
 
-    invoke-direct {v3, v0}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
+    move-result v8
 
     .line 973
-    invoke-static {v0}, Ljava/util/concurrent/Executors;->newFixedThreadPool(I)Ljava/util/concurrent/ExecutorService;
+    new-instance v2, Ljava/util/concurrent/CountDownLatch;
 
-    move-result-object v2
+    invoke-direct {v2, v8}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
 
     .line 974
-    move-object/from16 v26, v1
+    move-object/from16 v26, v0
 
-    move v1, v4
+    invoke-static {v8}, Ljava/util/concurrent/Executors;->newFixedThreadPool(I)Ljava/util/concurrent/ExecutorService;
 
-    :goto_15
-    if-ge v1, v0, :cond_23
+    move-result-object v0
 
     .line 975
-    move/from16 v27, v0
+    move-object/from16 v27, v1
 
-    new-instance v0, Lcom/reactnativecommunity/webview/NMDownloadManager$6;
+    const/4 v1, 0x0
 
+    :goto_16
+    if-ge v1, v8, :cond_24
+
+    .line 976
     move/from16 v28, v1
 
-    move-object v1, v2
+    new-instance v1, Lcom/reactnativecommunity/webview/NMDownloadManager$6;
 
-    move-object/from16 v56, v16
+    move-object/from16 v29, v2
 
-    move-object v2, v0
+    move-object/from16 v58, v56
 
-    move-object/from16 v29, v3
+    move-object v2, v1
+
+    const/16 v17, 0x0
 
     move-object/from16 v3, p1
 
-    move/from16 v16, v4
+    move-object/from16 v30, v4
 
-    move-object v4, v6
+    move-object/from16 v31, v5
 
-    move-object/from16 v30, v5
+    move-object/from16 v33, v6
 
-    move-object/from16 v32, v6
-
-    move/from16 v31, v47
+    move/from16 v32, v47
 
     move/from16 v6, v44
 
-    move-object/from16 v33, v7
+    move-object/from16 v34, v7
 
     move-object v7, v11
 
-    move-object/from16 v34, v8
+    move/from16 v35, v8
 
-    move-object/from16 v57, v54
+    move-object/from16 v59, v57
 
     move-object/from16 v8, v36
 
-    move-object/from16 v35, v9
+    move-object/from16 v60, v46
 
-    move-object/from16 v58, v46
+    move-object/from16 v46, v9
 
-    move-object v9, v15
+    move-object v9, v13
 
-    move-object/from16 v46, v10
+    move-object/from16 v47, v10
 
-    move-object/from16 v59, v45
+    move-object/from16 v61, v45
 
     move-object/from16 v45, v21
 
     move-object v10, v12
 
-    move-object/from16 v47, v11
+    move-object/from16 v62, v48
 
-    move-object/from16 v60, v48
+    move-object/from16 v48, v11
 
-    move-object/from16 v11, v46
+    move-object/from16 v11, v47
 
-    move/from16 v48, v16
+    move-object/from16 v52, v12
 
-    move-object/from16 v61, v49
+    move-object/from16 v63, v49
 
-    move-object/from16 v49, v12
+    const/16 v49, 0x0
 
-    move/from16 v12, v31
+    move/from16 v12, v32
 
-    move-object/from16 v63, v13
+    move-object/from16 v64, v50
 
-    move-object/from16 v62, v50
+    move-object/from16 v50, v13
 
     move-object/from16 v13, v22
 
-    move-object/from16 v64, v14
+    move-object/from16 v65, v14
 
     move-object/from16 v14, v23
 
-    move-object/from16 v50, v15
-
-    move/from16 v65, v55
+    move/from16 v66, v15
 
     move-object/from16 v15, v24
 
-    move-object/from16 v16, v35
+    move-object/from16 v16, v46
 
     move-object/from16 v17, v34
 
@@ -12200,107 +12310,99 @@
 
     invoke-direct/range {v2 .. v21}, Lcom/reactnativecommunity/webview/NMDownloadManager$6;-><init>(Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/ConcurrentLinkedQueue;ILjava/util/concurrent/atomic/AtomicInteger;Lorg/json/JSONObject;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicInteger;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;Ljava/util/concurrent/atomic/AtomicLong;[J[Ljava/lang/String;Ljava/util/concurrent/CountDownLatch;)V
 
-    invoke-interface {v1, v0}, Ljava/util/concurrent/ExecutorService;->execute(Ljava/lang/Runnable;)V
+    invoke-interface {v0, v1}, Ljava/util/concurrent/ExecutorService;->execute(Ljava/lang/Runnable;)V
 
-    .line 974
-    add-int/lit8 v0, v28, 0x1
+    .line 975
+    add-int/lit8 v1, v28, 0x1
 
-    move-object v2, v1
+    move-object/from16 v2, v29
 
-    move-object/from16 v3, v29
+    move-object/from16 v4, v30
 
-    move-object/from16 v5, v30
+    move-object/from16 v5, v31
 
-    move-object/from16 v6, v32
+    move-object/from16 v6, v33
 
-    move-object/from16 v7, v33
+    move-object/from16 v7, v34
 
-    move-object/from16 v8, v34
-
-    move-object/from16 v9, v35
+    move/from16 v8, v35
 
     move-object/from16 v21, v45
 
-    move-object/from16 v10, v46
+    move-object/from16 v9, v46
 
-    move-object/from16 v11, v47
+    move-object/from16 v10, v47
 
-    move/from16 v4, v48
+    move-object/from16 v11, v48
 
-    move-object/from16 v12, v49
+    move-object/from16 v13, v50
 
-    move-object/from16 v15, v50
+    move-object/from16 v12, v52
 
-    move-object/from16 v16, v56
+    move-object/from16 v56, v58
 
-    move-object/from16 v54, v57
+    move-object/from16 v57, v59
 
-    move-object/from16 v46, v58
+    move-object/from16 v46, v60
 
-    move-object/from16 v45, v59
+    move-object/from16 v45, v61
 
-    move-object/from16 v48, v60
+    move-object/from16 v48, v62
 
-    move-object/from16 v49, v61
+    move-object/from16 v49, v63
 
-    move-object/from16 v50, v62
+    move-object/from16 v50, v64
 
-    move-object/from16 v13, v63
+    move-object/from16 v14, v65
 
-    move-object/from16 v14, v64
+    move/from16 v15, v66
 
-    move/from16 v55, v65
+    const/4 v3, 0x0
 
-    move v1, v0
+    const/16 v16, 0x1
 
-    move/from16 v0, v27
+    move/from16 v47, v32
 
-    move/from16 v47, v31
+    goto/16 :goto_16
 
-    goto/16 :goto_15
+    .line 1010
+    :cond_24
+    move-object/from16 v29, v2
 
-    .line 1009
-    :cond_23
-    move-object v1, v2
+    move-object/from16 v30, v4
 
-    move-object/from16 v29, v3
+    move-object/from16 v65, v14
 
-    move-object/from16 v32, v6
+    move/from16 v66, v15
 
-    move-object/from16 v63, v13
+    move-object/from16 v61, v45
 
-    move-object/from16 v64, v14
+    move-object/from16 v60, v46
 
-    move-object/from16 v56, v16
+    move/from16 v32, v47
 
-    move-object/from16 v59, v45
+    move-object/from16 v62, v48
 
-    move-object/from16 v58, v46
+    move-object/from16 v63, v49
 
-    move/from16 v31, v47
+    move-object/from16 v64, v50
 
-    move-object/from16 v60, v48
+    move-object/from16 v58, v56
 
-    move-object/from16 v61, v49
+    move-object/from16 v59, v57
 
-    move-object/from16 v62, v50
+    const/16 v49, 0x0
 
-    move-object/from16 v57, v54
-
-    move/from16 v65, v55
-
-    move/from16 v48, v4
-
-    move-object/from16 v50, v15
+    move-object/from16 v50, v13
 
     invoke-virtual/range {v29 .. v29}, Ljava/util/concurrent/CountDownLatch;->await()V
 
-    .line 1010
-    invoke-interface {v1}, Ljava/util/concurrent/ExecutorService;->shutdownNow()Ljava/util/List;
+    .line 1011
+    invoke-interface {v0}, Ljava/util/concurrent/ExecutorService;->shutdownNow()Ljava/util/List;
     :try_end_c
     .catchall {:try_start_c .. :try_end_c} :catchall_0
 
-    .line 1012
+    .line 1013
     move-object/from16 v1, p1
 
     :try_start_d
@@ -12310,7 +12412,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_27
+    if-nez v0, :cond_28
 
     iget-object v0, v1, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->canceled:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -12318,39 +12420,39 @@
 
     move-result v0
 
-    if-eqz v0, :cond_24
+    if-eqz v0, :cond_25
 
     move-object/from16 v2, p0
 
-    goto :goto_17
+    goto :goto_18
 
-    .line 1013
-    :cond_24
-    invoke-virtual/range {v32 .. v32}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+    .line 1014
+    :cond_25
+    invoke-virtual/range {v30 .. v30}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
     move-result v0
 
-    if-eqz v0, :cond_26
+    if-eqz v0, :cond_27
 
-    .line 1014
-    aget-object v0, v25, v48
+    .line 1015
+    aget-object v0, v25, v49
 
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
 
-    if-eqz v0, :cond_25
+    if-eqz v0, :cond_26
 
     const-string v0, "Download interrupted"
 
-    goto :goto_16
+    goto :goto_17
 
-    :cond_25
-    aget-object v0, v25, v48
+    :cond_26
+    aget-object v0, v25, v49
     :try_end_d
     .catchall {:try_start_d .. :try_end_d} :catchall_1
 
-    :goto_16
+    :goto_17
     move-object/from16 v2, p0
 
     :try_start_e
@@ -12358,16 +12460,16 @@
     :try_end_e
     .catchall {:try_start_e .. :try_end_e} :catchall_3
 
-    .line 1059
+    .line 1060
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v0, v2, v1}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    .line 1015
+    .line 1016
     return-void
 
-    .line 1017
-    :cond_26
+    .line 1018
+    :cond_27
     move-object/from16 v2, p0
 
     :try_start_f
@@ -12377,63 +12479,63 @@
     :try_end_f
     .catchall {:try_start_f .. :try_end_f} :catchall_3
 
-    goto :goto_18
+    goto :goto_19
 
-    .line 1012
-    :cond_27
+    .line 1013
+    :cond_28
     move-object/from16 v2, p0
 
-    .line 1059
-    :goto_17
+    .line 1060
+    :goto_18
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v0, v2, v1}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    .line 1012
+    .line 1013
     return-void
 
-    .line 1054
+    .line 1055
     :catchall_1
     move-exception v0
 
     move-object/from16 v2, p0
 
-    goto/16 :goto_28
+    goto/16 :goto_29
 
     .line 960
-    :cond_28
+    :cond_29
     move-object/from16 v2, p0
 
-    move-object/from16 v26, v1
+    move-object/from16 v26, v0
 
-    move-object/from16 v63, v13
+    move-object/from16 v27, v1
 
-    move-object/from16 v64, v14
+    move-object/from16 v65, v14
 
-    move-object/from16 v56, v16
+    move/from16 v66, v15
 
-    move-object/from16 v59, v45
+    move-object/from16 v61, v45
 
-    move-object/from16 v58, v46
+    move-object/from16 v60, v46
 
-    move/from16 v31, v47
+    move/from16 v32, v47
 
-    move-object/from16 v60, v48
+    move-object/from16 v62, v48
 
-    move-object/from16 v61, v49
+    move-object/from16 v63, v49
 
-    move-object/from16 v62, v50
+    move-object/from16 v64, v50
 
-    move-object/from16 v57, v54
+    move-object/from16 v58, v56
 
-    move/from16 v65, v55
+    move-object/from16 v59, v57
 
-    const/16 v48, 0x0
+    const/16 v49, 0x0
 
     move-object/from16 v1, p1
 
-    .line 1020
-    :goto_18
+    .line 1021
+    :goto_19
     :try_start_10
     iget-object v0, v1, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -12441,7 +12543,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_34
+    if-nez v0, :cond_35
 
     iget-object v0, v1, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->canceled:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -12449,17 +12551,17 @@
 
     move-result v0
 
-    if-eqz v0, :cond_29
+    if-eqz v0, :cond_2a
 
-    goto/16 :goto_24
+    goto/16 :goto_25
 
-    .line 1022
-    :cond_29
+    .line 1023
+    :cond_2a
     new-instance v15, Ljava/io/File;
 
     const-string v0, "video.m3u8"
 
-    move-object/from16 v3, v64
+    move-object/from16 v3, v65
 
     invoke-direct {v15, v3, v0}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
@@ -12469,21 +12571,21 @@
 
     move-result v0
 
-    if-nez v0, :cond_2a
+    if-nez v0, :cond_2b
 
     move-object/from16 v19, v39
 
-    goto :goto_19
+    goto :goto_1a
 
-    :cond_2a
+    :cond_2b
     move-object/from16 v19, v51
 
-    :goto_19
+    :goto_1a
     const-string v0, "videoKeyMethod"
 
     move-object/from16 v5, v51
 
-    move-object/from16 v4, v62
+    move-object/from16 v4, v64
 
     invoke-virtual {v4, v0, v5}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -12495,59 +12597,59 @@
 
     move-result-object v21
 
-    move/from16 v17, v31
+    move/from16 v17, v32
 
     move-object/from16 v18, v37
 
     invoke-static/range {v15 .. v21}, Lcom/reactnativecommunity/webview/NMDownloadManager;->writePlaylistM3u8(Ljava/io/File;Ljava/lang/String;ILorg/json/JSONArray;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1023
+    .line 1024
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 1024
+    .line 1025
     const-string v4, "#EXTM3U\n#EXT-X-VERSION:3\n"
 
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1025
+    .line 1026
     nop
 
-    .line 1026
-    move/from16 v4, v48
-
-    move v12, v4
-
-    :goto_1a
-    move/from16 v8, v65
-
-    if-ge v12, v8, :cond_32
-
     .line 1027
-    move-object/from16 v9, v26
+    const/4 v4, 0x0
+
+    const/4 v12, 0x0
+
+    :goto_1b
+    move/from16 v8, v66
+
+    if-ge v12, v8, :cond_33
+
+    .line 1028
+    move-object/from16 v9, v27
 
     invoke-virtual {v9, v12}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
 
     move-result-object v10
 
-    .line 1028
-    if-nez v10, :cond_2b
-
-    move-object/from16 v11, v57
-
-    goto :goto_1c
-
     .line 1029
-    :cond_2b
-    move-object/from16 v11, v57
+    if-nez v10, :cond_2c
+
+    move-object/from16 v11, v59
+
+    goto :goto_1d
+
+    .line 1030
+    :cond_2c
+    move-object/from16 v11, v59
 
     invoke-virtual {v10, v11}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
     move-result-object v13
 
-    .line 1030
-    if-eqz v13, :cond_2c
+    .line 1031
+    if-eqz v13, :cond_2d
 
     invoke-virtual {v13}, Lorg/json/JSONArray;->length()I
 
@@ -12555,53 +12657,53 @@
 
     move/from16 v16, v13
 
-    goto :goto_1b
+    goto :goto_1c
 
-    :cond_2c
-    move/from16 v16, v48
+    :cond_2d
+    const/16 v16, 0x0
 
-    .line 1031
-    :goto_1b
-    if-gtz v16, :cond_2d
-
-    .line 1026
+    .line 1032
     :goto_1c
+    if-gtz v16, :cond_2e
+
+    .line 1027
+    :goto_1d
     move-object/from16 v51, v5
 
-    move/from16 v65, v8
+    move/from16 v66, v8
 
-    move-object/from16 v26, v9
+    move-object/from16 v27, v9
+
+    move-object/from16 v21, v26
 
     move-object/from16 v13, v41
 
     move-object/from16 v9, v43
 
-    move-object/from16 v14, v58
+    move-object/from16 v14, v60
 
-    move-object/from16 v21, v63
+    goto/16 :goto_23
 
-    goto/16 :goto_22
-
-    .line 1032
-    :cond_2d
+    .line 1033
+    :cond_2e
     const/4 v4, 0x1
 
-    if-ne v8, v4, :cond_2e
+    if-ne v8, v4, :cond_2f
 
-    move-object/from16 v13, v53
+    move-object/from16 v14, v26
 
-    move-object/from16 v15, v56
+    move-object/from16 v13, v55
 
-    move-object/from16 v14, v63
+    move-object/from16 v15, v58
 
-    goto :goto_1d
+    goto :goto_1e
 
-    :cond_2e
+    :cond_2f
     new-instance v13, Ljava/lang/StringBuilder;
 
     invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
 
-    move-object/from16 v15, v56
+    move-object/from16 v15, v58
 
     invoke-virtual {v13, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -12611,7 +12713,7 @@
 
     move-result-object v13
 
-    move-object/from16 v14, v63
+    move-object/from16 v14, v26
 
     invoke-virtual {v13, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -12621,25 +12723,25 @@
 
     move-result-object v13
 
-    .line 1033
-    :goto_1d
-    if-ne v8, v4, :cond_2f
+    .line 1034
+    :goto_1e
+    if-ne v8, v4, :cond_30
 
     const-string v17, "audio.m3u8"
 
-    move/from16 v65, v8
+    move/from16 v66, v8
 
-    :goto_1e
+    :goto_1f
     move-object/from16 v4, v17
 
-    goto :goto_1f
+    goto :goto_20
 
-    :cond_2f
+    :cond_30
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    move/from16 v65, v8
+    move/from16 v66, v8
 
     const-string v8, "audio_"
 
@@ -12661,11 +12763,11 @@
 
     move-result-object v17
 
-    goto :goto_1e
+    goto :goto_1f
 
-    .line 1034
-    :goto_1f
-    move-object/from16 v8, v60
+    .line 1035
+    :goto_20
+    move-object/from16 v8, v62
 
     invoke-virtual {v10, v8, v5}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -12675,9 +12777,9 @@
 
     move-result v17
 
-    if-nez v17, :cond_30
+    if-nez v17, :cond_31
 
-    move-object/from16 v60, v8
+    move-object/from16 v62, v8
 
     new-instance v8, Ljava/lang/StringBuilder;
 
@@ -12691,9 +12793,9 @@
 
     move-result-object v8
 
-    move-object/from16 v26, v9
+    move-object/from16 v27, v9
 
-    move-object/from16 v9, v59
+    move-object/from16 v9, v61
 
     invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -12705,24 +12807,24 @@
 
     move-object/from16 v18, v8
 
-    goto :goto_20
+    goto :goto_21
 
-    :cond_30
-    move-object/from16 v60, v8
+    :cond_31
+    move-object/from16 v62, v8
 
-    move-object/from16 v26, v9
+    move-object/from16 v27, v9
 
-    move-object/from16 v9, v59
+    move-object/from16 v9, v61
 
     move-object/from16 v18, v5
 
-    .line 1035
-    :goto_20
+    .line 1036
+    :goto_21
     new-instance v8, Ljava/io/File;
 
     invoke-direct {v8, v3, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    move-object/from16 v59, v9
+    move-object/from16 v61, v9
 
     move-object/from16 v9, v40
 
@@ -12756,23 +12858,23 @@
 
     invoke-static/range {v14 .. v20}, Lcom/reactnativecommunity/webview/NMDownloadManager;->writePlaylistM3u8(Ljava/io/File;Ljava/lang/String;ILorg/json/JSONArray;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1036
+    .line 1037
     move-object/from16 v13, v41
 
-    move-object/from16 v14, v58
+    move-object/from16 v14, v60
 
     invoke-virtual {v10, v14, v13}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v15
 
-    .line 1037
+    .line 1038
     move-object/from16 v51, v5
 
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    move-object/from16 v56, v8
+    move-object/from16 v58, v8
 
     const-string v8, "Audio "
 
@@ -12790,25 +12892,25 @@
 
     move-result-object v5
 
-    move-object/from16 v8, v61
+    move-object/from16 v8, v63
 
     invoke-virtual {v10, v8, v5}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
-    .line 1038
-    if-nez v12, :cond_31
+    .line 1039
+    if-nez v12, :cond_32
 
     const-string v10, "YES"
 
-    goto :goto_21
+    goto :goto_22
 
-    :cond_31
+    :cond_32
     const-string v10, "NO"
 
-    .line 1039
-    :goto_21
-    move-object/from16 v61, v8
+    .line 1040
+    :goto_22
+    move-object/from16 v63, v8
 
     const-string v8, "#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"aac\",LANGUAGE=\""
 
@@ -12822,7 +12924,7 @@
 
     const-string v15, "\",NAME=\""
 
-    .line 1040
+    .line 1041
     invoke-virtual {v8, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v8
@@ -12833,7 +12935,7 @@
 
     const-string v8, "\",AUTOSELECT=YES,DEFAULT="
 
-    .line 1041
+    .line 1042
     invoke-virtual {v5, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
@@ -12844,7 +12946,7 @@
 
     const-string v8, ",URI=\""
 
-    .line 1042
+    .line 1043
     invoke-virtual {v5, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
@@ -12857,51 +12959,51 @@
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1043
+    .line 1044
     const/4 v4, 0x1
 
-    .line 1026
-    :goto_22
+    .line 1027
+    :goto_23
     add-int/lit8 v12, v12, 0x1
 
     move-object/from16 v43, v9
 
-    move-object/from16 v57, v11
+    move-object/from16 v59, v11
 
     move-object/from16 v41, v13
 
-    move-object/from16 v58, v14
+    move-object/from16 v60, v14
 
-    move-object/from16 v63, v21
+    move-object/from16 v26, v21
 
     move-object/from16 v5, v51
 
-    goto/16 :goto_1a
-
-    .line 1045
-    :cond_32
-    if-eqz v4, :cond_33
+    goto/16 :goto_1b
 
     .line 1046
+    :cond_33
+    if-eqz v4, :cond_34
+
+    .line 1047
     const-string v4, "#EXT-X-STREAM-INF:BANDWIDTH=1200000,AUDIO=\"aac\"\n"
 
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    goto :goto_23
+    goto :goto_24
 
-    .line 1048
-    :cond_33
+    .line 1049
+    :cond_34
     const-string v4, "#EXT-X-STREAM-INF:BANDWIDTH=1200000\n"
 
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1050
-    :goto_23
+    .line 1051
+    :goto_24
     const-string v4, "video.m3u8\n"
 
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1051
+    .line 1052
     new-instance v4, Ljava/io/File;
 
     const-string v5, "master.m3u8"
@@ -12914,39 +13016,39 @@
 
     invoke-static {v4, v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->writeUtf8(Ljava/io/File;Ljava/lang/String;)V
 
-    .line 1053
+    .line 1054
     invoke-static {v2, v6, v7}, Lcom/reactnativecommunity/webview/NMDownloadManager;->finalizeMetaSuccess(Ljava/lang/String;J)V
     :try_end_10
     .catchall {:try_start_10 .. :try_end_10} :catchall_3
 
-    goto :goto_2a
+    goto :goto_2b
 
-    .line 1059
-    :cond_34
-    :goto_24
-    sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 1020
-    return-void
-
-    .line 913
+    .line 1060
     :cond_35
-    move-object/from16 v2, p0
-
-    move-object v1, v7
-
-    .line 1059
     :goto_25
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v0, v2, v1}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
 
+    .line 1021
+    return-void
+
+    .line 913
+    :cond_36
+    move-object/from16 v2, p0
+
+    move-object v1, v7
+
+    .line 1060
+    :goto_26
+    sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-virtual {v0, v2, v1}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
+
     .line 913
     return-void
 
-    .line 1054
+    .line 1055
     :catchall_2
     move-exception v0
 
@@ -12954,16 +13056,16 @@
 
     move-object v1, v7
 
-    goto :goto_28
+    goto :goto_29
 
     .line 871
-    :cond_36
+    :cond_37
     move-object v2, v1
 
     move-object v1, v15
 
     .line 872
-    :goto_26
+    :goto_27
     :try_start_11
     const-string v0, "No stream segments found"
 
@@ -12971,7 +13073,7 @@
     :try_end_11
     .catchall {:try_start_11 .. :try_end_11} :catchall_3
 
-    .line 1059
+    .line 1060
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v0, v2, v1}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
@@ -12979,20 +13081,20 @@
     .line 873
     return-void
 
-    .line 1054
+    .line 1055
     :catchall_3
     move-exception v0
 
-    goto :goto_28
+    goto :goto_29
 
     .line 839
-    :cond_37
+    :cond_38
     move-object v2, v1
 
     move-object v1, v15
 
-    .line 1059
-    :goto_27
+    .line 1060
+    :goto_28
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v0, v2, v1}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
@@ -13000,7 +13102,7 @@
     .line 839
     return-void
 
-    .line 1054
+    .line 1055
     :catchall_4
     move-exception v0
 
@@ -13008,8 +13110,8 @@
 
     move-object v1, v15
 
-    .line 1055
-    :goto_28
+    .line 1056
+    :goto_29
     :try_start_12
     iget-object v3, v1, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->paused:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -13017,7 +13119,7 @@
 
     move-result v3
 
-    if-nez v3, :cond_39
+    if-nez v3, :cond_3a
 
     iget-object v3, v1, Lcom/reactnativecommunity/webview/NMDownloadManager$JobControl;->canceled:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -13025,43 +13127,43 @@
 
     move-result v3
 
-    if-nez v3, :cond_39
+    if-nez v3, :cond_3a
 
-    .line 1056
+    .line 1057
     invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     move-result-object v3
 
-    if-eqz v3, :cond_38
+    if-eqz v3, :cond_39
 
     invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     move-result-object v0
 
-    goto :goto_29
+    goto :goto_2a
 
-    :cond_38
+    :cond_39
     const-string v0, "Download failed"
 
-    :goto_29
+    :goto_2a
     invoke-static {v2, v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->markError(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_12
     .catchall {:try_start_12 .. :try_end_12} :catchall_5
 
-    .line 1059
-    :cond_39
-    :goto_2a
+    .line 1060
+    :cond_3a
+    :goto_2b
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sActiveJobs:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v0, v2, v1}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    .line 1060
+    .line 1061
     nop
 
-    .line 1061
+    .line 1062
     return-void
 
-    .line 1059
+    .line 1060
     :catchall_5
     move-exception v0
 
@@ -13069,7 +13171,7 @@
 
     invoke-virtual {v3, v2, v1}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    .line 1060
+    .line 1061
     throw v0
 .end method
 
@@ -13112,21 +13214,21 @@
 .method private static saveIndexLocked()V
     .locals 5
 
-    .line 1710
+    .line 1712
     sget-object v0, Lcom/reactnativecommunity/webview/NMDownloadManager;->sRootDir:Ljava/io/File;
 
     if-nez v0, :cond_0
 
     return-void
 
-    .line 1712
+    .line 1714
     :cond_0
     :try_start_0
     new-instance v0, Lorg/json/JSONArray;
 
     invoke-direct {v0}, Lorg/json/JSONArray;-><init>()V
 
-    .line 1713
+    .line 1715
     sget-object v1, Lcom/reactnativecommunity/webview/NMDownloadManager;->sOrder:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
@@ -13146,7 +13248,7 @@
 
     check-cast v2, Ljava/lang/String;
 
-    .line 1714
+    .line 1716
     sget-object v3, Lcom/reactnativecommunity/webview/NMDownloadManager;->sItems:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v3, v2}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
@@ -13155,16 +13257,16 @@
 
     check-cast v2, Lorg/json/JSONObject;
 
-    .line 1715
+    .line 1717
     if-eqz v2, :cond_1
 
     invoke-virtual {v0, v2}, Lorg/json/JSONArray;->put(Ljava/lang/Object;)Lorg/json/JSONArray;
 
-    .line 1716
+    .line 1718
     :cond_1
     goto :goto_0
 
-    .line 1717
+    .line 1719
     :cond_2
     new-instance v1, Ljava/io/File;
 
@@ -13174,7 +13276,7 @@
 
     invoke-direct {v1, v2, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    .line 1718
+    .line 1720
     new-instance v2, Ljava/io/File;
 
     sget-object v3, Lcom/reactnativecommunity/webview/NMDownloadManager;->sRootDir:Ljava/io/File;
@@ -13183,14 +13285,14 @@
 
     invoke-direct {v2, v3, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    .line 1719
+    .line 1721
     invoke-virtual {v0}, Lorg/json/JSONArray;->toString()Ljava/lang/String;
 
     move-result-object v0
 
     invoke-static {v1, v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->writeUtf8(Ljava/io/File;Ljava/lang/String;)V
 
-    .line 1720
+    .line 1722
     invoke-virtual {v2}, Ljava/io/File;->exists()Z
 
     move-result v0
@@ -13199,7 +13301,7 @@
 
     invoke-virtual {v2}, Ljava/io/File;->delete()Z
 
-    .line 1721
+    .line 1723
     :cond_3
     invoke-virtual {v1, v2}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
     :try_end_0
@@ -13207,14 +13309,14 @@
 
     goto :goto_1
 
-    .line 1722
+    .line 1724
     :catchall_0
     move-exception v0
 
     :goto_1
     nop
 
-    .line 1723
+    .line 1725
     return-void
 .end method
 
@@ -13617,7 +13719,7 @@
 
     .line 467
     :cond_3
-    move v13, v10
+    const/4 v13, 0x0
 
     :goto_2
     goto :goto_3
@@ -13635,7 +13737,7 @@
     .line 466
     move-wide v11, v8
 
-    move v13, v10
+    const/4 v13, 0x0
 
     goto :goto_3
 
@@ -13643,7 +13745,7 @@
     :cond_4
     move-wide v11, v8
 
-    move v13, v10
+    const/4 v13, 0x0
 
     :goto_3
     cmp-long v0, v6, v11
@@ -13823,9 +13925,9 @@
 
     move-result-wide v4
 
-    long-to-int v4, v4
+    long-to-int v5, v4
 
-    invoke-virtual {v2, v3, v10, v4}, Ljava/io/RandomAccessFile;->read([BII)I
+    invoke-virtual {v2, v3, v10, v5}, Ljava/io/RandomAccessFile;->read([BII)I
 
     move-result v4
 
@@ -13994,7 +14096,7 @@
 .method public static showOfflineWebView(Landroid/app/Activity;)V
     .locals 2
 
-    .line 1810
+    .line 1812
     if-eqz p0, :cond_3
 
     invoke-virtual {p0}, Landroid/app/Activity;->isFinishing()Z
@@ -14005,16 +14107,16 @@
 
     goto :goto_1
 
-    .line 1811
+    .line 1813
     :cond_0
     invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->init(Landroid/content/Context;)V
 
-    .line 1812
+    .line 1814
     invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->getServerUrl()Ljava/lang/String;
 
     move-result-object v0
 
-    .line 1813
+    .line 1815
     if-eqz v0, :cond_2
 
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
@@ -14025,7 +14127,7 @@
 
     goto :goto_0
 
-    .line 1814
+    .line 1816
     :cond_1
     new-instance v1, Lcom/reactnativecommunity/webview/NMDownloadManager$12;
 
@@ -14033,15 +14135,15 @@
 
     invoke-virtual {p0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
-    .line 1882
+    .line 1884
     return-void
 
-    .line 1813
+    .line 1815
     :cond_2
     :goto_0
     return-void
 
-    .line 1810
+    .line 1812
     :cond_3
     :goto_1
     return-void
@@ -14163,9 +14265,9 @@
     if-lez v7, :cond_7
 
     .line 543
-    move v4, v6
+    const/4 v4, 0x0
 
-    move v7, v4
+    const/4 v7, 0x0
 
     :goto_0
     invoke-virtual {v2}, Lorg/json/JSONArray;->length()I
@@ -14255,7 +14357,7 @@
     invoke-static {v7, v9}, Lcom/reactnativecommunity/webview/NMDownloadManager;->writeUtf8(Ljava/io/File;Ljava/lang/String;)V
 
     .line 552
-    move v7, v5
+    const/4 v7, 0x1
 
     .line 554
     :cond_5
@@ -14383,13 +14485,13 @@
     .line 567
     invoke-virtual {v3, v1}, Lorg/json/JSONArray;->put(Ljava/lang/Object;)Lorg/json/JSONArray;
 
-    move v7, v5
+    const/4 v7, 0x1
 
     goto :goto_2
 
     .line 570
     :cond_8
-    move v7, v6
+    const/4 v7, 0x0
 
     :cond_9
     :goto_2
@@ -14429,11 +14531,11 @@
     if-lez v8, :cond_c
 
     .line 576
-    move v2, v6
+    const/4 v2, 0x0
 
-    move v8, v2
+    const/4 v8, 0x0
 
-    move v9, v8
+    const/4 v9, 0x0
 
     :goto_3
     invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
@@ -14479,7 +14581,7 @@
     add-int/2addr v8, v9
 
     .line 581
-    move v9, v5
+    const/4 v9, 0x1
 
     .line 576
     :cond_b
@@ -14503,15 +14605,15 @@
     move-result v8
 
     .line 586
-    move v9, v5
+    const/4 v9, 0x1
 
     goto :goto_5
 
     .line 588
     :cond_d
-    move v8, v6
+    const/4 v8, 0x0
 
-    move v9, v8
+    const/4 v9, 0x0
 
     :cond_e
     :goto_5
@@ -14524,7 +14626,7 @@
     goto :goto_6
 
     :cond_f
-    move v1, v6
+    const/4 v1, 0x0
 
     :goto_6
     add-int/2addr v1, v8
@@ -14540,7 +14642,7 @@
 
     if-nez v1, :cond_10
 
-    move v1, v5
+    const/4 v1, 0x1
 
     .line 591
     :cond_10
@@ -14557,12 +14659,12 @@
 
     if-nez v4, :cond_11
 
-    move v4, v5
+    const/4 v4, 0x1
 
     goto :goto_7
 
     :cond_11
-    move v4, v6
+    const/4 v4, 0x0
 
     .line 594
     :goto_7
@@ -15079,12 +15181,12 @@
 .method public static tryGoOnline(Landroid/app/Activity;)V
     .locals 1
 
-    .line 1885
+    .line 1887
     if-nez p0, :cond_0
 
     return-void
 
-    .line 1886
+    .line 1888
     :cond_0
     invoke-static {p0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->isNetworkOnline(Landroid/content/Context;)Z
 
@@ -15092,17 +15194,17 @@
 
     if-nez v0, :cond_1
 
-    .line 1887
+    .line 1889
     new-instance v0, Lcom/reactnativecommunity/webview/NMDownloadManager$13;
 
     invoke-direct {v0, p0}, Lcom/reactnativecommunity/webview/NMDownloadManager$13;-><init>(Landroid/app/Activity;)V
 
     invoke-virtual {p0, v0}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
-    .line 1893
+    .line 1895
     return-void
 
-    .line 1895
+    .line 1897
     :cond_1
     new-instance v0, Lcom/reactnativecommunity/webview/NMDownloadManager$14;
 
@@ -15110,21 +15212,21 @@
 
     invoke-virtual {p0, v0}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
-    .line 1911
+    .line 1913
     return-void
 .end method
 
 .method private static unescapeBasicHtml(Ljava/lang/String;)Ljava/lang/String;
     .locals 2
 
-    .line 1941
+    .line 1943
     if-nez p0, :cond_0
 
     const-string p0, ""
 
     return-object p0
 
-    .line 1942
+    .line 1944
     :cond_0
     const-string v0, "&lt;"
 
@@ -15134,7 +15236,7 @@
 
     move-result-object p0
 
-    .line 1943
+    .line 1945
     const-string v0, "&gt;"
 
     const-string v1, ">"
@@ -15143,7 +15245,7 @@
 
     move-result-object p0
 
-    .line 1944
+    .line 1946
     const-string v0, "&amp;"
 
     const-string v1, "&"
@@ -15152,7 +15254,7 @@
 
     move-result-object p0
 
-    .line 1945
+    .line 1947
     const-string v0, "&quot;"
 
     const-string v1, "\""
@@ -15161,7 +15263,7 @@
 
     move-result-object p0
 
-    .line 1946
+    .line 1948
     const-string v0, "&#39;"
 
     const-string v1, "\'"
@@ -15170,47 +15272,47 @@
 
     move-result-object p0
 
-    .line 1947
+    .line 1949
     const-string v0, "&apos;"
 
     invoke-virtual {p0, v0, v1}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
     move-result-object p0
 
-    .line 1942
+    .line 1944
     return-object p0
 .end method
 
 .method private static updateProgress(Lorg/json/JSONObject;JIIJJ[JZ)V
     .locals 1
 
-    .line 1630
+    .line 1632
     :try_start_0
     const-string v0, "downloadedBytes"
 
     invoke-virtual {p0, v0, p1, p2}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1631
+    .line 1633
     const-string v0, "completedSegs"
 
     invoke-virtual {p0, v0, p3}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
 
-    .line 1632
+    .line 1634
     const-string p3, "totalSegs"
 
     invoke-virtual {p0, p3, p4}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
 
-    .line 1633
+    .line 1635
     const-string p3, "speedBps"
 
     invoke-virtual {p0, p3, p5, p6}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1634
+    .line 1636
     const-string p3, "etaSec"
 
     invoke-virtual {p0, p3, p7, p8}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1635
+    .line 1637
     const-string p3, "estTotalBytes"
 
     const-wide/16 p4, 0x0
@@ -15219,16 +15321,16 @@
 
     move-result-wide p3
 
-    cmp-long p3, p3, p1
+    cmp-long p5, p3, p1
 
-    if-gez p3, :cond_0
+    if-gez p5, :cond_0
 
-    .line 1636
+    .line 1638
     const-string p3, "estTotalBytes"
 
     invoke-virtual {p0, p3, p1, p2}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1638
+    .line 1640
     :cond_0
     const-string p1, "updatedAt"
 
@@ -15238,12 +15340,12 @@
 
     invoke-virtual {p0, p1, p2, p3}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 1639
+    .line 1641
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide p0
 
-    .line 1640
+    .line 1642
     const/4 p2, 0x0
 
     if-nez p10, :cond_1
@@ -15254,26 +15356,26 @@
 
     const-wide/16 p5, 0x5dc
 
-    cmp-long p3, p3, p5
+    cmp-long p7, p3, p5
 
-    if-ltz p3, :cond_2
+    if-ltz p7, :cond_2
 
-    .line 1641
+    .line 1643
     :cond_1
     aput-wide p0, p9, p2
 
-    .line 1642
+    .line 1644
     sget-object p0, Lcom/reactnativecommunity/webview/NMDownloadManager;->INDEX_LOCK:Ljava/lang/Object;
 
     monitor-enter p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    .line 1643
+    .line 1645
     :try_start_1
     invoke-static {}, Lcom/reactnativecommunity/webview/NMDownloadManager;->saveIndexLocked()V
 
-    .line 1644
+    .line 1646
     monitor-exit p0
 
     goto :goto_0
@@ -15290,7 +15392,7 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    .line 1646
+    .line 1648
     :catchall_1
     move-exception p0
 
@@ -15298,7 +15400,7 @@
     :goto_0
     nop
 
-    .line 1647
+    .line 1649
     return-void
 .end method
 
@@ -15310,7 +15412,7 @@
         }
     .end annotation
 
-    .line 1077
+    .line 1078
     move v0, p2
 
     move-object v1, p3
@@ -15319,25 +15421,25 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 1078
+    .line 1079
     const-string v3, "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-PLAYLIST-TYPE:VOD\n"
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1079
+    .line 1080
     nop
 
-    .line 1080
-    const/4 v3, 0x0
+    .line 1081
+    const-wide/high16 v3, 0x4018000000000000L    # 6.0
 
-    const-wide/high16 v4, 0x4018000000000000L    # 6.0
+    const/4 v5, 0x0
 
     const-wide/high16 v6, 0x4024000000000000L    # 10.0
 
     if-eqz v1, :cond_1
 
-    .line 1081
-    move v8, v3
+    .line 1082
+    const/4 v8, 0x0
 
     :goto_0
     if-ge v8, v0, :cond_1
@@ -15348,25 +15450,25 @@
 
     if-ge v8, v9, :cond_1
 
-    .line 1082
-    invoke-virtual {p3, v8, v4, v5}, Lorg/json/JSONArray;->optDouble(ID)D
+    .line 1083
+    invoke-virtual {p3, v8, v3, v4}, Lorg/json/JSONArray;->optDouble(ID)D
 
     move-result-wide v9
 
-    .line 1083
+    .line 1084
     cmpl-double v11, v9, v6
 
     if-lez v11, :cond_0
 
     move-wide v6, v9
 
-    .line 1081
+    .line 1082
     :cond_0
     add-int/lit8 v8, v8, 0x1
 
     goto :goto_0
 
-    .line 1086
+    .line 1087
     :cond_1
     const-string v8, "#EXT-X-TARGETDURATION:"
 
@@ -15388,14 +15490,14 @@
 
     invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1087
+    .line 1088
     invoke-virtual/range {p4 .. p4}, Ljava/lang/String;->isEmpty()Z
 
     move-result v6
 
     if-nez v6, :cond_4
 
-    .line 1088
+    .line 1089
     const-string v6, "#EXT-X-KEY:METHOD="
 
     invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
@@ -15436,7 +15538,7 @@
 
     invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1089
+    .line 1090
     invoke-virtual/range {p6 .. p6}, Ljava/lang/String;->isEmpty()Z
 
     move-result v6
@@ -15453,102 +15555,106 @@
 
     invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1090
+    .line 1091
     :cond_3
     const-string v6, "\n"
 
     invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1092
+    .line 1093
     :cond_4
-    nop
+    const/4 v6, 0x0
 
     :goto_2
-    if-ge v3, v0, :cond_6
+    if-ge v6, v0, :cond_6
 
-    .line 1093
+    .line 1094
     if-eqz v1, :cond_5
 
     invoke-virtual {p3}, Lorg/json/JSONArray;->length()I
 
-    move-result v6
+    move-result v7
 
-    if-ge v3, v6, :cond_5
+    if-ge v6, v7, :cond_5
 
-    invoke-virtual {p3, v3, v4, v5}, Lorg/json/JSONArray;->optDouble(ID)D
+    invoke-virtual {p3, v6, v3, v4}, Lorg/json/JSONArray;->optDouble(ID)D
 
-    move-result-wide v6
+    move-result-wide v7
 
     goto :goto_3
 
     :cond_5
-    move-wide v6, v4
+    move-wide v7, v3
 
-    .line 1094
+    .line 1095
     :goto_3
-    const-string v8, "#EXTINF:"
+    const-string v9, "#EXTINF:"
 
-    invoke-virtual {v2, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v8
+    move-result-object v9
 
-    sget-object v9, Ljava/util/Locale;->US:Ljava/util/Locale;
+    sget-object v10, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    invoke-static {v6, v7}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+    invoke-static {v7, v8}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
-    move-result-object v6
+    move-result-object v7
 
-    filled-new-array {v6}, [Ljava/lang/Object;
+    const/4 v8, 0x1
 
-    move-result-object v6
+    new-array v11, v8, [Ljava/lang/Object;
+
+    aput-object v7, v11, v5
 
     const-string v7, "%.6f"
 
-    invoke-static {v9, v7, v6}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v6
-
-    const-string v7, ",\n"
-
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 1095
-    sget-object v6, Ljava/util/Locale;->US:Ljava/util/Locale;
-
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v10, v7, v11}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v7
 
-    move-object v8, p1
-
-    filled-new-array {p1, v7}, [Ljava/lang/Object;
+    invoke-virtual {v9, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v7
 
-    const-string v9, "%s%05d.ts\n"
+    const-string v9, ",\n"
 
-    invoke-static {v6, v9, v7}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v6
+    .line 1096
+    sget-object v7, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 1092
-    add-int/lit8 v3, v3, 0x1
+    move-result-object v9
+
+    const/4 v10, 0x2
+
+    new-array v10, v10, [Ljava/lang/Object;
+
+    aput-object p1, v10, v5
+
+    aput-object v9, v10, v8
+
+    const-string v8, "%s%05d.ts\n"
+
+    invoke-static {v7, v8, v10}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v2, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 1093
+    add-int/lit8 v6, v6, 0x1
 
     goto :goto_2
 
-    .line 1097
+    .line 1098
     :cond_6
     const-string v0, "#EXT-X-ENDLIST\n"
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1098
+    .line 1099
     invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
@@ -15557,7 +15663,7 @@
 
     invoke-static {p0, v0}, Lcom/reactnativecommunity/webview/NMDownloadManager;->writeUtf8(Ljava/io/File;Ljava/lang/String;)V
 
-    .line 1099
+    .line 1100
     return-void
 .end method
 
@@ -15569,14 +15675,14 @@
         }
     .end annotation
 
-    .line 1735
+    .line 1737
     new-instance v0, Ljava/io/FileOutputStream;
 
     const/4 v1, 0x0
 
     invoke-direct {v0, p0, v1}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;Z)V
 
-    .line 1736
+    .line 1738
     :try_start_0
     sget-object p0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
@@ -15588,13 +15694,13 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1737
+    .line 1739
     invoke-virtual {v0}, Ljava/io/FileOutputStream;->close()V
 
-    .line 1738
+    .line 1740
     return-void
 
-    .line 1735
+    .line 1737
     :catchall_0
     move-exception p0
 

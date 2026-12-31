@@ -307,7 +307,7 @@
     .locals 5
 
     .line 29
-    const-string v0, "https://net52.cc"
+    const-string v0, "https://net89.cc"
 
     sget-boolean v1, Lcom/reactnativecommunity/webview/UIEnhancer;->sCookieInitialized:Z
 
@@ -344,7 +344,7 @@
     if-eqz v3, :cond_1
 
     .line 35
-    const-string v3, "t_hash_t=; path=/; domain=net52.cc; expires=Thu, 01-Jan-1970 00:00:00 GMT"
+    const-string v3, "t_hash_t=; path=/; domain=net89.cc; expires=Thu, 01-Jan-1970 00:00:00 GMT"
 
     invoke-virtual {v1, v0, v3}, Landroid/webkit/CookieManager;->setCookie(Ljava/lang/String;Ljava/lang/String;)V
 

@@ -256,7 +256,7 @@
     goto :goto_0
 
     :cond_1
-    move v2, v1
+    const/4 v2, 0x0
 
     :goto_0
     invoke-virtual {v0, v2}, Landroid/view/ViewPropertyAnimator;->rotation(F)Landroid/view/ViewPropertyAnimator;
@@ -910,7 +910,7 @@
     invoke-direct {v4, v8}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 1303
-    const-string v5, "Version 3.8.0 (Build 380)"
+    const-string v5, "Version 3.8.6 (Build 386)"
 
     invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -938,7 +938,7 @@
     invoke-direct {v3, v8}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 1310
-    const-string v4, "\u2713 Stable"
+    const-string v4, "\u2713 Beta 2"
 
     invoke-virtual {v3, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -1435,22 +1435,22 @@
 .method private static buildAppInfoSpecRow(Landroid/content/Context;IIIILjava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;)Landroid/widget/LinearLayout;
     .locals 4
 
-    .line 1613
+    .line 1629
     new-instance v0, Landroid/widget/LinearLayout;
 
     invoke-direct {v0, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 1614
+    .line 1630
     const/4 v1, 0x0
 
     invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 1615
+    .line 1631
     const/16 v2, 0x10
 
     invoke-virtual {v0, v2}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    .line 1616
+    .line 1632
     const/high16 v2, 0x41800000    # 16.0f
 
     invoke-static {p0, v2}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -1463,15 +1463,15 @@
 
     move-result v3
 
-    .line 1617
+    .line 1633
     invoke-virtual {v0, v2, v3, v2, v3}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    .line 1619
+    .line 1635
     new-instance v2, Landroid/widget/FrameLayout;
 
     invoke-direct {v2, p0}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
-    .line 1620
+    .line 1636
     const/high16 v3, 0x41200000    # 10.0f
 
     invoke-static {p0, p2, p3, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->makeGlassShape(Landroid/content/Context;IIF)Landroid/graphics/drawable/GradientDrawable;
@@ -1480,14 +1480,14 @@
 
     invoke-virtual {v2, p2}, Landroid/widget/FrameLayout;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 1621
+    .line 1637
     new-instance p2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;
 
     invoke-direct {p2, p0, p1, p4}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;-><init>(Landroid/content/Context;II)V
 
     new-instance p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    .line 1622
+    .line 1638
     const/high16 p3, 0x41900000    # 18.0f
 
     invoke-static {p0, p3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -1502,10 +1502,10 @@
 
     invoke-direct {p1, p4, p3, v3}, Landroid/widget/FrameLayout$LayoutParams;-><init>(III)V
 
-    .line 1621
+    .line 1637
     invoke-virtual {v2, p2, p1}, Landroid/widget/FrameLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1623
+    .line 1639
     new-instance p1, Landroid/widget/LinearLayout$LayoutParams;
 
     const/high16 p2, 0x42180000    # 38.0f
@@ -1520,7 +1520,7 @@
 
     invoke-direct {p1, p3, p2}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
-    .line 1624
+    .line 1640
     const/high16 p2, 0x41600000    # 14.0f
 
     invoke-static {p0, p2}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -1529,64 +1529,64 @@
 
     iput p2, p1, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    .line 1625
+    .line 1641
     invoke-virtual {v0, v2, p1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1627
+    .line 1643
     new-instance p1, Landroid/widget/LinearLayout;
 
     invoke-direct {p1, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 1628
+    .line 1644
     const/4 p2, 0x1
 
     invoke-virtual {p1, p2}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 1629
+    .line 1645
     new-instance p2, Landroid/widget/TextView;
 
     invoke-direct {p2, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 1630
+    .line 1646
     invoke-virtual {p2, p5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 1631
+    .line 1647
     const/high16 p3, 0x41780000    # 15.5f
 
     invoke-virtual {p2, p3}, Landroid/widget/TextView;->setTextSize(F)V
 
-    .line 1632
+    .line 1648
     sget-object p3, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
 
     invoke-virtual {p2, p3}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 1633
+    .line 1649
     iget p3, p7, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textPrimary:I
 
     invoke-virtual {p2, p3}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 1634
+    .line 1650
     invoke-virtual {p1, p2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1636
+    .line 1652
     new-instance p2, Landroid/widget/TextView;
 
     invoke-direct {p2, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 1637
+    .line 1653
     invoke-virtual {p2, p6}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 1638
+    .line 1654
     const/high16 p3, 0x41500000    # 13.0f
 
     invoke-virtual {p2, p3}, Landroid/widget/TextView;->setTextSize(F)V
 
-    .line 1639
+    .line 1655
     iget p3, p7, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textSecondary:I
 
     invoke-virtual {p2, p3}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 1640
+    .line 1656
     const/high16 p3, 0x40000000    # 2.0f
 
     invoke-static {p0, p3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -1595,10 +1595,10 @@
 
     invoke-virtual {p2, v1, p0, v1, v1}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 1641
+    .line 1657
     invoke-virtual {p1, p2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1642
+    .line 1658
     new-instance p0, Landroid/widget/LinearLayout$LayoutParams;
 
     const/4 p2, -0x2
@@ -1609,7 +1609,7 @@
 
     invoke-virtual {v0, p1, p0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1643
+    .line 1659
     return-object v0
 .end method
 
@@ -1725,11 +1725,11 @@
 
     move-result-object v0
 
-    const-class v13, Landroid/app/Activity;
+    new-array v13, v12, [Ljava/lang/Class;
 
-    filled-new-array {v13}, [Ljava/lang/Class;
+    const-class v14, Landroid/app/Activity;
 
-    move-result-object v13
+    aput-object v14, v13, v4
 
     .line 1406
     invoke-virtual {v0, v13}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
@@ -1740,11 +1740,11 @@
 
     check-cast v13, Landroid/app/Activity;
 
-    filled-new-array {v13}, [Ljava/lang/Object;
+    new-array v14, v12, [Ljava/lang/Object;
 
-    move-result-object v13
+    aput-object v13, v14, v4
 
-    invoke-virtual {v0, v13}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v14}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -1831,46 +1831,118 @@
     invoke-direct {v4, v1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
     .line 1417
+    iget-boolean v6, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    const v15, 0x2622c55e
+
+    const v7, -0xdd3aa2
+
+    const/high16 v14, 0x41900000    # 18.0f
+
+    if-eqz v6, :cond_1
+
+    .line 1418
+    new-instance v6, Landroid/graphics/drawable/GradientDrawable;
+
+    invoke-direct {v6}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
+
+    .line 1419
+    invoke-virtual {v6, v12}, Landroid/graphics/drawable/GradientDrawable;->setShape(I)V
+
+    .line 1420
+    invoke-virtual {v6, v15}, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
+
+    .line 1421
+    const v15, 0x3fb33333    # 1.4f
+
+    invoke-static {v1, v15}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
+
+    move-result v15
+
+    const/4 v12, 0x2
+
+    invoke-static {v12, v15}, Ljava/lang/Math;->max(II)I
+
+    move-result v12
+
+    invoke-virtual {v6, v12, v7}, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
+
+    .line 1422
+    invoke-virtual {v4, v6}, Landroid/widget/FrameLayout;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    .line 1423
+    new-instance v6, Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;
+
+    const v12, -0xb52180
+
+    const/16 v15, 0x20
+
+    invoke-direct {v6, v1, v15, v12}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;-><init>(Landroid/content/Context;II)V
+
+    new-instance v15, Landroid/widget/FrameLayout$LayoutParams;
+
+    .line 1424
+    invoke-static {v1, v14}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
+
+    move-result v12
+
+    invoke-static {v1, v14}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
+
+    move-result v7
+
+    const/16 v14, 0x11
+
+    invoke-direct {v15, v12, v7, v14}, Landroid/widget/FrameLayout$LayoutParams;-><init>(III)V
+
+    .line 1423
+    invoke-virtual {v4, v6, v15}, Landroid/widget/FrameLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 1425
+    goto :goto_2
+
+    .line 1426
+    :cond_1
     const v6, -0xebacc8
 
-    const v14, -0xf1c0d6
+    const v7, -0xf1c0d6
 
-    invoke-static {v6, v14}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->makeCircleGradient(II)Landroid/graphics/drawable/GradientDrawable;
+    invoke-static {v6, v7}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->makeCircleGradient(II)Landroid/graphics/drawable/GradientDrawable;
 
     move-result-object v6
 
     invoke-virtual {v4, v6}, Landroid/widget/FrameLayout;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 1418
+    .line 1427
     new-instance v6, Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;
 
-    const/16 v14, 0x20
+    const/16 v7, 0x20
 
-    const v15, -0xdd3aa2
+    const v12, -0xdd3aa2
 
-    invoke-direct {v6, v1, v14, v15}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;-><init>(Landroid/content/Context;II)V
+    invoke-direct {v6, v1, v7, v12}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;-><init>(Landroid/content/Context;II)V
 
-    new-instance v14, Landroid/widget/FrameLayout$LayoutParams;
+    new-instance v7, Landroid/widget/FrameLayout$LayoutParams;
 
-    .line 1419
-    const/high16 v15, 0x41900000    # 18.0f
+    .line 1428
+    const/high16 v14, 0x41900000    # 18.0f
 
-    invoke-static {v1, v15}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
+    invoke-static {v1, v14}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
+
+    move-result v15
+
+    invoke-static {v1, v14}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
 
     move-result v12
 
-    invoke-static {v1, v15}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
+    const/16 v14, 0x11
 
-    move-result v7
+    invoke-direct {v7, v15, v12, v14}, Landroid/widget/FrameLayout$LayoutParams;-><init>(III)V
 
-    const/16 v15, 0x11
+    .line 1427
+    invoke-virtual {v4, v6, v7}, Landroid/widget/FrameLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    invoke-direct {v14, v12, v7, v15}, Landroid/widget/FrameLayout$LayoutParams;-><init>(III)V
-
-    .line 1418
-    invoke-virtual {v4, v6, v14}, Landroid/widget/FrameLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 1420
+    .line 1430
+    :goto_2
     new-instance v6, Landroid/widget/LinearLayout$LayoutParams;
 
     const/high16 v7, 0x42200000    # 40.0f
@@ -1885,7 +1957,7 @@
 
     invoke-direct {v6, v12, v7}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
-    .line 1421
+    .line 1431
     const/high16 v7, 0x41600000    # 14.0f
 
     invoke-static {v1, v7}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -1894,107 +1966,235 @@
 
     iput v12, v6, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    .line 1422
+    .line 1432
     invoke-virtual {v13, v4, v6}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1424
+    .line 1434
     new-instance v4, Landroid/widget/LinearLayout;
 
     invoke-direct {v4, v1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 1425
+    .line 1435
     const/4 v6, 0x1
 
     invoke-virtual {v4, v6}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 1427
+    .line 1437
     new-instance v6, Landroid/widget/LinearLayout;
 
     invoke-direct {v6, v1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 1428
+    .line 1438
     const/4 v7, 0x0
 
     invoke-virtual {v6, v7}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 1429
+    .line 1439
     const/16 v7, 0x10
 
     invoke-virtual {v6, v7}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    .line 1430
-    new-instance v7, Landroid/widget/TextView;
-
-    invoke-direct {v7, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
-
-    .line 1431
-    const-string v12, "NetMirror v3.8.0"
-
-    invoke-virtual {v7, v12}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 1432
-    const/high16 v12, 0x41780000    # 15.5f
-
-    invoke-virtual {v7, v12}, Landroid/widget/TextView;->setTextSize(F)V
-
-    .line 1433
-    sget-object v14, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
-
-    invoke-virtual {v7, v14}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
-
-    .line 1434
-    iget v14, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textPrimary:I
-
-    invoke-virtual {v7, v14}, Landroid/widget/TextView;->setTextColor(I)V
-
-    .line 1435
-    new-instance v14, Landroid/widget/LinearLayout$LayoutParams;
-
-    const/4 v12, -0x2
-
-    invoke-direct {v14, v12, v12}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
-
-    invoke-virtual {v6, v7, v14}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 1437
-    new-instance v7, Landroid/widget/TextView;
-
-    invoke-direct {v7, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
-
-    .line 1438
-    const-string v14, "\u2713 Installed"
-
-    invoke-virtual {v7, v14}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 1439
-    const/high16 v14, 0x41380000    # 11.5f
-
-    invoke-virtual {v7, v14}, Landroid/widget/TextView;->setTextSize(F)V
-
     .line 1440
-    sget-object v14, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
+    new-instance v7, Landroid/widget/TextView;
 
-    invoke-virtual {v7, v14}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+    invoke-direct {v7, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 1441
-    const v14, -0xdd3aa2
-
-    invoke-virtual {v7, v14}, Landroid/widget/TextView;->setTextColor(I)V
+    nop
 
     .line 1442
-    const v14, 0x2622c55e
+    iget-boolean v12, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
 
-    const v15, 0x5522c55e
+    const-string v14, "NetMirror v3.8.6"
 
-    const/high16 v12, 0x41600000    # 14.0f
+    if-eqz v12, :cond_2
 
-    invoke-static {v1, v14, v15, v12}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->makeGlassShape(Landroid/content/Context;IIF)Landroid/graphics/drawable/GradientDrawable;
+    sget-object v12, Ljava/util/Locale;->US:Ljava/util/Locale;
+
+    invoke-virtual {v14, v12}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
 
     move-result-object v14
 
-    invoke-virtual {v7, v14}, Landroid/widget/TextView;->setBackground(Landroid/graphics/drawable/Drawable;)V
+    :cond_2
+    invoke-virtual {v7, v14}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 1443
+    iget-boolean v12, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v12, :cond_3
+
+    const/high16 v12, 0x41700000    # 15.0f
+
+    goto :goto_3
+
+    :cond_3
+    const/high16 v12, 0x41780000    # 15.5f
+
+    :goto_3
+    invoke-virtual {v7, v12}, Landroid/widget/TextView;->setTextSize(F)V
+
+    .line 1444
+    iget-boolean v12, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v12, :cond_4
+
+    invoke-static/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->getNothingTypeface(Landroid/content/Context;)Landroid/graphics/Typeface;
+
+    move-result-object v12
+
+    goto :goto_4
+
+    :cond_4
+    sget-object v12, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
+
+    :goto_4
+    invoke-virtual {v7, v12}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+
+    .line 1445
+    iget-boolean v12, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v12, :cond_5
+
+    const v12, 0x3d4ccccd    # 0.05f
+
+    goto :goto_5
+
+    :cond_5
+    const/4 v12, 0x0
+
+    :goto_5
+    invoke-virtual {v7, v12}, Landroid/widget/TextView;->setLetterSpacing(F)V
+
+    .line 1446
+    iget v12, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textPrimary:I
+
+    invoke-virtual {v7, v12}, Landroid/widget/TextView;->setTextColor(I)V
+
+    .line 1447
+    new-instance v12, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v14, -0x2
+
+    invoke-direct {v12, v14, v14}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    invoke-virtual {v6, v7, v12}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 1449
+    new-instance v7, Landroid/widget/TextView;
+
+    invoke-direct {v7, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+
+    .line 1450
+    iget-boolean v12, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v12, :cond_6
+
+    const-string v12, "\u2713 INSTALLED"
+
+    goto :goto_6
+
+    :cond_6
+    const-string v12, "\u2713 Installed"
+
+    :goto_6
+    invoke-virtual {v7, v12}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 1451
+    iget-boolean v12, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v12, :cond_7
+
+    const/high16 v12, 0x41280000    # 10.5f
+
+    goto :goto_7
+
+    :cond_7
+    const/high16 v12, 0x41380000    # 11.5f
+
+    :goto_7
+    invoke-virtual {v7, v12}, Landroid/widget/TextView;->setTextSize(F)V
+
+    .line 1452
+    iget-boolean v12, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v12, :cond_8
+
+    invoke-static/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->getNothingTypeface(Landroid/content/Context;)Landroid/graphics/Typeface;
+
+    move-result-object v12
+
+    goto :goto_8
+
+    :cond_8
+    sget-object v12, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
+
+    :goto_8
+    invoke-virtual {v7, v12}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+
+    .line 1453
+    iget-boolean v12, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v12, :cond_9
+
+    const v12, 0x3d23d70a    # 0.04f
+
+    goto :goto_9
+
+    :cond_9
+    const/4 v12, 0x0
+
+    :goto_9
+    invoke-virtual {v7, v12}, Landroid/widget/TextView;->setLetterSpacing(F)V
+
+    .line 1454
+    iget-boolean v12, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v12, :cond_a
+
+    const v12, -0xb52180
+
+    goto :goto_a
+
+    :cond_a
+    const v12, -0xdd3aa2
+
+    :goto_a
+    invoke-virtual {v7, v12}, Landroid/widget/TextView;->setTextColor(I)V
+
+    .line 1455
+    iget-boolean v12, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v12, :cond_b
+
+    const v12, 0x2222c55e
+
+    goto :goto_b
+
+    :cond_b
+    const v12, 0x2622c55e
+
+    :goto_b
+    iget-boolean v15, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v15, :cond_c
+
+    const v15, 0x6622c55e
+
+    goto :goto_c
+
+    :cond_c
+    const v15, 0x5522c55e
+
+    :goto_c
+    const/high16 v14, 0x41600000    # 14.0f
+
+    invoke-static {v1, v12, v15, v14}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->makeGlassShape(Landroid/content/Context;IIF)Landroid/graphics/drawable/GradientDrawable;
+
+    move-result-object v12
+
+    invoke-virtual {v7, v12}, Landroid/widget/TextView;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    .line 1456
     const/high16 v12, 0x41200000    # 10.0f
 
     invoke-static {v1, v12}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -2021,14 +2221,14 @@
 
     invoke-virtual {v7, v14, v9, v12, v11}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 1444
+    .line 1457
     new-instance v9, Landroid/widget/LinearLayout$LayoutParams;
 
     const/4 v11, -0x2
 
     invoke-direct {v9, v11, v11}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
-    .line 1445
+    .line 1458
     const/high16 v12, 0x41000000    # 8.0f
 
     invoke-static {v1, v12}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -2037,22 +2237,22 @@
 
     iput v14, v9, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
-    .line 1446
+    .line 1459
     invoke-virtual {v6, v7, v9}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1447
+    .line 1460
     new-instance v7, Landroid/widget/LinearLayout$LayoutParams;
 
     invoke-direct {v7, v11, v11}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
     invoke-virtual {v4, v6, v7}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1449
+    .line 1462
     new-instance v6, Landroid/widget/TextView;
 
     invoke-direct {v6, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 1450
+    .line 1463
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
@@ -2067,13 +2267,13 @@
 
     move-result v9
 
-    if-eqz v9, :cond_1
+    if-eqz v9, :cond_d
 
     move-object/from16 v9, v16
 
-    goto :goto_2
+    goto :goto_d
 
-    :cond_1
+    :cond_d
     new-instance v9, Ljava/lang/StringBuilder;
 
     invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
@@ -2092,7 +2292,7 @@
 
     move-result-object v9
 
-    :goto_2
+    :goto_d
     invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
@@ -2103,27 +2303,27 @@
 
     invoke-virtual {v6, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 1451
+    .line 1464
     const/high16 v0, 0x41480000    # 12.5f
 
     invoke-virtual {v6, v0}, Landroid/widget/TextView;->setTextSize(F)V
 
-    .line 1452
+    .line 1465
     iget v0, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textSecondary:I
 
     invoke-virtual {v6, v0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 1453
+    .line 1466
     const/4 v7, 0x1
 
     invoke-virtual {v6, v7}, Landroid/widget/TextView;->setMaxLines(I)V
 
-    .line 1454
+    .line 1467
     sget-object v0, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
 
     invoke-virtual {v6, v0}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
-    .line 1455
+    .line 1468
     invoke-static {v1, v15}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
 
     move-result v0
@@ -2132,10 +2332,10 @@
 
     invoke-virtual {v6, v7, v0, v7, v7}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 1456
+    .line 1469
     invoke-virtual {v4, v6}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1458
+    .line 1471
     new-instance v0, Landroid/widget/LinearLayout$LayoutParams;
 
     const/high16 v6, 0x3f800000    # 1.0f
@@ -2146,13 +2346,13 @@
 
     invoke-virtual {v13, v4, v0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1459
+    .line 1472
     invoke-virtual {v8, v13}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1460
+    .line 1473
     invoke-virtual {v5, v8}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1462
+    .line 1475
     const-string v0, "LATEST RELEASE STATUS"
 
     invoke-interface {v10, v0, v2}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;->createSectionHeader(Ljava/lang/String;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;)Landroid/widget/TextView;
@@ -2161,53 +2361,53 @@
 
     invoke-virtual {v5, v0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1463
+    .line 1476
     invoke-interface {v10, v2}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;->createGroupCard(Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;)Landroid/widget/LinearLayout;
 
     move-result-object v0
 
-    .line 1464
+    .line 1477
     new-instance v4, Landroid/widget/LinearLayout;
 
     invoke-direct {v4, v1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 1465
+    .line 1478
     const/4 v7, 0x1
 
     invoke-virtual {v4, v7}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 1466
+    .line 1479
     const/high16 v7, 0x41800000    # 16.0f
 
     invoke-static {v1, v7}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
 
     move-result v7
 
-    .line 1467
+    .line 1480
     invoke-virtual {v4, v7, v7, v7, v7}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    .line 1468
+    .line 1481
     invoke-virtual {v0, v4}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1469
+    .line 1482
     invoke-virtual {v5, v0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1471
+    .line 1484
     new-instance v0, Landroid/widget/LinearLayout;
 
     invoke-direct {v0, v1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 1472
+    .line 1485
     const/4 v7, 0x0
 
     invoke-virtual {v0, v7}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 1473
+    .line 1486
     const/16 v7, 0x11
 
     invoke-virtual {v0, v7}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    .line 1474
+    .line 1487
     iget v7, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->cardFill:I
 
     iget v8, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->cardStroke:I
@@ -2220,7 +2420,7 @@
 
     invoke-virtual {v0, v7}, Landroid/widget/LinearLayout;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 1475
+    .line 1488
     new-instance v7, Landroid/widget/LinearLayout$LayoutParams;
 
     const/high16 v8, 0x42480000    # 50.0f
@@ -2233,7 +2433,7 @@
 
     invoke-direct {v7, v9, v8}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
-    .line 1476
+    .line 1489
     const/high16 v8, 0x41600000    # 14.0f
 
     invoke-static {v1, v8}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -2242,35 +2442,82 @@
 
     iput v8, v7, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
-    .line 1477
+    .line 1490
     new-instance v8, Landroid/widget/TextView;
 
     invoke-direct {v8, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 1478
+    .line 1491
+    iget-boolean v10, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v10, :cond_e
+
+    const-string v10, "CHECK FOR UPDATES"
+
+    goto :goto_e
+
+    :cond_e
     const-string v10, "Check for Updates"
 
+    :goto_e
     invoke-virtual {v8, v10}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 1479
+    .line 1492
     iget v10, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textPrimary:I
 
     invoke-virtual {v8, v10}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 1480
-    const/high16 v10, 0x41780000    # 15.5f
+    .line 1493
+    iget-boolean v10, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
 
-    invoke-virtual {v8, v10}, Landroid/widget/TextView;->setTextSize(F)V
+    if-eqz v10, :cond_f
 
-    .line 1481
+    const/high16 v14, 0x41680000    # 14.5f
+
+    goto :goto_f
+
+    :cond_f
+    const/high16 v14, 0x41780000    # 15.5f
+
+    :goto_f
+    invoke-virtual {v8, v14}, Landroid/widget/TextView;->setTextSize(F)V
+
+    .line 1494
+    iget-boolean v10, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v10, :cond_10
+
+    invoke-static/range {p0 .. p0}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->getNothingTypeface(Landroid/content/Context;)Landroid/graphics/Typeface;
+
+    move-result-object v10
+
+    goto :goto_10
+
+    :cond_10
     sget-object v10, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
 
+    :goto_10
     invoke-virtual {v8, v10}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 1482
+    .line 1495
+    iget-boolean v10, v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->isNothing:Z
+
+    if-eqz v10, :cond_11
+
+    const v15, 0x3d75c28f    # 0.06f
+
+    goto :goto_11
+
+    :cond_11
+    const/4 v15, 0x0
+
+    :goto_11
+    invoke-virtual {v8, v15}, Landroid/widget/TextView;->setLetterSpacing(F)V
+
+    .line 1496
     invoke-virtual {v0, v8}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1483
+    .line 1497
     new-instance v8, Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;
 
     const/16 v10, 0x18
@@ -2279,7 +2526,7 @@
 
     invoke-direct {v8, v1, v10, v11}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;-><init>(Landroid/content/Context;II)V
 
-    .line 1484
+    .line 1498
     new-instance v10, Landroid/widget/LinearLayout$LayoutParams;
 
     const/high16 v11, 0x41900000    # 18.0f
@@ -2294,7 +2541,7 @@
 
     invoke-direct {v10, v12, v11}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
-    .line 1485
+    .line 1499
     const/high16 v11, 0x41000000    # 8.0f
 
     invoke-static {v1, v11}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -2303,36 +2550,36 @@
 
     iput v11, v10, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
-    .line 1486
+    .line 1500
     invoke-virtual {v0, v8, v10}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1487
+    .line 1501
     const v10, 0x3f75c28f    # 0.96f
 
     invoke-static {v0, v10}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->attachPressAnim(Landroid/view/View;F)V
 
-    .line 1488
+    .line 1502
     invoke-virtual {v5, v0, v7}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1490
+    .line 1504
     new-instance v7, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$36;
 
     invoke-direct {v7, v8, v4, v1, v2}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$36;-><init>(Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;Landroid/widget/LinearLayout;Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;)V
 
-    .line 1602
+    .line 1618
     new-instance v1, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$37;
 
     invoke-direct {v1, v7}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$37;-><init>(Ljava/lang/Runnable;)V
 
     invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 1605
+    .line 1621
     invoke-interface {v7}, Ljava/lang/Runnable;->run()V
 
-    .line 1607
+    .line 1623
     invoke-virtual {v3, v5}, Landroid/widget/ScrollView;->addView(Landroid/view/View;)V
 
-    .line 1608
+    .line 1624
     new-instance v0, Landroid/widget/LinearLayout$LayoutParams;
 
     const/4 v1, 0x0
@@ -2343,7 +2590,7 @@
 
     invoke-virtual {v1, v3, v0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1609
+    .line 1625
     return-object v1
 .end method
 
@@ -3443,7 +3690,7 @@
 .end method
 
 .method public static buildDownloadSettingsPage(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;)Landroid/view/View;
-    .locals 21
+    .locals 22
 
     .line 1149
     move-object/from16 v1, p0
@@ -3527,22 +3774,22 @@
     :catchall_1
     move-exception v0
 
-    move v2, v14
+    const/4 v2, 0x1
 
     :goto_0
-    move v0, v14
+    const/4 v0, 0x1
 
     .line 1161
     :goto_1
-    const/4 v3, 0x2
+    const/4 v15, 0x2
 
-    new-array v15, v3, [Z
+    new-array v10, v15, [Z
 
-    const/4 v10, 0x0
+    const/4 v9, 0x0
 
-    aput-boolean v2, v15, v10
+    aput-boolean v2, v10, v9
 
-    aput-boolean v0, v15, v14
+    aput-boolean v0, v10, v14
 
     .line 1163
     new-instance v0, Landroid/widget/ScrollView;
@@ -3550,15 +3797,15 @@
     invoke-direct {v0, v1}, Landroid/widget/ScrollView;-><init>(Landroid/content/Context;)V
 
     .line 1164
-    invoke-virtual {v0, v10}, Landroid/widget/ScrollView;->setVerticalScrollBarEnabled(Z)V
+    invoke-virtual {v0, v9}, Landroid/widget/ScrollView;->setVerticalScrollBarEnabled(Z)V
 
     .line 1165
-    new-instance v9, Landroid/widget/LinearLayout;
+    new-instance v8, Landroid/widget/LinearLayout;
 
-    invoke-direct {v9, v1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
+    invoke-direct {v8, v1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
     .line 1166
-    invoke-virtual {v9, v14}, Landroid/widget/LinearLayout;->setOrientation(I)V
+    invoke-virtual {v8, v14}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
     .line 1167
     const/high16 v2, 0x41800000    # 16.0f
@@ -3568,19 +3815,19 @@
     move-result v2
 
     .line 1168
-    const/high16 v4, 0x41000000    # 8.0f
+    const/high16 v3, 0x41000000    # 8.0f
+
+    invoke-static {v1, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
+
+    move-result v3
+
+    const/high16 v4, 0x42400000    # 48.0f
 
     invoke-static {v1, v4}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
 
     move-result v4
 
-    const/high16 v5, 0x42400000    # 48.0f
-
-    invoke-static {v1, v5}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
-
-    move-result v5
-
-    invoke-virtual {v9, v2, v4, v2, v5}, Landroid/widget/LinearLayout;->setPadding(IIII)V
+    invoke-virtual {v8, v2, v3, v2, v4}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
     .line 1170
     const-string v2, "NETWORK"
@@ -3589,24 +3836,24 @@
 
     move-result-object v2
 
-    invoke-virtual {v9, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+    invoke-virtual {v8, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 1171
     invoke-interface {v12, v11}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;->createGroupCard(Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;)Landroid/widget/LinearLayout;
 
-    move-result-object v8
+    move-result-object v7
 
     .line 1173
     nop
 
     .line 1174
-    new-array v7, v3, [Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;
+    new-array v6, v15, [Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;
 
     .line 1176
     nop
 
     .line 1178
-    aget-boolean v2, v15, v10
+    aget-boolean v2, v10, v9
 
     if-eqz v2, :cond_0
 
@@ -3627,31 +3874,33 @@
 
     const v5, -0xffae2b
 
-    const-string v6, "Download with Wi-Fi"
-
-    const/16 v17, 0x0
+    const-string v17, "Download with Wi-Fi"
 
     const/16 v18, 0x0
 
+    const/16 v19, 0x0
+
     move-object/from16 v2, p2
+
+    move-object v15, v6
+
+    move-object/from16 v6, v17
 
     move-object v14, v7
 
     move-object/from16 v7, v16
 
-    move-object/from16 v19, v8
+    move-object/from16 v20, v8
 
-    move/from16 v8, v17
-
-    move-object/from16 v20, v9
+    move/from16 v8, v18
 
     move-object/from16 v9, p1
 
     move-object/from16 v16, v13
 
-    move v13, v10
+    move-object v13, v10
 
-    move-object/from16 v10, v18
+    move-object/from16 v10, v19
 
     invoke-interface/range {v2 .. v10}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;->createIconRow(IIILjava/lang/String;Ljava/lang/String;ZLcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Landroid/view/View$OnClickListener;)Landroid/widget/LinearLayout;
 
@@ -3660,34 +3909,34 @@
     .line 1180
     invoke-static {v10}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages;->findSubtitleText(Landroid/widget/LinearLayout;)Landroid/widget/TextView;
 
-    move-result-object v9
+    move-result-object v18
 
     .line 1181
     new-instance v2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;
 
     invoke-direct {v2, v1}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;-><init>(Landroid/content/Context;)V
 
-    aput-object v2, v14, v13
+    const/4 v9, 0x0
+
+    aput-object v2, v15, v9
 
     .line 1182
-    aget-object v2, v14, v13
+    aget-object v2, v15, v9
 
-    aget-boolean v3, v15, v13
+    aget-boolean v3, v13, v9
 
-    invoke-virtual {v2, v3, v13, v13}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->setChecked(ZZZ)V
+    invoke-virtual {v2, v3, v9, v9}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->setChecked(ZZZ)V
 
     .line 1183
-    aget-object v2, v14, v13
+    aget-object v2, v15, v9
 
     invoke-virtual {v10, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 1184
-    move-object/from16 v8, v19
-
-    invoke-virtual {v8, v10}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+    invoke-virtual {v14, v10}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 1185
-    invoke-interface {v12, v8, v11}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;->addDivider(Landroid/widget/LinearLayout;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;)V
+    invoke-interface {v12, v14, v11}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;->addDivider(Landroid/widget/LinearLayout;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;)V
 
     .line 1187
     nop
@@ -3695,7 +3944,7 @@
     .line 1189
     const/4 v2, 0x1
 
-    aget-boolean v3, v15, v2
+    aget-boolean v3, v13, v2
 
     if-eqz v3, :cond_1
 
@@ -3718,25 +3967,19 @@
 
     const-string v6, "Download with Mobile Data"
 
-    const/16 v17, 0x0
+    const/4 v8, 0x0
 
-    const/16 v18, 0x0
+    const/16 v19, 0x0
 
     move-object/from16 v2, p2
 
-    move-object v12, v8
-
-    move/from16 v8, v17
-
-    move-object v13, v9
+    const/4 v12, 0x0
 
     move-object/from16 v9, p1
 
-    move-object/from16 v19, v0
+    move-object/from16 v21, v10
 
-    move-object v0, v10
-
-    move-object/from16 v10, v18
+    move-object/from16 v10, v19
 
     invoke-interface/range {v2 .. v10}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$Host;->createIconRow(IIILjava/lang/String;Ljava/lang/String;ZLcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Landroid/view/View$OnClickListener;)Landroid/widget/LinearLayout;
 
@@ -3747,150 +3990,150 @@
 
     move-result-object v3
 
-    filled-new-array {v13, v3}, [Landroid/widget/TextView;
+    const/4 v4, 0x2
 
-    move-result-object v3
+    new-array v4, v4, [Landroid/widget/TextView;
 
-    .line 1192
-    new-instance v4, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;
-
-    invoke-direct {v4, v1}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;-><init>(Landroid/content/Context;)V
+    aput-object v18, v4, v12
 
     const/4 v5, 0x1
 
-    aput-object v4, v14, v5
+    aput-object v3, v4, v5
+
+    .line 1192
+    new-instance v3, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;
+
+    invoke-direct {v3, v1}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;-><init>(Landroid/content/Context;)V
+
+    aput-object v3, v15, v5
 
     .line 1193
-    aget-object v4, v14, v5
+    aget-object v3, v15, v5
 
-    aget-boolean v6, v15, v5
+    aget-boolean v6, v13, v5
 
-    const/4 v7, 0x0
-
-    invoke-virtual {v4, v6, v7, v7}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->setChecked(ZZZ)V
+    invoke-virtual {v3, v6, v12, v12}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->setChecked(ZZZ)V
 
     .line 1194
-    aget-object v4, v14, v5
+    aget-object v3, v15, v5
 
-    invoke-virtual {v2, v4}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+    invoke-virtual {v2, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 1195
-    invoke-virtual {v12, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+    invoke-virtual {v14, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 1197
-    new-instance v4, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$26;
+    new-instance v3, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$26;
 
-    invoke-direct {v4, v15, v3}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$26;-><init>([Z[Landroid/widget/TextView;)V
+    invoke-direct {v3, v13, v4}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$26;-><init>([Z[Landroid/widget/TextView;)V
 
     .line 1210
-    aget-object v3, v14, v7
+    aget-object v4, v15, v12
 
     new-instance v5, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$27;
 
-    invoke-direct {v5, v15, v4}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$27;-><init>([ZLjava/lang/Runnable;)V
+    invoke-direct {v5, v13, v3}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$27;-><init>([ZLjava/lang/Runnable;)V
 
-    invoke-virtual {v3, v5}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->setOnToggleListener(Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch$OnToggleListener;)V
+    invoke-virtual {v4, v5}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->setOnToggleListener(Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch$OnToggleListener;)V
 
     .line 1213
-    new-instance v3, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$28;
+    new-instance v4, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$28;
 
-    invoke-direct {v3, v14}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$28;-><init>([Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;)V
+    invoke-direct {v4, v15}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$28;-><init>([Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;)V
 
-    invoke-virtual {v0, v3}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    move-object/from16 v5, v21
+
+    invoke-virtual {v5, v4}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 1216
-    const/4 v3, 0x1
+    const/4 v4, 0x1
 
-    aget-object v0, v14, v3
+    aget-object v4, v15, v4
 
-    new-instance v3, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$29;
+    new-instance v5, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$29;
 
-    invoke-direct {v3, v15, v4}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$29;-><init>([ZLjava/lang/Runnable;)V
+    invoke-direct {v5, v13, v3}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$29;-><init>([ZLjava/lang/Runnable;)V
 
-    invoke-virtual {v0, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->setOnToggleListener(Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch$OnToggleListener;)V
+    invoke-virtual {v4, v5}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;->setOnToggleListener(Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch$OnToggleListener;)V
 
     .line 1219
-    new-instance v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$30;
+    new-instance v3, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$30;
 
-    invoke-direct {v0, v14}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$30;-><init>([Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;)V
+    invoke-direct {v3, v15}, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$30;-><init>([Lcom/reactnativecommunity/webview/NMSettingsWidgets$GlassSwitch;)V
 
-    invoke-virtual {v2, v0}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v2, v3}, Landroid/widget/LinearLayout;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 1223
-    move-object/from16 v0, v20
+    move-object/from16 v2, v20
 
-    invoke-virtual {v0, v12}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+    invoke-virtual {v2, v14}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 1224
-    new-instance v2, Landroid/widget/TextView;
+    new-instance v3, Landroid/widget/TextView;
 
-    invoke-direct {v2, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+    invoke-direct {v3, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 1225
-    const-string v3, "Active downloads will automatically pause when using a disabled network type and resume automatically once an allowed connection becomes available."
+    const-string v4, "Active downloads will automatically pause when using a disabled network type and resume automatically once an allowed connection becomes available."
 
-    invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v3, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 1226
-    const/high16 v3, 0x41500000    # 13.0f
+    const/high16 v4, 0x41500000    # 13.0f
 
-    invoke-virtual {v2, v3}, Landroid/widget/TextView;->setTextSize(F)V
+    invoke-virtual {v3, v4}, Landroid/widget/TextView;->setTextSize(F)V
 
     .line 1227
-    const/high16 v3, 0x40400000    # 3.0f
+    const/high16 v4, 0x40400000    # 3.0f
 
-    invoke-static {v1, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dpf(Landroid/content/Context;F)F
+    invoke-static {v1, v4}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dpf(Landroid/content/Context;F)F
 
-    move-result v3
+    move-result v4
 
-    const/high16 v4, 0x3f800000    # 1.0f
+    const/high16 v5, 0x3f800000    # 1.0f
 
-    invoke-virtual {v2, v3, v4}, Landroid/widget/TextView;->setLineSpacing(FF)V
+    invoke-virtual {v3, v4, v5}, Landroid/widget/TextView;->setLineSpacing(FF)V
 
     .line 1228
-    iget v3, v11, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textSecondary:I
+    iget v4, v11, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textSecondary:I
 
-    invoke-virtual {v2, v3}, Landroid/widget/TextView;->setTextColor(I)V
+    invoke-virtual {v3, v4}, Landroid/widget/TextView;->setTextColor(I)V
 
     .line 1229
-    const/high16 v3, 0x40c00000    # 6.0f
+    const/high16 v4, 0x40c00000    # 6.0f
 
-    invoke-static {v1, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
-
-    move-result v5
-
-    const/high16 v6, 0x41600000    # 14.0f
-
-    invoke-static {v1, v6}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
+    invoke-static {v1, v4}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
 
     move-result v6
 
-    invoke-static {v1, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
+    const/high16 v7, 0x41600000    # 14.0f
+
+    invoke-static {v1, v7}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
+
+    move-result v7
+
+    invoke-static {v1, v4}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
 
     move-result v1
 
-    const/4 v3, 0x0
-
-    invoke-virtual {v2, v5, v6, v1, v3}, Landroid/widget/TextView;->setPadding(IIII)V
+    invoke-virtual {v3, v6, v7, v1, v12}, Landroid/widget/TextView;->setPadding(IIII)V
 
     .line 1230
-    invoke-virtual {v0, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+    invoke-virtual {v2, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 1232
-    move-object/from16 v1, v19
-
-    invoke-virtual {v1, v0}, Landroid/widget/ScrollView;->addView(Landroid/view/View;)V
+    invoke-virtual {v0, v2}, Landroid/widget/ScrollView;->addView(Landroid/view/View;)V
 
     .line 1233
-    new-instance v0, Landroid/widget/LinearLayout$LayoutParams;
+    new-instance v1, Landroid/widget/LinearLayout$LayoutParams;
 
     const/4 v2, -0x1
 
-    invoke-direct {v0, v2, v3, v4}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
+    invoke-direct {v1, v2, v12, v5}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
 
     move-object/from16 v2, v16
 
-    invoke-virtual {v2, v1, v0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {v2, v0, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 1234
     return-object v2
@@ -4520,7 +4763,7 @@
 .method private static buildEmptyState(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;IILjava/lang/String;Ljava/lang/String;)Landroid/view/View;
     .locals 17
 
-    .line 1682
+    .line 1698
     move-object/from16 v0, p0
 
     move-object/from16 v1, p1
@@ -4533,17 +4776,17 @@
 
     invoke-direct {v4, v0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 1683
+    .line 1699
     const/4 v5, 0x1
 
     invoke-virtual {v4, v5}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 1684
+    .line 1700
     const/16 v6, 0x11
 
     invoke-virtual {v4, v6}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    .line 1685
+    .line 1701
     const/high16 v7, 0x41e00000    # 28.0f
 
     invoke-static {v0, v7}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -4568,34 +4811,34 @@
 
     invoke-virtual {v4, v8, v9, v10, v11}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    .line 1687
+    .line 1703
     const/16 v8, 0x12
 
     const/4 v9, 0x0
 
     if-ne v2, v8, :cond_0
 
-    move v8, v5
+    const/4 v8, 0x1
 
     goto :goto_0
 
     :cond_0
-    move v8, v9
+    const/4 v8, 0x0
 
-    .line 1688
+    .line 1704
     :goto_0
     const/16 v10, 0x9
 
     if-ne v2, v10, :cond_1
 
-    move v10, v5
+    const/4 v10, 0x1
 
     goto :goto_1
 
     :cond_1
-    move v10, v9
+    const/4 v10, 0x0
 
-    .line 1689
+    .line 1705
     :goto_1
     if-eqz v10, :cond_2
 
@@ -4606,7 +4849,7 @@
     :cond_2
     const/16 v11, 0x40
 
-    .line 1690
+    .line 1706
     :goto_2
     if-eqz v8, :cond_3
 
@@ -4624,30 +4867,30 @@
     :cond_4
     const/high16 v8, 0x41900000    # 18.0f
 
-    .line 1692
+    .line 1708
     :goto_3
     new-instance v13, Landroid/widget/FrameLayout;
 
     invoke-direct {v13, v0}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
-    .line 1693
+    .line 1709
     new-instance v14, Landroid/graphics/drawable/GradientDrawable;
 
     invoke-direct {v14}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
-    .line 1694
+    .line 1710
     invoke-static {v0, v8}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dpf(Landroid/content/Context;F)F
 
     move-result v8
 
     invoke-virtual {v14, v8}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadius(F)V
 
-    .line 1695
+    .line 1711
     iget v8, v1, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->cardFill:I
 
     invoke-virtual {v14, v8}, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
 
-    .line 1696
+    .line 1712
     const/high16 v8, 0x3f800000    # 1.0f
 
     invoke-static {v0, v8}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -4662,15 +4905,15 @@
 
     invoke-virtual {v14, v15, v7}, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
 
-    .line 1697
+    .line 1713
     new-instance v7, Landroid/graphics/drawable/GradientDrawable;
 
     invoke-direct {v7}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
-    .line 1698
+    .line 1714
     invoke-virtual {v7, v5}, Landroid/graphics/drawable/GradientDrawable;->setGradientType(I)V
 
-    .line 1699
+    .line 1715
     const/high16 v15, 0x42100000    # 36.0f
 
     invoke-static {v0, v15}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dpf(Landroid/content/Context;F)F
@@ -4679,7 +4922,7 @@
 
     invoke-virtual {v7, v15}, Landroid/graphics/drawable/GradientDrawable;->setGradientRadius(F)V
 
-    .line 1700
+    .line 1716
     const v15, 0xffffff
 
     and-int/2addr v15, v3
@@ -4688,14 +4931,14 @@
 
     or-int v15, v15, v16
 
-    .line 1701
+    .line 1717
     filled-new-array {v15, v9}, [I
 
     move-result-object v15
 
     invoke-virtual {v7, v15}, Landroid/graphics/drawable/GradientDrawable;->setColors([I)V
 
-    .line 1702
+    .line 1718
     new-instance v15, Landroid/graphics/drawable/LayerDrawable;
 
     const/4 v12, 0x2
@@ -4710,19 +4953,19 @@
 
     invoke-virtual {v13, v15}, Landroid/widget/FrameLayout;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 1703
+    .line 1719
     new-instance v5, Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;
 
     invoke-direct {v5, v0, v2, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;-><init>(Landroid/content/Context;II)V
 
     new-instance v2, Landroid/widget/FrameLayout$LayoutParams;
 
-    .line 1704
+    .line 1720
     const/high16 v3, 0x41f00000    # 30.0f
 
     if-eqz v10, :cond_5
 
-    move v7, v3
+    const/high16 v7, 0x41f00000    # 30.0f
 
     goto :goto_4
 
@@ -4748,23 +4991,23 @@
 
     invoke-direct {v2, v7, v3, v6}, Landroid/widget/FrameLayout$LayoutParams;-><init>(III)V
 
-    .line 1703
+    .line 1719
     invoke-virtual {v13, v5, v2}, Landroid/widget/FrameLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1705
+    .line 1721
     const v2, 0x3f51eb85    # 0.82f
 
     invoke-virtual {v13, v2}, Landroid/widget/FrameLayout;->setScaleX(F)V
 
-    .line 1706
+    .line 1722
     invoke-virtual {v13, v2}, Landroid/widget/FrameLayout;->setScaleY(F)V
 
-    .line 1707
+    .line 1723
     const/4 v2, 0x0
 
     invoke-virtual {v13, v2}, Landroid/widget/FrameLayout;->setAlpha(F)V
 
-    .line 1708
+    .line 1724
     invoke-virtual {v13}, Landroid/widget/FrameLayout;->animate()Landroid/view/ViewPropertyAnimator;
 
     move-result-object v2
@@ -4799,7 +5042,7 @@
 
     invoke-virtual {v2}, Landroid/view/ViewPropertyAnimator;->start()V
 
-    .line 1709
+    .line 1725
     new-instance v2, Landroid/widget/LinearLayout$LayoutParams;
 
     int-to-float v3, v11
@@ -4814,7 +5057,7 @@
 
     invoke-direct {v2, v5, v3}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
-    .line 1710
+    .line 1726
     const/high16 v3, 0x41800000    # 16.0f
 
     invoke-static {v0, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -4823,64 +5066,64 @@
 
     iput v3, v2, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
 
-    .line 1711
+    .line 1727
     invoke-virtual {v4, v13, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1713
+    .line 1729
     new-instance v2, Landroid/widget/TextView;
 
     invoke-direct {v2, v0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 1714
+    .line 1730
     move-object/from16 v3, p4
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 1715
+    .line 1731
     const/high16 v3, 0x41900000    # 18.0f
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setTextSize(F)V
 
-    .line 1716
+    .line 1732
     sget-object v3, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 1717
+    .line 1733
     iget v3, v1, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textPrimary:I
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 1718
+    .line 1734
     invoke-virtual {v2, v6}, Landroid/widget/TextView;->setGravity(I)V
 
-    .line 1719
+    .line 1735
     invoke-virtual {v4, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1721
+    .line 1737
     new-instance v2, Landroid/widget/TextView;
 
     invoke-direct {v2, v0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 1722
+    .line 1738
     move-object/from16 v3, p5
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 1723
+    .line 1739
     const/high16 v3, 0x41580000    # 13.5f
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setTextSize(F)V
 
-    .line 1724
+    .line 1740
     iget v1, v1, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textSecondary:I
 
     invoke-virtual {v2, v1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 1725
+    .line 1741
     invoke-virtual {v2, v6}, Landroid/widget/TextView;->setGravity(I)V
 
-    .line 1726
+    .line 1742
     const/high16 v1, 0x41000000    # 8.0f
 
     invoke-static {v0, v1}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -4889,10 +5132,10 @@
 
     invoke-virtual {v2, v9, v0, v9, v9}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 1727
+    .line 1743
     invoke-virtual {v4, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1728
+    .line 1744
     return-object v4
 .end method
 
@@ -6008,13 +6251,13 @@
     goto :goto_0
 
     :cond_2
-    move v0, v5
+    const/4 v0, 0x0
 
     goto :goto_1
 
     :cond_3
     :goto_0
-    move v0, v1
+    const/4 v0, 0x1
 
     .line 890
     :goto_1
@@ -6053,7 +6296,7 @@
     goto :goto_2
 
     :cond_4
-    move v1, v5
+    const/4 v1, 0x0
 
     .line 891
     :cond_5
@@ -6293,22 +6536,22 @@
 .method private static buildSpecRow(Landroid/content/Context;IIILjava/lang/String;Ljava/lang/String;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;)Landroid/widget/LinearLayout;
     .locals 6
 
-    .line 1647
+    .line 1663
     new-instance v0, Landroid/widget/LinearLayout;
 
     invoke-direct {v0, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 1648
+    .line 1664
     const/4 v1, 0x0
 
     invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 1649
+    .line 1665
     const/16 v2, 0x10
 
     invoke-virtual {v0, v2}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    .line 1650
+    .line 1666
     const/high16 v2, 0x41800000    # 16.0f
 
     invoke-static {p0, v2}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -6321,22 +6564,22 @@
 
     move-result v4
 
-    .line 1651
+    .line 1667
     invoke-virtual {v0, v2, v4, v2, v4}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    .line 1653
+    .line 1669
     new-instance v2, Landroid/widget/FrameLayout;
 
     invoke-direct {v2, p0}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
-    .line 1654
+    .line 1670
     invoke-static {p2, p3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->makeCircleGradient(II)Landroid/graphics/drawable/GradientDrawable;
 
     move-result-object p2
 
     invoke-virtual {v2, p2}, Landroid/widget/FrameLayout;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 1655
+    .line 1671
     new-instance p2, Lcom/reactnativecommunity/webview/NMSettingsWidgets$VectorIconView;
 
     const/4 p3, -0x1
@@ -6345,7 +6588,7 @@
 
     new-instance p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    .line 1656
+    .line 1672
     const/high16 p3, 0x41900000    # 18.0f
 
     invoke-static {p0, p3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -6360,10 +6603,10 @@
 
     invoke-direct {p1, v4, p3, v5}, Landroid/widget/FrameLayout$LayoutParams;-><init>(III)V
 
-    .line 1655
+    .line 1671
     invoke-virtual {v2, p2, p1}, Landroid/widget/FrameLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1657
+    .line 1673
     new-instance p1, Landroid/widget/LinearLayout$LayoutParams;
 
     const/high16 p2, 0x42100000    # 36.0f
@@ -6378,71 +6621,71 @@
 
     invoke-direct {p1, p3, p2}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
-    .line 1658
+    .line 1674
     invoke-static {p0, v3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
 
     move-result p2
 
     iput p2, p1, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    .line 1659
+    .line 1675
     invoke-virtual {v0, v2, p1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1661
+    .line 1677
     new-instance p1, Landroid/widget/LinearLayout;
 
     invoke-direct {p1, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 1662
+    .line 1678
     const/4 p2, 0x1
 
     invoke-virtual {p1, p2}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 1663
+    .line 1679
     new-instance p2, Landroid/widget/TextView;
 
     invoke-direct {p2, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 1664
+    .line 1680
     invoke-virtual {p2, p4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 1665
+    .line 1681
     const/high16 p3, 0x41780000    # 15.5f
 
     invoke-virtual {p2, p3}, Landroid/widget/TextView;->setTextSize(F)V
 
-    .line 1666
+    .line 1682
     sget-object p3, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
 
     invoke-virtual {p2, p3}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 1667
+    .line 1683
     iget p3, p6, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textPrimary:I
 
     invoke-virtual {p2, p3}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 1668
+    .line 1684
     invoke-virtual {p1, p2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1670
+    .line 1686
     new-instance p2, Landroid/widget/TextView;
 
     invoke-direct {p2, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 1671
+    .line 1687
     invoke-virtual {p2, p5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 1672
+    .line 1688
     const/high16 p3, 0x41500000    # 13.0f
 
     invoke-virtual {p2, p3}, Landroid/widget/TextView;->setTextSize(F)V
 
-    .line 1673
+    .line 1689
     iget p3, p6, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textSecondary:I
 
     invoke-virtual {p2, p3}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 1674
+    .line 1690
     const/high16 p3, 0x40000000    # 2.0f
 
     invoke-static {p0, p3}, Lcom/reactnativecommunity/webview/NMSettingsWidgets;->dp(Landroid/content/Context;F)I
@@ -6451,10 +6694,10 @@
 
     invoke-virtual {p2, v1, p0, v1, v1}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 1675
+    .line 1691
     invoke-virtual {p1, p2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 1676
+    .line 1692
     new-instance p0, Landroid/widget/LinearLayout$LayoutParams;
 
     const/4 p2, -0x2
@@ -6465,26 +6708,26 @@
 
     invoke-virtual {v0, p1, p0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 1677
+    .line 1693
     return-object v0
 .end method
 
 .method private static compareSemver(Ljava/lang/String;Ljava/lang/String;)I
     .locals 5
 
-    .line 1762
+    .line 1778
     const-string v0, "[^0-9]+"
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p0
 
-    .line 1763
+    .line 1779
     invoke-virtual {p1, v0}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p1
 
-    .line 1764
+    .line 1780
     array-length v0, p0
 
     array-length v1, p1
@@ -6493,15 +6736,15 @@
 
     move-result v0
 
-    .line 1765
+    .line 1781
     const/4 v1, 0x0
 
-    move v2, v1
+    const/4 v2, 0x0
 
     :goto_0
     if-ge v2, v0, :cond_4
 
-    .line 1766
+    .line 1782
     array-length v3, p0
 
     if-ge v2, v3, :cond_0
@@ -6523,9 +6766,9 @@
     goto :goto_1
 
     :cond_0
-    move v3, v1
+    const/4 v3, 0x0
 
-    .line 1767
+    .line 1783
     :goto_1
     array-length v4, p1
 
@@ -6548,9 +6791,9 @@
     goto :goto_2
 
     :cond_1
-    move v4, v1
+    const/4 v4, 0x0
 
-    .line 1768
+    .line 1784
     :goto_2
     if-eq v3, v4, :cond_3
 
@@ -6566,13 +6809,13 @@
     :goto_3
     return p0
 
-    .line 1765
+    .line 1781
     :cond_3
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    .line 1770
+    .line 1786
     :cond_4
     return v1
 .end method
@@ -6580,7 +6823,7 @@
 .method private static copyText(Landroid/content/Context;Ljava/lang/String;)V
     .locals 2
 
-    .line 1744
+    .line 1760
     :try_start_0
     const-string v0, "clipboard"
 
@@ -6590,7 +6833,7 @@
 
     check-cast v0, Landroid/content/ClipboardManager;
 
-    .line 1745
+    .line 1761
     if-eqz v0, :cond_0
 
     const-string v1, "NetMirror"
@@ -6601,7 +6844,7 @@
 
     invoke-virtual {v0, v1}, Landroid/content/ClipboardManager;->setPrimaryClip(Landroid/content/ClipData;)V
 
-    .line 1746
+    .line 1762
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -6633,14 +6876,14 @@
 
     goto :goto_0
 
-    .line 1747
+    .line 1763
     :catchall_0
     move-exception p0
 
     :goto_0
     nop
 
-    .line 1748
+    .line 1764
     return-void
 .end method
 
@@ -6695,7 +6938,7 @@
 .method private static findSubtitleText(Landroid/widget/LinearLayout;)Landroid/widget/TextView;
     .locals 4
 
-    .line 1732
+    .line 1748
     const/4 v0, 0x0
 
     :goto_0
@@ -6705,12 +6948,12 @@
 
     if-ge v0, v1, :cond_1
 
-    .line 1733
+    .line 1749
     invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->getChildAt(I)Landroid/view/View;
 
     move-result-object v1
 
-    .line 1734
+    .line 1750
     instance-of v2, v1, Landroid/widget/LinearLayout;
 
     if-eqz v2, :cond_0
@@ -6725,14 +6968,14 @@
 
     if-lt v2, v3, :cond_0
 
-    .line 1735
+    .line 1751
     const/4 v2, 0x1
 
     invoke-virtual {v1, v2}, Landroid/widget/LinearLayout;->getChildAt(I)Landroid/view/View;
 
     move-result-object v1
 
-    .line 1736
+    .line 1752
     instance-of v2, v1, Landroid/widget/TextView;
 
     if-eqz v2, :cond_0
@@ -6741,13 +6984,13 @@
 
     return-object v1
 
-    .line 1732
+    .line 1748
     :cond_0
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
-    .line 1739
+    .line 1755
     :cond_1
     const/4 p0, 0x0
 
@@ -6755,96 +6998,100 @@
 .end method
 
 .method public static formatBytes(J)Ljava/lang/String;
-    .locals 3
+    .locals 6
 
-    .line 1751
+    .line 1767
     const-wide/16 v0, 0x0
 
-    cmp-long v0, p0, v0
+    cmp-long v2, p0, v0
 
-    if-gtz v0, :cond_0
+    if-gtz v2, :cond_0
 
     const-string p0, "0 MB"
 
     return-object p0
 
-    .line 1752
+    .line 1768
     :cond_0
     const-wide/32 v0, 0x40000000
 
-    cmp-long v0, p0, v0
+    const/4 v2, 0x0
 
-    if-ltz v0, :cond_1
+    const/4 v3, 0x1
 
-    .line 1753
+    cmp-long v4, p0, v0
+
+    if-ltz v4, :cond_1
+
+    .line 1769
     sget-object v0, Ljava/util/Locale;->US:Ljava/util/Locale;
 
     long-to-double p0, p0
 
-    const-wide/high16 v1, 0x41d0000000000000L    # 1.073741824E9
+    const-wide/high16 v4, 0x41d0000000000000L    # 1.073741824E9
 
-    div-double/2addr p0, v1
+    div-double/2addr p0, v4
 
     invoke-static {p0, p1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
     move-result-object p0
 
-    filled-new-array {p0}, [Ljava/lang/Object;
+    new-array p1, v3, [Ljava/lang/Object;
 
-    move-result-object p0
+    aput-object p0, p1, v2
 
-    const-string p1, "%.2f GB"
+    const-string p0, "%.2f GB"
 
-    invoke-static {v0, p1, p0}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, p0, p1}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 
-    .line 1755
+    .line 1771
     :cond_1
     const-wide/32 v0, 0x100000
 
-    cmp-long v0, p0, v0
+    cmp-long v4, p0, v0
 
-    if-ltz v0, :cond_2
+    if-ltz v4, :cond_2
 
-    .line 1756
+    .line 1772
     sget-object v0, Ljava/util/Locale;->US:Ljava/util/Locale;
 
     long-to-double p0, p0
 
-    const-wide/high16 v1, 0x4130000000000000L    # 1048576.0
+    const-wide/high16 v4, 0x4130000000000000L    # 1048576.0
 
-    div-double/2addr p0, v1
+    div-double/2addr p0, v4
 
     invoke-static {p0, p1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
     move-result-object p0
 
-    filled-new-array {p0}, [Ljava/lang/Object;
+    new-array p1, v3, [Ljava/lang/Object;
 
-    move-result-object p0
+    aput-object p0, p1, v2
 
-    const-string p1, "%.1f MB"
+    const-string p0, "%.1f MB"
 
-    invoke-static {v0, p1, p0}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, p0, p1}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 
-    .line 1758
+    .line 1774
     :cond_2
     sget-object v0, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-wide/16 v1, 0x400
+    const-wide/16 v4, 0x400
 
-    div-long/2addr p0, v1
+    div-long/2addr p0, v4
 
-    const-wide/16 v1, 0x1
+    const-wide/16 v4, 0x1
 
-    invoke-static {v1, v2, p0, p1}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v4, v5, p0, p1}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide p0
 
@@ -6852,13 +7099,13 @@
 
     move-result-object p0
 
-    filled-new-array {p0}, [Ljava/lang/Object;
+    new-array p1, v3, [Ljava/lang/Object;
 
-    move-result-object p0
+    aput-object p0, p1, v2
 
-    const-string p1, "%d KB"
+    const-string p0, "%d KB"
 
-    invoke-static {v0, p1, p0}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, p0, p1}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -6932,11 +7179,11 @@
 
     .line 820
     :cond_1
-    cmp-long v0, v2, v0
+    const-string v4, "s left"
 
-    const-string v1, "s left"
+    cmp-long v5, v2, v0
 
-    if-lez v0, :cond_2
+    if-lez v5, :cond_2
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -6946,9 +7193,9 @@
 
     move-result-object v0
 
-    const-string v2, "m "
+    const-string v1, "m "
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -6956,7 +7203,7 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -6976,7 +7223,7 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -7240,7 +7487,7 @@
 .end method
 
 .method private static updateDownloadCardInPlace(Landroid/content/Context;Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;Lorg/json/JSONObject;)V
-    .locals 27
+    .locals 26
 
     .line 911
     move-object/from16 v0, p2
@@ -7312,7 +7559,7 @@
     goto :goto_0
 
     :cond_1
-    move v8, v6
+    const/4 v8, 0x0
 
     .line 918
     :goto_0
@@ -7434,7 +7681,7 @@
 
     const-wide/16 v11, 0x64
 
-    mul-long/2addr v11, v13
+    mul-long v11, v11, v13
 
     div-long/2addr v11, v7
 
@@ -7453,7 +7700,7 @@
     :cond_4
     move-wide/from16 v24, v2
 
-    mul-int/2addr v6, v12
+    mul-int/lit8 v6, v6, 0x64
 
     div-int/2addr v6, v11
 
@@ -7701,13 +7948,11 @@
 
     const v16, -0xb52180
 
-    move/from16 v26, v16
-
     move-object/from16 v16, v10
 
-    move/from16 v10, v26
+    const v10, -0xb52180
 
-    goto :goto_7
+    goto :goto_6
 
     .line 944
     :cond_c
@@ -7715,19 +7960,20 @@
 
     const v16, -0x440dc
 
-    :goto_6
-    move/from16 v26, v16
-
     move-object/from16 v16, v10
 
-    move/from16 v10, v26
+    const v10, -0x440dc
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_d
     if-eqz v9, :cond_e
 
     const v16, -0x78e8f
+
+    move-object/from16 v16, v10
+
+    const v10, -0x78e8f
 
     goto :goto_6
 
@@ -7739,10 +7985,10 @@
     iget v10, v10, Lcom/reactnativecommunity/webview/NMSettingsWidgets$ThemePalette;->textSecondary:I
 
     .line 943
-    :goto_7
+    :goto_6
     invoke-virtual {v2, v10}, Landroid/widget/TextView;->setTextColor(I)V
 
-    goto :goto_8
+    goto :goto_7
 
     .line 936
     :cond_f
@@ -7751,7 +7997,7 @@
     move-object/from16 v16, v10
 
     .line 946
-    :goto_8
+    :goto_7
     iget-object v2, v0, Lcom/reactnativecommunity/webview/NMSettingsMediaPages$DlCardLayout;->etaTxt:Landroid/widget/TextView;
 
     if-eqz v2, :cond_11
@@ -7769,12 +8015,12 @@
 
     move-result-object v4
 
-    goto :goto_9
+    goto :goto_8
 
     :cond_10
     move-object/from16 v4, v16
 
-    :goto_9
+    :goto_8
     invoke-virtual {v2, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 949
@@ -7901,12 +8147,12 @@
 
     move-result-object v4
 
-    goto :goto_a
+    goto :goto_9
 
     :cond_14
     const-string v4, "Estimating..."
 
-    :goto_a
+    :goto_9
     invoke-virtual {v2, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 965
@@ -7924,7 +8170,7 @@
 
     move-result-object v3
 
-    goto :goto_b
+    goto :goto_a
 
     .line 967
     :cond_16
@@ -7932,7 +8178,7 @@
 
     move-object/from16 v3, v17
 
-    goto :goto_b
+    goto :goto_a
 
     .line 968
     :cond_17
@@ -7940,7 +8186,7 @@
 
     const-string v3, "Error"
 
-    goto :goto_b
+    goto :goto_a
 
     .line 969
     :cond_18
@@ -7975,7 +8221,7 @@
     move-result-object v3
 
     .line 966
-    :goto_b
+    :goto_a
     invoke-virtual {v0, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 971
