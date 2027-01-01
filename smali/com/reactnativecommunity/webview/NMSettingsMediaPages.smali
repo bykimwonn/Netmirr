@@ -847,7 +847,7 @@
     invoke-direct {v1, v8}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 1291
-    const-string v2, "NetMirror"
+    const-string v2, "BT Net"
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -1928,7 +1928,7 @@
     invoke-direct {v7, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 1431
-    const-string v12, "NetMirror v3.8.0"
+    const-string v12, "BT Net v3.8.0"
 
     invoke-virtual {v7, v12}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -6593,7 +6593,7 @@
     .line 1745
     if-eqz v0, :cond_0
 
-    const-string v1, "NetMirror"
+    const-string v1, "BT Net"
 
     invoke-static {v1, p1}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
 

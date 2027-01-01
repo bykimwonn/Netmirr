@@ -105,7 +105,7 @@
     .line 1884
     iget-object p1, p0, Lcom/reactnativecommunity/webview/NMSettingsController$69;->val$titleInput:Landroid/widget/EditText;
 
-    const-string v0, "e.g. Thoughts on NetMirror UI or playback"
+    const-string v0, "e.g. Thoughts on BT Net UI or playback"
 
     invoke-virtual {p1, v0}, Landroid/widget/EditText;->setHint(Ljava/lang/CharSequence;)V
 

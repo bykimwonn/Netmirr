@@ -436,7 +436,7 @@
     invoke-direct {v1, v0, v2, v3}, Landroid/app/NotificationChannel;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;I)V
 
     .line 339
-    const-string v0, "Alerts when a new NetMirror update is ready"
+    const-string v0, "Alerts when a new BT Net update is ready"
 
     invoke-virtual {v1, v0}, Landroid/app/NotificationChannel;->setDescription(Ljava/lang/String;)V
 
@@ -792,7 +792,7 @@
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v15, "NetMirror "
+    const-string v15, "BT Net "
 
     invoke-virtual {v7, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1011,7 +1011,7 @@
 
     const-string v11, "html_url"
 
-    const-string v12, "NetMirror "
+    const-string v12, "BT Net "
 
     const-string v13, "body"
 
@@ -2105,7 +2105,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, "NetMirror "
+    const-string v4, "BT Net "
 
     invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -2478,7 +2478,7 @@
     if-nez v0, :cond_0
 
     .line 774
-    const-string v0, "Allow NetMirror to install updates, then tap Install"
+    const-string v0, "Allow BT Net to install updates, then tap Install"
 
     const/4 v1, 0x1
 
@@ -3232,7 +3232,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, "NetMirror Update Available ("
+    const-string v4, "BT Net Update Available ("
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -3968,7 +3968,7 @@
     goto :goto_2
 
     :cond_3
-    const-string v15, "Bug fixes, improvements, and latest NetMirror updates."
+    const-string v15, "Bug fixes, improvements, and latest BT Net updates."
 
     .line 519
     :goto_2

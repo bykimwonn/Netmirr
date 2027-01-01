@@ -1889,7 +1889,7 @@
     invoke-direct {v5, p1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 2044
-    const-string v8, "Hardware Native Compositor & Multi-Audio Offline Engine active in NetMirror v3.8.0."
+    const-string v8, "Hardware Native Compositor & Multi-Audio Offline Engine active in BT Net v3.8.0."
 
     invoke-virtual {v5, v8}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -3561,7 +3561,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "Target Repository: smartworldarafath/Netmirror\nAttached metadata: NetMirror v3.8.0 \u2022 "
+    const-string v3, "Target Repository: smartworldarafath/Netmirror\nAttached metadata: BT Net v3.8.0 \u2022 "
 
     invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

@@ -40,7 +40,7 @@
     <color name="foreground_material_light">@android:color/black</color>
     <color name="highlighted_text_material_dark">#6680cbc4</color>
     <color name="highlighted_text_material_light">#66009688</color>
-    <color name="ic_launcher_background">#ff1c2023</color>
+    <color name="ic_launcher_background">#ff111316</color>
     <color name="light_blue_600">#ff039be5</color>
     <color name="light_blue_900">#ff01579b</color>
     <color name="light_blue_A200">#ff40c4ff</color>
