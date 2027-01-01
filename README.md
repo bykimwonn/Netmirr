@@ -1,4 +1,4 @@
-# NetMirror — Ad-Free, Privacy-Hardened Android APK (Redesigned UI)
+# BT Net — Ad-Free, Privacy-Hardened Android APK (Redesigned UI)
 
 <p align="center">
   <a href="https://github.com/smartworldarafath/Netmirror/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Netmirror/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <img src="art/icon.png" width="128" height="128" alt="NetMirror Ad-Free Android App Logo" />
+  <img src="art/icon.png" width="128" height="128" alt="BT Net app logo" />
 </p>
 
 <p align="center">
-  <b>NetMirror by smartworldarafath</b> is a modernized, privacy-hardened, and performance-tuned Android application featuring automated ad-free startup bypass, a redesigned <b>Liquid Glass UI</b>, <b>120Hz / Dynamic VRR</b> refresh-rate control, Tri-Mode themes, and full Android tablet optimization.
+  <b>BT Net</b>, based on <a href="https://github.com/smartworldarafath/Netmirror">NetMirror by smartworldarafath</a>, is a modernized, privacy-hardened, and performance-tuned Android application featuring automated ad-free startup bypass, a redesigned <b>Liquid Glass UI</b>, <b>120Hz / Dynamic VRR</b> refresh-rate control, Tri-Mode themes, and full Android tablet optimization.
 </p>
 
 <p align="center">

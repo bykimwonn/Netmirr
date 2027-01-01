@@ -1178,7 +1178,7 @@
 
     const-string v7, "Series"
 
-    const-string v10, "N"
+    const-string v10, "BT"
 
     filled-new-array {v5, v7, v10, v2, v4}, [Ljava/lang/String;
 
